@@ -104,6 +104,7 @@ main(async () => {
     const curated = INVESTOR_TYPES[candidate.name] || {};
     const participations = joinList([
       ...splitList(match ? match.participations : null),
+      ...splitList(candidate.participation),
       ...citations.get(candidate.id),
     ]);
 
@@ -114,6 +115,12 @@ main(async () => {
     if (curated.type && (!match || isEmpty(match.investor_type))) fields.investor_type = curated.type;
     if (curated.ownership && (!match || isEmpty(match.ownership))) fields.ownership = curated.ownership;
     if (participations && participations !== (match ? match.participations : null)) fields.participations = participations;
+    if (!isEmpty(candidate.funds_raised) && (!match || isEmpty(match.capital_investi))) {
+      fields.capital_investi = candidate.funds_raised;
+    }
+    if (!isEmpty(candidate.main_acquisitions) && (!match || isEmpty(match.acquisitions))) {
+      fields.acquisitions = candidate.main_acquisitions;
+    }
 
     decisions.push({
       enterprise_id: candidate.id,
