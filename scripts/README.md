@@ -34,6 +34,13 @@ Les scripts s'appuient sur quatre modules communs plutôt que de redupliquer leu
 | `normalize_competitor_names.js` | oui | Déduplique et normalise `main_competitors`. |
 | `migrate_investors_from_enterprises.js` | oui | Déplace vers `investors` les fiches dont l'activité principale est de déployer du capital, en reportant les citations dans `participations`. Option `--ids` pour les cas hors `organization_type = 'Investor'`. |
 | `import_af_complements.js` | oui | Importe un ou plusieurs CSV passés avec `--source`, ignore les sources identiques et écrit un audit sous `exports/`. |
+| `import_complement_iren.py` | oui | Importe les trois CSV de `complementIren/` (aéronautique, jeux vidéo, BI) avec données curées, remplissage des champs vides et remplacements justifiés. Audit sous `exports/`. |
+
+### Journalisation des modifications
+
+| Script | Modifie la DB | Rôle |
+|--------|:-----:|------|
+| `setup_change_log.py` | oui | Installe (idempotent) la table `change_log`, la table de contexte `change_log_context` et les triggers `INSERT/UPDATE/DELETE` sur `enterprises`. Toute modification, y compris manuelle, est journalisée (1 ligne par champ métier modifié) ; les scripts renseignent `change_log_context` (via `set_context`/`reset_context`) pour attribuer leurs écritures, sinon `source = 'unattributed'`. Champs non suivis : `logo_url`, `sector_domains`, `created_at`, `updated_at`. |
 
 ### Relations et enrichissement
 

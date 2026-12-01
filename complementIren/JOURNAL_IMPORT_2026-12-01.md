@@ -1,0 +1,84 @@
+# Journal des opérations — Import complementIren
+
+**Date :** 2026-12-01
+**Opérateur :** import automatisé (`scripts/import_complement_iren.py`), supervision Copilot
+**Sauvegarde préalable :** `database_backups/database_2026-12-01_before_complementIren.db`
+**Audit détaillé :** `exports/complement_iren_import_audit.json`
+**Journal en base :** table `change_log` (143 lignes attribuées à cet import)
+
+---
+
+## 1. Sources
+
+| Fichier | Lignes | Domaine | Langue | Particularités |
+|---|---:|---|---|---|
+| `ISE_Licia_Shi.csv` | 17 | IA pour l'aéronautique (maintenance prédictive, opérations aériennes, avionique autonome) | EN | Schéma déjà aligné sur `enterprises`, secteurs déjà canoniques, sources primaires citées |
+| `Video_Game_Publishers_Key_Players_guerreau.csv` | 36 | Éditeurs de jeux vidéo mondiaux | EN | Séparateur `;`, finances en texte narratif (parsées/curées en USD M) |
+| `acteurs_business_intelligence_ (1).csv` | 32 | Acteurs de la Business Intelligence | FR | Contenu intégralement traduit en anglais pour la base, finances converties (€→$ ×1,13) |
+
+Fiabilité estimée : 0,60–0,80 (batches de recherche étudiante citant des sources primaires ; faits datés 2025–2026).
+
+## 2. Résultat global
+
+| Opération | Nombre |
+|---|---:|
+| Créations (`is_validated = 3`) | **75** |
+| Fiches existantes enrichies (champs vides remplis) | **10** |
+| Remplacements justifiés (champ par champ) | **14** |
+| Ambiguïtés non résolues | 0 |
+| `enterprises` avant → après | 4417 → **4492** |
+
+Rejeu de l'aperçu après application : **0 création, 0 mise à jour** (import idempotent vérifié).
+
+## 3. Correspondances avec des fiches existantes
+
+| Source | Fiche existante | Traitement |
+|---|---|---|
+| Odysight.ai (ISE) | #196 `Odysight.ai` | Remplissage : année, ville, finances, statut, listes |
+| Donecle (ISE) | #2086 `DONECLE` | Renommage canonique → `Donecle`, description stub remplacée, secteurs enrichis |
+| NetEase (VG) | #3033 `NetEase` | Capitalisation remplie ; CA et résultat FY2025 remplacés (plus récents) |
+| Amplitude (BI) | #2212 `Amplitude` | Finances 2025/2026 remplacées (plus récentes) ; `organization_type` corrigé (cotée Nasdaq depuis 2021) |
+| Mixpanel (BI) | #2468 `Mixpanel` | Enrichissement complet, description stub remplacée |
+| Alteryx (BI) | #2208 `Alterx` | **Correction de typo d'import** → `Alteryx`, enrichissement complet |
+| IBM (BI) | #15 `IBM` | Résultat net 2025 rempli uniquement (fiche déjà complète) |
+| SAP (BI) | #1739 `SAP` | Enrichissement complet (pays, ville, année, finances, listes) |
+| Dataiku (BI) | #16 `Dataiku` | Ville remplie ; `funds_raised` 600 → 833 (cumul série F, plus complet) |
+| Celonis (BI) | #223 `Celonis` | Partenariats remplis uniquement (fiche déjà complète) |
+
+## 4. Décisions éditoriales notables
+
+- **Sony Interactive Entertainment** créée comme entité opérationnelle distincte de la fiche stub `Sony` (#2135), conformément à `conventions.md` (entités opérationnelles vs corporate).
+- **Noms canoniques** : `NCSoft` (renommée NC en 2026, noté en description), `Pullup Entertainment`, `Everplay Group`, `Roblox`, `Kadokawa`, `Konami`, `Bandai Namco`, `Square Enix`, `Sega Sammy`, `Koei Tecmo`, `Merlin Labs` (évite la collision avec Leroy Merlin), `Strategy (ex-MicroStrategy)`, `Zoho Corporation`, `Cloud Software Group`, `Yellowfin`.
+- **Capitalisation** : capitalisation boursière pour les cotées ; dernière valorisation connue pour les non-cotées (pratique existante du repo : Dataiku, Celonis). Cas notés : EA (55 000 = valeur du LBO 2026), Supercell (10 200 = valorisation 2016, ancienne), Nacon (9 = cotation d'août 2026, en redressement judiciaire).
+- **`funds_raised` laissé NULL pour les éditeurs de jeux vidéo** : la source décrit des IPO/augmentations ponctuelles, pas des cumuls fiables.
+- **Valeurs écartées (non fiables)** : profit Qlik « 22,6 k€ », profit GoodData « 19,2 K € », CA Pyramid Analytics et Hex (« fiabilité faible » dans la source), tous laissés NULL.
+- **Sites web non fournis par les sources VG/BI** : laissés NULL (pas d'inférence).
+- **Statuts** : `Acquired` pour Daedalean (Destinus, 2026), Yellowfin (Idera, 2022), Grow.com (Epicor, 2022), Datapine (RIB Software, année inconnue → `end_year` NULL).
+- Fiches avec `is_validated` préexistant conservé (IBM #15 : 2 ; Alteryx #2208 : 1) ; toutes les créations à 3.
+
+## 5. Infrastructure de journalisation ajoutée (`change_log`)
+
+À la demande de l'utilisateur, la base conserve désormais un historique des modifications :
+
+- **`change_log`** : 1 ligne par création, par champ modifié, par suppression — avec `source`, `description` (justification), `created_at`.
+- **`change_log_context`** : table de contexte (1 ligne) que les scripts remplissent avant d'écrire pour attribuer leurs modifications.
+- **Triggers** `AFTER INSERT / UPDATE / DELETE` sur `enterprises` : **toute modification future, y compris manuelle, est journalisée** (source `unattributed` si le contexte n'est pas renseigné). Champs techniques/dérivés non suivis : `logo_url`, `sector_domains`, `created_at`, `updated_at`.
+- Installation/réinstallation idempotente : `python scripts/setup_change_log.py`.
+
+Répartition des 143 lignes de cet import : 75 `create`, 68 `update` (54 remplissages + 14 remplacements justifiés), attribuées fichier par fichier.
+
+## 6. Validations effectuées
+
+- `PRAGMA integrity_check` : **ok**
+- Comptage : 4417 → 4492 (+75, conforme à l'aperçu)
+- Aucun label sectoriel hors ontologie (`public/sector_ontology.csv`) sur les fiches touchées
+- Aucun artefact d'encodage (`Ã`, `â€™`, `�`) sur les fiches créées
+- `sector_domains` régénéré via `node scripts/backfill_sector_domains.js --apply` (77 fiches) ; les 2 fiches restantes sans domaine (`ALFA AI`/« Sport », `Datasnipper`/« Audit ») sont **antérieures à cet import**
+- Rejeu de l'import : zéro nouvelle opération (idempotence)
+
+## 7. Points en attente / à suivre
+
+- `database.db` comportait des modifications non commitées **avant** cet import (constat `git status` initial) ; elles sont incluses dans le commit.
+- Étapes recommandées après import (cf. `scripts/README.md`) non exécutées ici : `normalize_all_entity_lists.js` pour aligner les listes `main_investors` / `main_competitors` / `strategic_partnerships` sur les noms canoniques.
+- La description d'Amplitude (#2212) contient du texte français hérité d'un ancien import ; ville en base « Palo Alto » vs « San Francisco » selon la source BI — non modifiée (fiche `is_validated = 1`), à arbitrer.
+- Fiche stub `Sony` (#2135) toujours minimale ; fiche `Zoho recruit` (#3634) pourrait être rattachée à `Zoho Corporation`.
