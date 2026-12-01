@@ -114,3 +114,26 @@ Périmètre : interfaces cerveau-machine (Neuralink, Synchron, Paradromics, Neur
 Décisions : `Science Corp` → nom canonique `Science Corporation` ; cotées en Bourse d'après la source : NeuroPace, Alto Neuroscience, Talkspace ; secteurs curés sur l'ontologie (MedTech, HealthTech, Hardware, Voice & Audio AI, Digital Twins…). Sauvegarde préalable : `database_backups/database_2026-12-01_before_neuro_batch.db`.
 
 Validations : rejeu 0 opération (124 skips), `PRAGMA integrity_check` ok, 0 mojibake, 0 label hors ontologie, `sector_domains` régénéré (38 fiches), listes normalisées (1 fiche). `change_log` : 412 lignes au total, lot attribué à `companies_ai_neuroscience_psychology.csv`.
+
+## 10. Addendum (même jour) — Lots 3 à 6 : GEO, photonique, robotique, données d'annotation
+
+Quatre nouvelles sources déposées par l'utilisateur et importées après son accord (options : fusion des deux fichiers robotique, feuilles d'analyse Excel ignorées, fusion des doublons pré-existants). Les re-dépôts d'`ISE_Licia_Shi.csv`, `Video_Game_Publishers_Key_Players.csv` et `acteurs_business_intelligence_ (1).csv` sont **identiques octet pour octet aux archives** (hash SHA-256) et n'ont pas été retraités.
+
+| Source | Entités | Créations | Enrichies | Particularités |
+|---|---:|---:|---:|---|
+| `GEO_market VF - Jiahe et Robinson.csv` | 37 | 28 | 9 | Marché GEO/SEO IA ; secteurs dérivés d'`apriori_segment` ; colonnes `notable_customers`/`sources`/`confidence_notes` non importées (pas de champ cible) |
+| `Database_Photonics_Interconnect_Beroud_Faroux_Marcilhacy.csv` | 35 | 29 | 6 | Interconnexions photoniques data-center ; tous cotés (cap au 6 oct 2026) |
+| `robotics-companies-corrected.csv` (canonique) + `Robotic_Arms_Key_Players.csv` (complément, cp1252) | 43 après dédoublonnage | 37 | 6 | 6 variantes mappées (Yaskawa/Motoman, OMRON, SIASUN, DENSO WAVE, Mitsubishi FA, HD Hyundai) ; cap/CA **groupe** retirés des fiches divisions (ABB Robotics, Kawasaki Robotics, Epson Robots, OMRON Robotics, Yamaha Motor Robotics → `Subsidiary`) ; valeurs incohérentes écartées (profit Universal Robots 554 > CA 293 ; profit DENSO WAVE = net groupe) |
+| `ai_data_companies_comparison.xlsx` (feuilles « My DB » + « Main actors ») | 65 | 42 | 23 | Données d'annotation IA ; secteurs dérivés de la feuille « Segments and tiers » ; feuilles d'analyse non importées ; licensors de contenu classés Media & Entertainment + Data |
+
+**Fusions de doublons pré-existants** (sauvegarde `database_2026-12-01_before_lot3_merges.db`) :
+- `Marvell` #2450 (stub) → `Marvell Technology` #1644 ; partnerships rebranchées (1) et dédupliquées (1)
+- `Huggingface` #2153 (stub) → `Hugging Face` #7 (+ VLLM ajouté aux concurrents) ; partnerships rebranchées (1) et dédupliquées (1)
+
+**Corrections de casse canonique** : `Fanuc`→`FANUC`, `SE ranking`→`SE Ranking`, `similarweb`→`Similarweb`, `Cloudfactory`→`CloudFactory`, `Superannotate`→`SuperAnnotate`, `Telus digital`→`TELUS Digital`, `Tower semiconductor`→`Tower Semiconductor`.
+
+**Assainissement** : bug `'NA (listed)'`→`'NA'` corrigé dans `clean_list` ; purge générale des placeholders `NA`/`N/A`/`N/D` → NULL sur les colonnes texte (112 valeurs, dont 22 `organization_type` antérieurs à ces imports).
+
+Résultat : `enterprises` 4527 → **4663** (+136 créations, 44 enrichissements, 7 renommages). Rejeu : 0 opération sur 304 lignes sources (idempotent). `PRAGMA integrity_check` ok, 0 mojibake, 0 label hors ontologie, `sector_domains` régénéré (143 fiches), listes normalisées (15 fiches). `change_log` : 1003 lignes.
+
+À suivre : fiches division vs groupe (`Mitsubishi Electric` #3277 groupe conservé tel quel, division `Mitsubishi Electric FA` créée) ; les re-dépôts dupliqués à la racine de `complementIren/` peuvent être supprimés ou archivés.

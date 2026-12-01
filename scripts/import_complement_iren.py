@@ -59,12 +59,40 @@ def num(v):
     if v is None:
         return None
     v = str(v).strip()
-    if v in ('', 'NA', 'N/A', 'Non communiqué', 'null'):
+    if v in ('', 'NA', 'N/A', 'N/D', 'Non communiqué', 'null', 'None'):
         return None
     try:
         return float(v)
     except ValueError:
         return None
+
+
+def num_eu(v):
+    """Numeric with European decimal comma (robotics-companies-corrected.csv)."""
+    if v is None:
+        return None
+    v = str(v).strip().replace(' ', '')
+    if v in ('', 'NA', 'N/A', 'N/D'):
+        return None
+    try:
+        return float(v.replace(',', '.'))
+    except ValueError:
+        return None
+
+
+def first_year(v):
+    """Extract the first plausible 4-digit year from free text."""
+    m = re.search(r'\b(1[89]\d\d|20\d\d)\b', str(v or ''))
+    return int(m.group(1)) if m else None
+
+
+def clean_country(v):
+    """Canonical single country: strip parentheticals, keep primary of 'A / B'."""
+    if not v:
+        return None
+    v = re.sub(r'\([^)]*\)', '', str(v))
+    v = v.split('/')[0].strip().rstrip(',')
+    return v or None
 
 
 def clean_list(v):
@@ -74,7 +102,7 @@ def clean_list(v):
     v = re.sub(r'\([^)]*\)', '', str(v))
     v = v.replace(' / ', ', ').replace(';', ',')
     parts = [p.strip(' .') for p in v.split(',')]
-    parts = [p for p in parts if p]
+    parts = [p for p in parts if p and p.upper() not in ('NA', 'N/A', 'N/D', 'NONE')]
     seen, out = set(), []
     for p in parts:
         if p.lower() not in seen:
@@ -83,12 +111,22 @@ def clean_list(v):
     return ', '.join(out) if out else None
 
 
-def read_csv(filename, delimiter):
+def clean_city(v):
+    """City from free text: strip parentheticals and region suffix, NA -> None."""
+    if not v:
+        return None
+    v = re.sub(r'\([^)]*\)', '', str(v)).split(',')[0].strip()
+    if not v or v.upper() in ('NA', 'N/A', 'N/D'):
+        return None
+    return v
+
+
+def read_csv(filename, delimiter, encoding='utf-8-sig'):
     # Source files may be archived after an applied import (complementIren/Archives_Iren)
     path = os.path.join(FOLDER, filename)
     if not os.path.exists(path):
         path = os.path.join(FOLDER, 'Archives_Iren', filename)
-    with open(path, encoding='utf-8-sig', newline='') as f:
+    with open(path, encoding=encoding, newline='') as f:
         return list(csv.DictReader(f, delimiter=delimiter))
 
 # --------------------------------------------------------------------------- curated data
@@ -115,6 +153,13 @@ NAME_OVERRIDES = {
     'IBM (Cognos Analytics)': 'IBM',
     'SAP (SAP Analytics Cloud / BusinessObjects)': 'SAP',
     'Science Corp': 'Science Corporation',
+    # robotics batch
+    'Yaskawa Electric / Motoman': 'Yaskawa Electric',
+    'SIASUN Robot & Automation': 'Siasun Robot & Automation',
+    'DAIHEN / OTC': 'DAIHEN',
+    # AI data annotation batch (xlsx)
+    'HumanSignal (Label Studio)': 'HumanSignal',
+    'Explosion (spaCy / Prodigy)': 'Explosion',
 }
 
 OWNERSHIP_TO_ORG = {
@@ -313,6 +358,102 @@ NEURO = {
     'Cambridge Cognition': dict(sectors=['HealthTech', 'SaaS'], org='Private company'),
 }
 
+# GEO/AI-search marketing batch: sectors derived from the source's apriori_segment.
+GEO_SEGMENT_SECTORS = {
+    'service agency': ['Marketing', 'Professional Services'],
+    'pure GEO player': ['Marketing', 'SaaS'],
+    'established platform': ['Marketing', 'SaaS'],
+    'undetermined': ['Marketing', 'SaaS'],
+}
+GEO_PUBLIC = {'Yext', 'Similarweb', 'Semrush'}  # listed per source financials
+
+# Photonics/interconnect batch: all listed players; sector by activity group.
+PHO_EQUIPMENT = {'Keysight Technologies', 'Teradyne', 'FormFactor', 'Aehr Test Systems', 'AIXTRON', 'Riber', 'Veeco Instruments', 'Oxford Instruments', 'BE Semiconductor Industries'}
+PHO_FOUNDRY = {'GlobalFoundries', 'Tower Semiconductor', 'UMC', 'X-FAB', 'Soitec', 'IQE', 'AXT'}
+PHO_OPTICS = {'Zhongji Innolight', 'Eoptolink', 'Applied Optoelectronics', 'Accelink Technologies', 'Coherent', 'Lumentum', 'POET Technologies', 'Sivers Semiconductors', 'Fabrinet', 'Fujikura', 'Furukawa Electric', 'Sumitomo Electric'}
+
+# Robotics batch. corrected file is authoritative; overrides below fix
+# group-level figures wrongly attached to division records (cap/revenue set to
+# the division figure from Robotic_Arms_Key_Players.csv, or None when only the
+# parent group figure exists) and organisation types.
+ROB_FIX = {
+    'ABB Robotics': dict(cap=None, rev=2300, profit=None, org='Subsidiary'),
+    'KUKA': dict(org='Subsidiary'),  # Midea-owned, delisted
+    'Kawasaki Robotics': dict(cap=None, rev=620, profit=None, org='Subsidiary'),
+    'Mitsubishi Electric FA': dict(cap=None, rev=5300, profit=None, org='Subsidiary'),
+    'DENSO WAVE': dict(profit=None, org='Subsidiary'),  # profit column held DENSO group net income
+    'Epson Robots': dict(cap=None, rev=1370, profit=None, org='Subsidiary'),
+    'OMRON Robotics': dict(cap=None, rev=None, profit=None, org='Subsidiary'),
+    'Yamaha Motor Robotics': dict(cap=None, rev=None, profit=None, org='Subsidiary'),
+    'Universal Robots': dict(profit=None, org='Subsidiary'),  # profit column (554 > revenue 293) implausible
+    'Comau': dict(org='Private company'),
+    'Stäubli Robotics': dict(org='Private company'),
+    'IAI Corporation': dict(org='Private company'),
+    'Sepro Group': dict(org='Private company'),
+    'WITTMANN Group': dict(org='Private company'),
+}
+
+# arms rows equivalent to a corrected row (deduplicated; corrected wins)
+ROB_ARMS_EQUIV = {
+    'Yaskawa Electric': 'Yaskawa Electric / Motoman',
+    'Omron Robotics': 'OMRON Robotics',
+    'Siasun Robot & Automation': 'SIASUN Robot & Automation',
+    'Denso Robotics': 'DENSO WAVE',
+    'Mitsubishi Electric': 'Mitsubishi Electric FA',
+    'Hyundai Robotics': 'HD Hyundai Robotics',
+}
+
+# arms-only entities: curated numerics (narrative financials in the source)
+ROB_ARMS_DATA = {
+    'Aubo Robotics': dict(cap=320, rev=48, profit=None, org='Private company'),
+    'Carl Cloos Schweisstechnik': dict(cap=None, rev=260, profit=None, org='Subsidiary'),
+    'Dobot': dict(cap=1300, rev=69, profit=-12, org='Publicly traded company'),
+    'Elite Robots': dict(cap=None, rev=None, profit=None, org='Private company'),
+    'Festo': dict(cap=None, rev=3800, profit=None, org='Private company'),
+    'Hanwha Robotics': dict(cap=None, rev=8, profit=-22, org='Subsidiary'),
+    'IGM Robotic Systems': dict(cap=None, rev=None, profit=None, org='Private company'),
+    'JAKA Robotics': dict(cap=500, rev=56, profit=0.9, org='Private company'),
+    'Kinova': dict(cap=None, rev=None, profit=None, org='Private company'),
+    'Mecademic': dict(cap=None, rev=None, profit=None, org='Private company'),
+    'Schunk': dict(cap=None, rev=630, profit=None, org='Private company'),
+}
+ROB_SECTORS_DEFAULT = ['Robotics', 'Industrial & Manufacturing']
+ROB_SECTORS = {
+    'Delta Electronics': ['Hardware', 'Industrial & Manufacturing', 'Robotics'],
+    'HIWIN Technologies': ['Industrial & Manufacturing', 'Robotics', 'Hardware'],
+    'Inovance Technology': ['Industrial & Manufacturing', 'Robotics', 'Automation'],
+}
+
+
+def xlsx_segment_sectors(segment):
+    s = (segment or '').lower()
+    if 'marketplace' in s:
+        return ['Data', 'SaaS']
+    if 'crowd' in s or 'managed' in s or 'outsourc' in s or 'expert' in s or 'workforce' in s:
+        return ['Data', 'Professional Services']
+    if 'licens' in s or 'content' in s or 'rights' in s:
+        return ['Media & Entertainment', 'Data']
+    if 'web' in s or 'crawl' in s or 'scrap' in s:
+        return ['Data', 'SaaS']
+    if 'tool' in s or 'software' in s or 'curation' in s or 'synthetic' in s or 'platform' in s:
+        return ['Data', 'SaaS']
+    return ['Data']
+
+
+def xlsx_org(ownership_status):
+    s = (ownership_status or '').strip().lower()
+    if not s:
+        return None
+    if 'subsidiar' in s or 'amazon' in s and 'mechanical' in s:
+        return 'Subsidiary'
+    if s.startswith('public'):
+        return 'Publicly traded company'
+    if 'non-profit' in s or 'nonprofit' in s:
+        return 'NGO'
+    if s.startswith('private'):
+        return 'Private company'
+    return None
+
 # Field-level justified replacements on existing records:
 # (enterprise_id, field, new_value, reason)
 REPLACEMENTS = [
@@ -322,6 +463,14 @@ REPLACEMENTS = [
     (2208, 'name', 'Alteryx', "Fix import typo: 'Alterx' stub created from Dataiku competitor list is Alteryx"),
     (2208, 'description', None, 'Replace competitor-list stub with sourced factual description'),
     (2208, 'sector', None, 'Enrich generic ICT stub label with source labels (append)'),
+    # canonical casing fixes for records matched by the lot-3 batches
+    (2332, 'name', 'FANUC', 'Official all-caps spelling (FANUC Corporation)'),
+    (2552, 'name', 'SE Ranking', 'Canonical casing of the product/company name'),
+    (2676, 'name', 'Similarweb', 'Canonical casing of the company name'),
+    (1676, 'name', 'CloudFactory', 'Canonical casing of the company name'),
+    (1678, 'name', 'SuperAnnotate', 'Canonical casing of the company name'),
+    (1674, 'name', 'TELUS Digital', 'Canonical casing of the company name'),
+    (3829, 'name', 'Tower Semiconductor', 'Canonical casing of the company name'),
     (3033, 'revenue_millions', 16100, 'FY2025 group revenue (RMB 112.6B), more recent than stored FY value'),
     (3033, 'profit_millions', 4800, 'FY2025 net income attributable to shareholders (RMB 33.8B), more recent'),
     (2212, 'capitalization', 1700, 'Market cap as of 2026-09-30, more recent than stored value'),
@@ -444,6 +593,161 @@ def build_neuro_records():
         ))
     return recs
 
+def build_geo_records():
+    rows = read_csv('GEO_market VF - Jiahe et Robinson.csv', ',')
+    recs = []
+    for r in rows:
+        src_name = r['company_name'].strip()
+        name = NAME_OVERRIDES.get(src_name, src_name)
+        desc = '\n\n'.join(p.strip() for p in (r['history'], r['value_proposition'], r['business_model']) if p and p.strip())
+        sectors = GEO_SEGMENT_SECTORS.get(r['apriori_segment'].strip(), ['Marketing', 'SaaS'])
+        recs.append(dict(
+            source='GEO_market VF - Jiahe et Robinson.csv', source_name=src_name, name=name,
+            sector=', '.join(sectors), country=clean_country(r['country']),
+            headquarter_city=(r['headquarters_city'].strip() or None),
+            founded_year=first_year(r['founding_date']),
+            description=desc, website=None,
+            capitalization=num(r['market_capitalization (M$)']),
+            funds_raised=num(r['funds_raised (en M$)']),
+            revenue_millions=num(r['revenue (en M$)']),
+            profit_millions=num(r['profit (en M$)']),
+            main_investors=clean_list(r['main_investors']),
+            main_competitors=clean_list(r['main_competitors']),
+            strategic_partnerships=clean_list(r['main_partners']),
+            company_status='Active', end_year=None, end_reason=None,
+            organization_type='Publicly traded company' if src_name in GEO_PUBLIC else None,
+        ))
+    return recs
+
+
+def build_photonics_records():
+    rows = read_csv('Database_Photonics_Interconnect_Beroud_Faroux_Marcilhacy.csv', ',')
+    recs = []
+    for r in rows:
+        src_name = r['Name'].strip()
+        name = NAME_OVERRIDES.get(src_name, src_name)
+        desc = '\n\n'.join(p.strip() for p in (r['History'], r['Value proposition'], r['Business model']) if p and p.strip())
+        if src_name in PHO_EQUIPMENT:
+            sectors = ['Semiconductors', 'Industrial & Manufacturing']
+        elif src_name in PHO_FOUNDRY:
+            sectors = ['Semiconductors']
+        elif src_name in PHO_OPTICS:
+            sectors = ['Semiconductors', 'Hardware', 'Infrastructure']
+        else:
+            sectors = ['Semiconductors', 'Hardware']
+        cap = num(r['Market capitalization (USD million, 6 October 2026)'])
+        recs.append(dict(
+            source='Database_Photonics_Interconnect_Beroud_Faroux_Marcilhacy.csv', source_name=src_name, name=name,
+            sector=', '.join(sectors), country=clean_country(r['Country']),
+            headquarter_city=(r['Headquarters city'].strip() or None),
+            founded_year=first_year(r['Founding date']),
+            description=desc, website=None,
+            capitalization=cap, funds_raised=num(r['Funds raised']),
+            revenue_millions=num(r['Revenue']), profit_millions=num(r['Profit']),
+            main_investors=clean_list(r['Main investors']),
+            main_competitors=clean_list(r['Main competitors']),
+            strategic_partnerships=clean_list(r['Main partners']),
+            company_status='Active', end_year=None, end_reason=None,
+            organization_type='Publicly traded company' if cap is not None else None,
+        ))
+    return recs
+
+
+def build_robotics_records():
+    corrected = read_csv('robotics-companies-corrected.csv', ';', encoding='cp1252')
+    arms = read_csv('Robotic_Arms_Key_Players.csv', ';', encoding='cp1252')
+    recs = []
+    covered = set()
+    for r in corrected:
+        src_name = r['name'].strip()
+        covered.add(norm_name(src_name))
+        fix = ROB_FIX.get(src_name, {})
+        name = NAME_OVERRIDES.get(src_name, src_name)
+        org = fix.get('org') or ('Publicly traded company' if r['organization_type'].strip() == 'Public' else 'Private company')
+        recs.append(dict(
+            source='robotics-companies-corrected.csv', source_name=src_name, name=name,
+            sector=', '.join(ROB_SECTORS.get(src_name, ROB_SECTORS_DEFAULT)),
+            country=clean_country(r['country']),
+            headquarter_city=(r['headquarter_city'].strip() or None),
+            founded_year=int(r['founded_year']) if r['founded_year'].strip().isdigit() else None,
+            description=r['description'].strip(), website=None,
+            capitalization=fix['cap'] if 'cap' in fix else num_eu(r['capitalization']),
+            funds_raised=num_eu(r['funds_raised']),
+            revenue_millions=fix['rev'] if 'rev' in fix else num_eu(r['revenue_millions']),
+            profit_millions=fix['profit'] if 'profit' in fix else num_eu(r['profit_millions']),
+            main_investors=clean_list(r['main_investors']),
+            main_competitors=clean_list(r['main_competitors']),
+            strategic_partnerships=clean_list(r['strategic_partnerships']),
+            company_status='Active', end_year=None, end_reason=None,
+            organization_type=org,
+        ))
+    for r in arms:
+        src_name = r['Company'].strip()
+        if src_name in ROB_ARMS_EQUIV or norm_name(src_name) in covered:
+            continue  # covered by the corrected file (canonical source)
+        cur = ROB_ARMS_DATA[src_name]
+        name = NAME_OVERRIDES.get(src_name, src_name)
+        desc = '\n\n'.join(p.strip() for p in (r['History'], r['Value proposition'], r['Business model']) if p and p.strip())
+        recs.append(dict(
+            source='Robotic_Arms_Key_Players.csv', source_name=src_name, name=name,
+            sector=', '.join(ROB_SECTORS.get(src_name, ROB_SECTORS_DEFAULT)),
+            country=clean_country(r['Country']),
+            headquarter_city=(r['Headquarters city'].strip() or None),
+            founded_year=first_year(r['Founding date']),
+            description=desc, website=None,
+            capitalization=cur['cap'], funds_raised=None,
+            revenue_millions=cur['rev'], profit_millions=cur['profit'],
+            main_investors=clean_list(r['Main investors']),
+            main_competitors=clean_list(r['Main competitors']),
+            strategic_partnerships=clean_list(r['Main partners']),
+            company_status='Active', end_year=None, end_reason=None,
+            organization_type=cur['org'],
+        ))
+    return recs
+
+
+def build_dataannot_records():
+    import openpyxl
+    path = os.path.join(FOLDER, 'ai_data_companies_comparison.xlsx')
+    if not os.path.exists(path):
+        path = os.path.join(FOLDER, 'Archives_Iren', 'ai_data_companies_comparison.xlsx')
+    wb = openpyxl.load_workbook(path, read_only=True)
+    segments = {}
+    seg_rows = list(wb['Segments and tiers'].iter_rows(values_only=True))
+    for row in seg_rows[1:]:
+        if row and row[0] and row[1] and len(str(row[0])) < 80:
+            segments[str(row[0]).strip()] = str(row[1]).strip()
+    recs = []
+    for sheet in ('My DB', 'Main actors'):
+        rows = list(wb[sheet].iter_rows(values_only=True))
+        header = [str(c).strip() for c in rows[0]]
+        for row in rows[1:]:
+            if not row or not row[0]:
+                continue
+            r = dict(zip(header, [('' if c is None else str(c).strip()) for c in row]))
+            src_name = r['name']
+            name = NAME_OVERRIDES.get(src_name, src_name)
+            desc = '\n\n'.join(p for p in (r.get('history', ''), r.get('value_proposition', ''), r.get('business_model', '')) if p)
+            sectors = xlsx_segment_sectors(segments.get(src_name))
+            recs.append(dict(
+                source=f'ai_data_companies_comparison.xlsx [{sheet}]', source_name=src_name, name=name,
+                sector=', '.join(sectors), country=clean_country(r.get('country')),
+                headquarter_city=clean_city(r.get('headquarter_city')),
+                founded_year=first_year(r.get('founded_year')),
+                description=desc, website=None,
+                capitalization=num(r.get('capitalization_musd')),
+                funds_raised=num(r.get('funds_raised_musd')),
+                revenue_millions=num(r.get('revenue_musd')),
+                profit_millions=num(r.get('profit_musd')),
+                main_investors=clean_list(r.get('main_investors')),
+                main_competitors=clean_list(r.get('main_competitors')),
+                strategic_partnerships=clean_list(r.get('main_partners')),
+                company_status='Active', end_year=None, end_reason=None,
+                organization_type=xlsx_org(r.get('ownership_status')),
+            ))
+    wb.close()
+    return recs
+
 # --------------------------------------------------------------------------- main
 
 def main():
@@ -452,7 +756,9 @@ def main():
     args = ap.parse_args()
 
     ontology = load_ontology()
-    records = build_ise_records() + build_vg_records() + build_bi_records() + build_neuro_records()
+    records = (build_ise_records() + build_vg_records() + build_bi_records()
+               + build_neuro_records() + build_geo_records() + build_photonics_records()
+               + build_robotics_records() + build_dataannot_records())
 
     # sector validation
     bad = []
@@ -614,7 +920,12 @@ def main():
                 'complementIren/ISE_Licia_Shi.csv',
                 'complementIren/Video_Game_Publishers_Key_Players_guerreau.csv',
                 "complementIren/acteurs_business_intelligence_ (1).csv",
-                'complementIren/companies_ai_neuroscience_psychology.csv'],
+                'complementIren/companies_ai_neuroscience_psychology.csv',
+                'complementIren/GEO_market VF - Jiahe et Robinson.csv',
+                'complementIren/Database_Photonics_Interconnect_Beroud_Faroux_Marcilhacy.csv',
+                'complementIren/robotics-companies-corrected.csv',
+                'complementIren/Robotic_Arms_Key_Players.csv',
+                'complementIren/ai_data_companies_comparison.xlsx'],
                 reliability='0.60-0.80 (student research batches citing primary sources, facts 2025-2026)',
                 eur_usd_rate=EUR, operations=audit), f, ensure_ascii=False, indent=2)
         print(f'audit written to {AUDIT_PATH}')
