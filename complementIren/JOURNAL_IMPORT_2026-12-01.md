@@ -98,3 +98,19 @@ Exécution de `node scripts/normalize_all_entity_lists.js` demandée par l'utili
 **Application** : 186 fiches modifiées (casse et espaces des noms dans `main_investors`, `main_competitors`, `strategic_partnerships`, `main_acquisitions`, `participation` : `NVIDIA`→`Nvidia`, `INtel`→`Intel`, `Deepmind`→`DeepMind`, `Z.ai`→`Z.AI`, `H company`→`H Company`, etc.). Rejeu : 0 fiche à modifier (idempotent). `PRAGMA integrity_check` : ok.
 
 **Journalisation** : les 222 changements de champs + la suppression et le renommage sont tracés dans `change_log` (source `scripts/normalize_all_entity_lists.js` via la table de contexte, et `manual curation (Copilot session 2026-12-01)` pour les correctifs) — première validation grandeur nature du mécanisme de triggers, y compris pour un script Node non instrumenté.
+
+## 9. Addendum (même jour) — Lot 2 : IA × neurosciences / psychologie
+
+Nouveau fichier déposé par l'utilisateur : `companies_ai_neuroscience_psychology.csv` (39 lignes, anglais, finances déjà numériques en USD M). Les trois CSV du premier lot ont été archivés dans `Archives_Iren/` (le script gère désormais ce repli, l'import reste rejouable).
+
+| Opération | Nombre |
+|---|---:|
+| Créations (`is_validated = 3`) | **38** |
+| Enrichissement | **1** (`Ellipsis Health` #2928 : capitalisation, CA, statut, listes — `funds_raised` existant 75 conservé face aux 31 de la source) |
+| `enterprises` | 4491 → **4529** |
+
+Périmètre : interfaces cerveau-machine (Neuralink, Synchron, Paradromics, NeuroPace…), EEG/neuro-imagerie (Kernel, Emotiv, Bitbrain…), biomarqueurs cognitifs et vocaux (Beacon Biosignals, Kintsugi, Canary Speech…), santé mentale IA (Woebot Health, Wysa, Lyra Health, Spring Health, Headspace…), thérapies numériques (Akili Interactive, Click Therapeutics…).
+
+Décisions : `Science Corp` → nom canonique `Science Corporation` ; cotées en Bourse d'après la source : NeuroPace, Alto Neuroscience, Talkspace ; secteurs curés sur l'ontologie (MedTech, HealthTech, Hardware, Voice & Audio AI, Digital Twins…). Sauvegarde préalable : `database_backups/database_2026-12-01_before_neuro_batch.db`.
+
+Validations : rejeu 0 opération (124 skips), `PRAGMA integrity_check` ok, 0 mojibake, 0 label hors ontologie, `sector_domains` régénéré (38 fiches), listes normalisées (1 fiche). `change_log` : 412 lignes au total, lot attribué à `companies_ai_neuroscience_psychology.csv`.

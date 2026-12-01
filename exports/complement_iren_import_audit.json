@@ -3,7 +3,8 @@
   "sources": [
     "complementIren/ISE_Licia_Shi.csv",
     "complementIren/Video_Game_Publishers_Key_Players_guerreau.csv",
-    "complementIren/acteurs_business_intelligence_ (1).csv"
+    "complementIren/acteurs_business_intelligence_ (1).csv",
+    "complementIren/companies_ai_neuroscience_psychology.csv"
   ],
   "reliability": "0.60-0.80 (student research batches citing primary sources, facts 2025-2026)",
   "eur_usd_rate": 1.13,
@@ -11,623 +12,716 @@
     {
       "source": "ISE_Licia_Shi.csv",
       "name": "Odysight.ai",
-      "action": "updated",
-      "id": 196,
-      "fills": {
-        "organization_type": "Publicly traded company",
-        "headquarter_city": "Ramat Gan",
-        "founded_year": 2013,
-        "funds_raised": 31.8,
-        "revenue_millions": 3.0,
-        "profit_millions": -17.0,
-        "main_investors": "Public shareholders",
-        "main_competitors": "GPMS International, Safran, GE Aerospace",
-        "strategic_partnerships": "Israel Ministry of Defense, Israel Railways",
-        "company_status": "Active"
-      }
+      "action": "skipped",
+      "id": 196
     },
     {
       "source": "ISE_Licia_Shi.csv",
       "name": "Donecle",
-      "action": "updated",
-      "id": 2086,
-      "fills": {
-        "headquarter_city": "Labege",
-        "founded_year": 2015,
-        "website": "https://www.donecle.com",
-        "funds_raised": 18.7,
-        "main_investors": "IRDI Capital Investissement, SWEN Capital Partners, GSO Innovation, ARIS Occitanie, AkzoNobel",
-        "main_competitors": "Mainblades, Airbus, Voliro",
-        "company_status": "Active"
-      }
+      "action": "skipped",
+      "id": 2086
     },
     {
       "source": "ISE_Licia_Shi.csv",
       "name": "GPMS International",
-      "action": "created"
+      "action": "skipped",
+      "id": 4938
     },
     {
       "source": "ISE_Licia_Shi.csv",
       "name": "ePlane AI",
-      "action": "created"
+      "action": "skipped",
+      "id": 4939
     },
     {
       "source": "ISE_Licia_Shi.csv",
       "name": "Air Space Intelligence",
-      "action": "created"
+      "action": "skipped",
+      "id": 4940
     },
     {
       "source": "ISE_Licia_Shi.csv",
       "name": "OpenAirlines",
-      "action": "created"
+      "action": "skipped",
+      "id": 4941
     },
     {
       "source": "ISE_Licia_Shi.csv",
       "name": "Fetcherr",
-      "action": "created"
+      "action": "skipped",
+      "id": 4942
     },
     {
       "source": "ISE_Licia_Shi.csv",
       "name": "FLYR",
-      "action": "created"
+      "action": "skipped",
+      "id": 4943
     },
     {
       "source": "ISE_Licia_Shi.csv",
       "name": "Beacon AI",
-      "action": "created"
+      "action": "skipped",
+      "id": 4944
     },
     {
       "source": "ISE_Licia_Shi.csv",
       "name": "Assaia",
-      "action": "created"
+      "action": "skipped",
+      "id": 4945
     },
     {
       "source": "ISE_Licia_Shi.csv",
       "name": "Searidge Technologies",
-      "action": "created"
+      "action": "skipped",
+      "id": 4946
     },
     {
       "source": "ISE_Licia_Shi.csv",
       "name": "Daedalean",
-      "action": "created"
+      "action": "skipped",
+      "id": 4947
     },
     {
       "source": "ISE_Licia_Shi.csv",
       "name": "Reliable Robotics",
-      "action": "created"
+      "action": "skipped",
+      "id": 4948
     },
     {
       "source": "ISE_Licia_Shi.csv",
       "name": "Merlin Labs",
-      "action": "created"
+      "action": "skipped",
+      "id": 4949
     },
     {
       "source": "ISE_Licia_Shi.csv",
       "name": "Skyryse",
-      "action": "created"
+      "action": "skipped",
+      "id": 4950
     },
     {
       "source": "ISE_Licia_Shi.csv",
       "name": "Near Earth Autonomy",
-      "action": "created"
+      "action": "skipped",
+      "id": 4951
     },
     {
       "source": "ISE_Licia_Shi.csv",
       "name": "Pyka",
-      "action": "created"
+      "action": "skipped",
+      "id": 4952
     },
     {
       "source": "Video_Game_Publishers_Key_Players_guerreau.csv",
       "name": "Sony Interactive Entertainment",
-      "action": "created"
+      "action": "skipped",
+      "id": 4953
     },
     {
       "source": "Video_Game_Publishers_Key_Players_guerreau.csv",
       "name": "Nintendo",
-      "action": "created"
+      "action": "skipped",
+      "id": 4954
     },
     {
       "source": "Video_Game_Publishers_Key_Players_guerreau.csv",
       "name": "Electronic Arts",
-      "action": "created"
+      "action": "skipped",
+      "id": 4955
     },
     {
       "source": "Video_Game_Publishers_Key_Players_guerreau.csv",
       "name": "Take-Two Interactive",
-      "action": "created"
+      "action": "skipped",
+      "id": 4956
     },
     {
       "source": "Video_Game_Publishers_Key_Players_guerreau.csv",
       "name": "Ubisoft",
-      "action": "created"
+      "action": "skipped",
+      "id": 4957
     },
     {
       "source": "Video_Game_Publishers_Key_Players_guerreau.csv",
       "name": "Embracer Group",
-      "action": "created"
+      "action": "skipped",
+      "id": 4958
     },
     {
       "source": "Video_Game_Publishers_Key_Players_guerreau.csv",
       "name": "Bandai Namco",
-      "action": "created"
+      "action": "skipped",
+      "id": 4959
     },
     {
       "source": "Video_Game_Publishers_Key_Players_guerreau.csv",
       "name": "Square Enix",
-      "action": "created"
+      "action": "skipped",
+      "id": 4960
     },
     {
       "source": "Video_Game_Publishers_Key_Players_guerreau.csv",
       "name": "Capcom",
-      "action": "created"
+      "action": "skipped",
+      "id": 4961
     },
     {
       "source": "Video_Game_Publishers_Key_Players_guerreau.csv",
       "name": "Sega Sammy",
-      "action": "created"
+      "action": "skipped",
+      "id": 4962
     },
     {
       "source": "Video_Game_Publishers_Key_Players_guerreau.csv",
       "name": "Konami",
-      "action": "created"
+      "action": "skipped",
+      "id": 4963
     },
     {
       "source": "Video_Game_Publishers_Key_Players_guerreau.csv",
       "name": "Koei Tecmo",
-      "action": "created"
+      "action": "skipped",
+      "id": 4964
     },
     {
       "source": "Video_Game_Publishers_Key_Players_guerreau.csv",
       "name": "NetEase",
-      "action": "updated",
-      "id": 3033,
-      "fills": {
-        "capitalization": 76000
-      }
+      "action": "skipped",
+      "id": 3033
     },
     {
       "source": "Video_Game_Publishers_Key_Players_guerreau.csv",
       "name": "Nexon",
-      "action": "created"
+      "action": "skipped",
+      "id": 4965
     },
     {
       "source": "Video_Game_Publishers_Key_Players_guerreau.csv",
       "name": "Krafton",
-      "action": "created"
+      "action": "skipped",
+      "id": 4966
     },
     {
       "source": "Video_Game_Publishers_Key_Players_guerreau.csv",
       "name": "NCSoft",
-      "action": "created"
+      "action": "skipped",
+      "id": 4967
     },
     {
       "source": "Video_Game_Publishers_Key_Players_guerreau.csv",
       "name": "Netmarble",
-      "action": "created"
+      "action": "skipped",
+      "id": 4968
     },
     {
       "source": "Video_Game_Publishers_Key_Players_guerreau.csv",
       "name": "Roblox",
-      "action": "created"
+      "action": "skipped",
+      "id": 4969
     },
     {
       "source": "Video_Game_Publishers_Key_Players_guerreau.csv",
       "name": "Playtika",
-      "action": "created"
+      "action": "skipped",
+      "id": 4970
     },
     {
       "source": "Video_Game_Publishers_Key_Players_guerreau.csv",
       "name": "CD Projekt",
-      "action": "created"
+      "action": "skipped",
+      "id": 4971
     },
     {
       "source": "Video_Game_Publishers_Key_Players_guerreau.csv",
       "name": "Paradox Interactive",
-      "action": "created"
+      "action": "skipped",
+      "id": 4972
     },
     {
       "source": "Video_Game_Publishers_Key_Players_guerreau.csv",
       "name": "Pullup Entertainment",
-      "action": "created"
+      "action": "skipped",
+      "id": 4973
     },
     {
       "source": "Video_Game_Publishers_Key_Players_guerreau.csv",
       "name": "Nacon",
-      "action": "created"
+      "action": "skipped",
+      "id": 4974
     },
     {
       "source": "Video_Game_Publishers_Key_Players_guerreau.csv",
       "name": "Everplay Group",
-      "action": "created"
+      "action": "skipped",
+      "id": 4975
     },
     {
       "source": "Video_Game_Publishers_Key_Players_guerreau.csv",
       "name": "Devolver Digital",
-      "action": "created"
+      "action": "skipped",
+      "id": 4976
     },
     {
       "source": "Video_Game_Publishers_Key_Players_guerreau.csv",
       "name": "Kadokawa",
-      "action": "created"
+      "action": "skipped",
+      "id": 4977
     },
     {
       "source": "Video_Game_Publishers_Key_Players_guerreau.csv",
       "name": "Perfect World",
-      "action": "created"
+      "action": "skipped",
+      "id": 4978
     },
     {
       "source": "Video_Game_Publishers_Key_Players_guerreau.csv",
       "name": "37 Interactive Entertainment",
-      "action": "created"
+      "action": "skipped",
+      "id": 4979
     },
     {
       "source": "Video_Game_Publishers_Key_Players_guerreau.csv",
       "name": "Pearl Abyss",
-      "action": "created"
+      "action": "skipped",
+      "id": 4980
     },
     {
       "source": "Video_Game_Publishers_Key_Players_guerreau.csv",
       "name": "Kakao Games",
-      "action": "created"
+      "action": "skipped",
+      "id": 4981
     },
     {
       "source": "Video_Game_Publishers_Key_Players_guerreau.csv",
       "name": "Supercell",
-      "action": "created"
+      "action": "skipped",
+      "id": 4982
     },
     {
       "source": "Video_Game_Publishers_Key_Players_guerreau.csv",
       "name": "Shift Up",
-      "action": "created"
+      "action": "skipped",
+      "id": 4983
     },
     {
       "source": "Video_Game_Publishers_Key_Players_guerreau.csv",
       "name": "Stillfront Group",
-      "action": "created"
+      "action": "skipped",
+      "id": 4984
     },
     {
       "source": "Video_Game_Publishers_Key_Players_guerreau.csv",
       "name": "XD Inc",
-      "action": "created"
+      "action": "skipped",
+      "id": 4985
     },
     {
       "source": "Video_Game_Publishers_Key_Players_guerreau.csv",
       "name": "DeNA",
-      "action": "created"
+      "action": "skipped",
+      "id": 4986
     },
     {
       "source": "Video_Game_Publishers_Key_Players_guerreau.csv",
       "name": "Century Huatong",
-      "action": "created"
+      "action": "skipped",
+      "id": 4987
     },
     {
       "source": "acteurs_business_intelligence_ (1).csv",
       "name": "Qlik",
-      "action": "created"
+      "action": "skipped",
+      "id": 4988
     },
     {
       "source": "acteurs_business_intelligence_ (1).csv",
       "name": "Strategy (ex-MicroStrategy)",
-      "action": "created"
+      "action": "skipped",
+      "id": 4989
     },
     {
       "source": "acteurs_business_intelligence_ (1).csv",
       "name": "Alteryx",
-      "action": "updated",
-      "id": 2208,
-      "fills": {
-        "organization_type": "Private company",
-        "country": "United States",
-        "headquarter_city": "Irvine",
-        "founded_year": 1997,
-        "capitalization": 4400,
-        "revenue_millions": 970,
-        "profit_millions": -179,
-        "main_investors": "Clearlake Capital Group, Insight Partners",
-        "strategic_partnerships": "Snowflake, Databricks, Microsoft, AWS"
-      }
+      "action": "skipped",
+      "id": 2208
     },
     {
       "source": "acteurs_business_intelligence_ (1).csv",
       "name": "Domo",
-      "action": "created"
+      "action": "skipped",
+      "id": 4990
     },
     {
       "source": "acteurs_business_intelligence_ (1).csv",
       "name": "Sisense",
-      "action": "created"
+      "action": "skipped",
+      "id": 4991
     },
     {
       "source": "acteurs_business_intelligence_ (1).csv",
       "name": "ThoughtSpot",
-      "action": "created"
+      "action": "skipped",
+      "id": 4992
     },
     {
       "source": "acteurs_business_intelligence_ (1).csv",
       "name": "Board International",
-      "action": "created"
+      "action": "skipped",
+      "id": 4993
     },
     {
       "source": "acteurs_business_intelligence_ (1).csv",
       "name": "Yellowfin",
-      "action": "created"
+      "action": "skipped",
+      "id": 4994
     },
     {
       "source": "acteurs_business_intelligence_ (1).csv",
       "name": "Pyramid Analytics",
-      "action": "created"
+      "action": "skipped",
+      "id": 4995
     },
     {
       "source": "acteurs_business_intelligence_ (1).csv",
       "name": "GoodData",
-      "action": "created"
+      "action": "skipped",
+      "id": 4996
     },
     {
       "source": "acteurs_business_intelligence_ (1).csv",
       "name": "Sigma Computing",
-      "action": "created"
+      "action": "skipped",
+      "id": 4997
     },
     {
       "source": "acteurs_business_intelligence_ (1).csv",
       "name": "Hex",
-      "action": "created"
+      "action": "skipped",
+      "id": 4998
     },
     {
       "source": "acteurs_business_intelligence_ (1).csv",
       "name": "AtScale",
-      "action": "created"
+      "action": "skipped",
+      "id": 4999
     },
     {
       "source": "acteurs_business_intelligence_ (1).csv",
       "name": "Kyligence",
-      "action": "created"
+      "action": "skipped",
+      "id": 5000
     },
     {
       "source": "acteurs_business_intelligence_ (1).csv",
       "name": "Incorta",
-      "action": "created"
+      "action": "skipped",
+      "id": 5001
     },
     {
       "source": "acteurs_business_intelligence_ (1).csv",
       "name": "Cloud Software Group",
-      "action": "created"
+      "action": "skipped",
+      "id": 5002
     },
     {
       "source": "acteurs_business_intelligence_ (1).csv",
       "name": "insightsoftware",
-      "action": "created"
+      "action": "skipped",
+      "id": 5003
     },
     {
       "source": "acteurs_business_intelligence_ (1).csv",
       "name": "Phocas Software",
-      "action": "created"
+      "action": "skipped",
+      "id": 5004
     },
     {
       "source": "acteurs_business_intelligence_ (1).csv",
       "name": "Grow.com",
-      "action": "created"
+      "action": "skipped",
+      "id": 5005
     },
     {
       "source": "acteurs_business_intelligence_ (1).csv",
       "name": "Databox",
-      "action": "created"
+      "action": "skipped",
+      "id": 5006
     },
     {
       "source": "acteurs_business_intelligence_ (1).csv",
       "name": "Klipfolio",
-      "action": "created"
+      "action": "skipped",
+      "id": 5007
     },
     {
       "source": "acteurs_business_intelligence_ (1).csv",
       "name": "Zoho Corporation",
-      "action": "created"
+      "action": "skipped",
+      "id": 5008
     },
     {
       "source": "acteurs_business_intelligence_ (1).csv",
       "name": "Metabase",
-      "action": "created"
+      "action": "skipped",
+      "id": 5009
     },
     {
       "source": "acteurs_business_intelligence_ (1).csv",
       "name": "Preset",
-      "action": "created"
+      "action": "skipped",
+      "id": 5010
     },
     {
       "source": "acteurs_business_intelligence_ (1).csv",
       "name": "Amplitude",
-      "action": "updated",
-      "id": 2212,
-      "fills": {
-        "founded_year": 2012,
-        "main_investors": "Battery Ventures, IVP, Sapphire Ventures, Benchmark",
-        "strategic_partnerships": "Snowflake, Segment, AWS"
-      }
+      "action": "skipped",
+      "id": 2212
     },
     {
       "source": "acteurs_business_intelligence_ (1).csv",
       "name": "Mixpanel",
-      "action": "updated",
-      "id": 2468,
-      "fills": {
-        "organization_type": "Private company",
-        "country": "United States",
-        "headquarter_city": "San Francisco",
-        "founded_year": 2009,
-        "capitalization": 1000,
-        "funds_raised": 277,
-        "revenue_millions": 210,
-        "main_investors": "Bain Capital Tech Opportunities, Andreessen Horowitz, Sequoia Capital, Y Combinator",
-        "strategic_partnerships": "Segment, Snowflake, Google BigQuery"
-      }
+      "action": "skipped",
+      "id": 2468
     },
     {
       "source": "acteurs_business_intelligence_ (1).csv",
       "name": "IBM",
-      "action": "updated",
-      "id": 15,
-      "fills": {
-        "profit_millions": 10600
-      }
+      "action": "skipped",
+      "id": 15
     },
     {
       "source": "acteurs_business_intelligence_ (1).csv",
       "name": "SAP",
-      "action": "updated",
-      "id": 1739,
-      "fills": {
-        "organization_type": "Publicly traded company",
-        "country": "Germany",
-        "headquarter_city": "Walldorf",
-        "founded_year": 1972,
-        "capitalization": 243000,
-        "revenue_millions": 41600,
-        "profit_millions": 8250,
-        "main_investors": "Public shareholders (Xetra/NYSE: SAP)",
-        "main_competitors": "Oracle Analytics, IBM Cognos, Microsoft Power BI, Board International",
-        "strategic_partnerships": "Microsoft, AWS, Google Cloud, Databricks",
-        "company_status": "Active"
-      }
+      "action": "skipped",
+      "id": 1739
     },
     {
       "source": "acteurs_business_intelligence_ (1).csv",
       "name": "Toucan Toco",
-      "action": "created"
+      "action": "skipped",
+      "id": 5011
     },
     {
       "source": "acteurs_business_intelligence_ (1).csv",
       "name": "Dataiku",
-      "action": "updated",
-      "id": 16,
-      "fills": {
-        "headquarter_city": "New York",
-        "main_investors": "Tiger Global, ICONIQ, Wellington Management, Stripes, Battery Ventures, CapitalG, Serena Capital, Alven"
-      }
+      "action": "skipped",
+      "id": 16
     },
     {
       "source": "acteurs_business_intelligence_ (1).csv",
       "name": "Celonis",
-      "action": "updated",
-      "id": 223,
-      "fills": {
-        "strategic_partnerships": "SAP, Microsoft, Snowflake, EY, Accenture, Deloitte"
-      }
+      "action": "skipped",
+      "id": 223
     },
     {
       "source": "acteurs_business_intelligence_ (1).csv",
       "name": "Datapine",
+      "action": "skipped",
+      "id": 5012
+    },
+    {
+      "source": "companies_ai_neuroscience_psychology.csv",
+      "name": "Neuralink",
       "action": "created"
     },
     {
-      "action": "replaced",
-      "id": 2086,
-      "field": "name",
-      "old": "DONECLE",
-      "new": "Donecle",
-      "reason": "Canonical casing of company name (source and official site use Donecle)"
+      "source": "companies_ai_neuroscience_psychology.csv",
+      "name": "Synchron",
+      "action": "created"
     },
     {
-      "action": "replaced",
-      "id": 2086,
-      "field": "description",
-      "old": "DONECLE is an AI startup listed by Licorne Society.",
-      "new": "Founded in 2015 near Toulouse by Matthieu Claybrough, Josselin Bequet, Alban Deruaz-Pepin and Yann Bruner; Series A in 2023 with AkzoNobel; EUR 10m Series B in April 2026 led by IRDI Capital Investissement and SWEN Capital Partners.\n\nFully automated drones plus deep-learning image analysis for general visual inspection of aircraft (lightning strikes, paint, markings), claimed up to 20x faster than manual inspection.\n\nSale/lease of drone inspection systems and software subscriptions to airlines, MROs, OEMs and military operators.",
-      "reason": "Replace Licorne Society stub with sourced factual description"
+      "source": "companies_ai_neuroscience_psychology.csv",
+      "name": "Precision Neuroscience",
+      "action": "created"
     },
     {
-      "action": "replaced",
-      "id": 2086,
-      "field": "sector",
-      "old": "Mobility & Transport",
-      "new": "Mobility & Transport, Aerospace, Computer Vision, Robotics, Operations",
-      "reason": "Enrich single generic label with source labels (append, max 5)"
+      "source": "companies_ai_neuroscience_psychology.csv",
+      "name": "Paradromics",
+      "action": "created"
     },
     {
-      "action": "replaced",
-      "id": 2208,
-      "field": "name",
-      "old": "Alterx",
-      "new": "Alteryx",
-      "reason": "Fix import typo: 'Alterx' stub created from Dataiku competitor list is Alteryx"
+      "source": "companies_ai_neuroscience_psychology.csv",
+      "name": "Blackrock Neurotech",
+      "action": "created"
     },
     {
-      "action": "replaced",
-      "id": 2208,
-      "field": "description",
-      "old": "Imported from competitor list of Dataiku",
-      "new": "Alteryx is a low-code/no-code data preparation and analytics platform (Alteryx Designer, Analytics Cloud) founded in 1997 (originally SRC LLC) that lets business analysts clean, blend and automate data workflows without programming. Listed in 2017, it was taken private in 2024 by Clearlake Capital and Insight Partners for about USD 4.4 billion. It reported USD 970 million revenue and a USD 179 million net loss in 2023, its last published fiscal year before delisting.",
-      "reason": "Replace competitor-list stub with sourced factual description"
+      "source": "companies_ai_neuroscience_psychology.csv",
+      "name": "Kernel",
+      "action": "created"
     },
     {
-      "action": "replaced",
-      "id": 2208,
-      "field": "sector",
-      "old": "ICT",
-      "new": "ICT, Data, SaaS",
-      "reason": "Enrich generic ICT stub label with source labels (append)"
+      "source": "companies_ai_neuroscience_psychology.csv",
+      "name": "Science Corporation",
+      "action": "created"
     },
     {
-      "action": "replaced",
-      "id": 3033,
-      "field": "revenue_millions",
-      "old": 14500.0,
-      "new": 16100,
-      "reason": "FY2025 group revenue (RMB 112.6B), more recent than stored FY value"
+      "source": "companies_ai_neuroscience_psychology.csv",
+      "name": "Emotiv",
+      "action": "created"
     },
     {
-      "action": "replaced",
-      "id": 3033,
-      "field": "profit_millions",
-      "old": 4100.0,
-      "new": 4800,
-      "reason": "FY2025 net income attributable to shareholders (RMB 33.8B), more recent"
+      "source": "companies_ai_neuroscience_psychology.csv",
+      "name": "Neurable",
+      "action": "created"
     },
     {
-      "action": "replaced",
-      "id": 2212,
-      "field": "capitalization",
-      "old": 1630.0,
-      "new": 1700,
-      "reason": "Market cap as of 2026-09-30, more recent than stored value"
+      "source": "companies_ai_neuroscience_psychology.csv",
+      "name": "Inbrain Neuroelectronics",
+      "action": "created"
     },
     {
-      "action": "replaced",
-      "id": 2212,
-      "field": "revenue_millions",
-      "old": 340.0,
-      "new": 343.2,
-      "reason": "FY2025 revenue, more recent than stored value"
+      "source": "companies_ai_neuroscience_psychology.csv",
+      "name": "Bitbrain",
+      "action": "created"
     },
     {
-      "action": "replaced",
-      "id": 2212,
-      "field": "profit_millions",
-      "old": -34.0,
-      "new": -88.5,
-      "reason": "FY2025 net loss, more recent than stored value"
+      "source": "companies_ai_neuroscience_psychology.csv",
+      "name": "Cognixion",
+      "action": "created"
     },
     {
-      "action": "replaced",
-      "id": 2212,
-      "field": "organization_type",
-      "old": "Private company",
-      "new": "Publicly traded company",
-      "reason": "Amplitude has been listed on Nasdaq since its 2021 direct listing"
+      "source": "companies_ai_neuroscience_psychology.csv",
+      "name": "Alto Neuroscience",
+      "action": "created"
     },
     {
-      "action": "replaced",
-      "id": 16,
-      "field": "funds_raised",
-      "old": 600.0,
-      "new": 833,
-      "reason": "Cumulative funding through Series F (Dec 2022), more complete than stored 600"
+      "source": "companies_ai_neuroscience_psychology.csv",
+      "name": "Beacon Biosignals",
+      "action": "created"
     },
     {
-      "action": "replaced",
-      "id": 2468,
-      "field": "description",
-      "old": "Imported from competitor list of ContentSquare",
-      "new": "Mixpanel, founded in 2009, was one of the first event-based product analytics tools for mobile and web applications and has remained private through several growth and repositioning cycles. Its platform tracks user journeys, retention and conversion with growing AI-assisted analysis features, sold as volume-based SaaS subscriptions with a free entry tier. It has raised about USD 277 million, was valued around USD 1 billion at its November 2021 Series C, and had an estimated ARR of about USD 210 million in 2025; it acquired DoubleLoop in October 2025 and named Jen Taylor CEO in September 2025.",
-      "reason": "Replace competitor-list stub with sourced factual description"
+      "source": "companies_ai_neuroscience_psychology.csv",
+      "name": "Cumulus Neuroscience",
+      "action": "created"
+    },
+    {
+      "source": "companies_ai_neuroscience_psychology.csv",
+      "name": "Linus Health",
+      "action": "created"
+    },
+    {
+      "source": "companies_ai_neuroscience_psychology.csv",
+      "name": "Rune Labs",
+      "action": "created"
+    },
+    {
+      "source": "companies_ai_neuroscience_psychology.csv",
+      "name": "Cognetivity Neurosciences",
+      "action": "created"
+    },
+    {
+      "source": "companies_ai_neuroscience_psychology.csv",
+      "name": "ViewMind",
+      "action": "created"
+    },
+    {
+      "source": "companies_ai_neuroscience_psychology.csv",
+      "name": "NeuroPace",
+      "action": "created"
+    },
+    {
+      "source": "companies_ai_neuroscience_psychology.csv",
+      "name": "Brainomix",
+      "action": "created"
+    },
+    {
+      "source": "companies_ai_neuroscience_psychology.csv",
+      "name": "Holmusk",
+      "action": "created"
+    },
+    {
+      "source": "companies_ai_neuroscience_psychology.csv",
+      "name": "Woebot Health",
+      "action": "created"
+    },
+    {
+      "source": "companies_ai_neuroscience_psychology.csv",
+      "name": "Wysa",
+      "action": "created"
+    },
+    {
+      "source": "companies_ai_neuroscience_psychology.csv",
+      "name": "Limbic",
+      "action": "created"
+    },
+    {
+      "source": "companies_ai_neuroscience_psychology.csv",
+      "name": "Eleos Health",
+      "action": "created"
+    },
+    {
+      "source": "companies_ai_neuroscience_psychology.csv",
+      "name": "Akili Interactive",
+      "action": "created"
+    },
+    {
+      "source": "companies_ai_neuroscience_psychology.csv",
+      "name": "Big Health",
+      "action": "created"
+    },
+    {
+      "source": "companies_ai_neuroscience_psychology.csv",
+      "name": "Click Therapeutics",
+      "action": "created"
+    },
+    {
+      "source": "companies_ai_neuroscience_psychology.csv",
+      "name": "Spring Health",
+      "action": "created"
+    },
+    {
+      "source": "companies_ai_neuroscience_psychology.csv",
+      "name": "Lyra Health",
+      "action": "created"
+    },
+    {
+      "source": "companies_ai_neuroscience_psychology.csv",
+      "name": "Talkspace",
+      "action": "created"
+    },
+    {
+      "source": "companies_ai_neuroscience_psychology.csv",
+      "name": "Headspace",
+      "action": "created"
+    },
+    {
+      "source": "companies_ai_neuroscience_psychology.csv",
+      "name": "Kintsugi",
+      "action": "created"
+    },
+    {
+      "source": "companies_ai_neuroscience_psychology.csv",
+      "name": "Sonde Health",
+      "action": "created"
+    },
+    {
+      "source": "companies_ai_neuroscience_psychology.csv",
+      "name": "Ellipsis Health",
+      "action": "updated",
+      "id": 2928,
+      "fills": {
+        "capitalization": 90.0,
+        "revenue_millions": 4.0,
+        "main_investors": "Khosla Ventures, Luminous Ventures, GreySky Venture Partners",
+        "main_competitors": "Kintsugi, Sonde Health, Canary Speech",
+        "strategic_partnerships": "Cigna, WebMD, Boston Children’s Hospital",
+        "company_status": "Active"
+      }
+    },
+    {
+      "source": "companies_ai_neuroscience_psychology.csv",
+      "name": "Canary Speech",
+      "action": "created"
+    },
+    {
+      "source": "companies_ai_neuroscience_psychology.csv",
+      "name": "Aitia",
+      "action": "created"
+    },
+    {
+      "source": "companies_ai_neuroscience_psychology.csv",
+      "name": "Cambridge Cognition",
+      "action": "created"
     }
   ]
 }

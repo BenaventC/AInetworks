@@ -6,6 +6,8 @@ Sources (student research batches, reliability ~0.60-0.80, facts dated 2025-2026
   - complementIren/ISE_Licia_Shi.csv                      (aviation AI, English, canonical schema)
   - complementIren/Video_Game_Publishers_Key_Players_guerreau.csv (video game publishers, English, ';' delimited)
   - complementIren/acteurs_business_intelligence_ (1).csv (BI vendors, French -> curated English)
+  - complementIren/companies_ai_neuroscience_psychology.csv (AI x neuroscience/psychology, English)
+  Applied source files may be moved to complementIren/Archives_Iren/ (fallback handled).
 
 Policy (conventions.md + database-completion skill):
   - preview by default, write with --apply (single transaction)
@@ -82,7 +84,11 @@ def clean_list(v):
 
 
 def read_csv(filename, delimiter):
-    with open(os.path.join(FOLDER, filename), encoding='utf-8-sig', newline='') as f:
+    # Source files may be archived after an applied import (complementIren/Archives_Iren)
+    path = os.path.join(FOLDER, filename)
+    if not os.path.exists(path):
+        path = os.path.join(FOLDER, 'Archives_Iren', filename)
+    with open(path, encoding='utf-8-sig', newline='') as f:
         return list(csv.DictReader(f, delimiter=delimiter))
 
 # --------------------------------------------------------------------------- curated data
@@ -108,6 +114,7 @@ NAME_OVERRIDES = {
     'Cloud Software Group (TIBCO Software)': 'Cloud Software Group',
     'IBM (Cognos Analytics)': 'IBM',
     'SAP (SAP Analytics Cloud / BusinessObjects)': 'SAP',
+    'Science Corp': 'Science Corporation',
 }
 
 OWNERSHIP_TO_ORG = {
@@ -260,6 +267,52 @@ BI = {
         desc="Celonis, founded in Munich in 2011, created and leads the process mining category, reconstructing and analysing real business processes from digital traces in IT systems."),
 }
 
+# AI x neuroscience / psychology batch (companies_ai_neuroscience_psychology.csv):
+# the CSV already provides clean English text and numeric USD millions, so only
+# controlled sector labels and the organization type are curated here.
+# sectors=None keeps the existing record's sector (matched entities).
+NEURO = {
+    'Neuralink': dict(sectors=['MedTech', 'Hardware', 'Robotics'], org='Private company'),
+    'Synchron': dict(sectors=['MedTech', 'Hardware'], org='Private company'),
+    'Precision Neuroscience': dict(sectors=['MedTech', 'Hardware'], org='Private company'),
+    'Paradromics': dict(sectors=['MedTech', 'Hardware'], org='Private company'),
+    'Blackrock Neurotech': dict(sectors=['MedTech', 'Hardware'], org='Private company'),
+    'Kernel': dict(sectors=['MedTech', 'Hardware'], org='Private company'),
+    'Science Corp': dict(sectors=['MedTech', 'Hardware', 'Biotech'], org='Private company'),
+    'Emotiv': dict(sectors=['MedTech', 'Hardware', 'SaaS'], org='Private company'),
+    'Neurable': dict(sectors=['Hardware', 'HealthTech'], org='Private company'),
+    'Inbrain Neuroelectronics': dict(sectors=['MedTech', 'Hardware'], org='Private company'),
+    'Bitbrain': dict(sectors=['MedTech', 'Hardware'], org='Private company'),
+    'Cognixion': dict(sectors=['MedTech', 'Hardware', 'Spatial Computing'], org='Private company'),
+    'Alto Neuroscience': dict(sectors=['Biotech', 'HealthTech', 'AI model'], org='Publicly traded company'),
+    'Beacon Biosignals': dict(sectors=['HealthTech', 'SaaS', 'AI model'], org='Private company'),
+    'Cumulus Neuroscience': dict(sectors=['HealthTech', 'MedTech'], org='Private company'),
+    'Linus Health': dict(sectors=['HealthTech', 'SaaS'], org='Private company'),
+    'Rune Labs': dict(sectors=['HealthTech', 'SaaS'], org='Private company'),
+    'Cognetivity Neurosciences': dict(sectors=['HealthTech', 'SaaS'], org='Private company'),
+    'ViewMind': dict(sectors=['HealthTech', 'Computer Vision', 'SaaS'], org='Private company'),
+    'NeuroPace': dict(sectors=['MedTech', 'Hardware'], org='Publicly traded company'),
+    'Brainomix': dict(sectors=['HealthTech', 'Computer Vision', 'SaaS'], org='Private company'),
+    'Holmusk': dict(sectors=['HealthTech', 'Data', 'SaaS'], org='Private company'),
+    'Woebot Health': dict(sectors=['HealthTech', 'Natural Language Processing', 'SaaS'], org='Private company'),
+    'Wysa': dict(sectors=['HealthTech', 'Natural Language Processing', 'SaaS'], org='Private company'),
+    'Limbic': dict(sectors=['HealthTech', 'Natural Language Processing', 'SaaS'], org='Private company'),
+    'Eleos Health': dict(sectors=['HealthTech', 'Natural Language Processing', 'SaaS'], org='Private company'),
+    'Akili Interactive': dict(sectors=['HealthTech', 'Gaming'], org='Private company'),
+    'Big Health': dict(sectors=['HealthTech', 'SaaS'], org='Private company'),
+    'Click Therapeutics': dict(sectors=['HealthTech', 'SaaS', 'Biotech'], org='Private company'),
+    'Spring Health': dict(sectors=['HealthTech', 'SaaS'], org='Private company'),
+    'Lyra Health': dict(sectors=['HealthTech', 'SaaS'], org='Private company'),
+    'Talkspace': dict(sectors=['HealthTech', 'SaaS'], org='Publicly traded company'),
+    'Headspace': dict(sectors=['HealthTech', 'SaaS'], org='Private company'),
+    'Kintsugi': dict(sectors=['HealthTech', 'Voice & Audio AI', 'SaaS'], org='Private company'),
+    'Sonde Health': dict(sectors=['HealthTech', 'Voice & Audio AI', 'SaaS'], org='Private company'),
+    'Ellipsis Health': dict(sectors=None, org=None),
+    'Canary Speech': dict(sectors=['HealthTech', 'Voice & Audio AI', 'SaaS'], org='Private company'),
+    'Aitia': dict(sectors=['HealthTech', 'Biotech', 'Digital Twins'], org='Private company'),
+    'Cambridge Cognition': dict(sectors=['HealthTech', 'SaaS'], org='Private company'),
+}
+
 # Field-level justified replacements on existing records:
 # (enterprise_id, field, new_value, reason)
 REPLACEMENTS = [
@@ -366,6 +419,31 @@ def build_bi_records():
         ))
     return recs
 
+def build_neuro_records():
+    rows = read_csv('companies_ai_neuroscience_psychology.csv', ',')
+    recs = []
+    for r in rows:
+        src_name = r['Company'].strip()
+        cur = NEURO[src_name]
+        name = NAME_OVERRIDES.get(src_name, src_name)
+        desc = '\n\n'.join(p.strip() for p in (r['History'], r['Value proposition'], r['Business model']) if p and p.strip())
+        recs.append(dict(
+            source='companies_ai_neuroscience_psychology.csv', source_name=src_name, name=name,
+            sector=', '.join(cur['sectors']) if cur.get('sectors') else None,
+            country=r['Country'].strip() or None,
+            headquarter_city=r['Headquarters city'].strip() or None,
+            founded_year=int(r['Founding date']) if r['Founding date'].strip().isdigit() else None,
+            description=desc, website=None,
+            capitalization=num(r['Market capitalization']), funds_raised=num(r['Funds raised']),
+            revenue_millions=num(r['Revenue']), profit_millions=num(r['Profit']),
+            main_investors=clean_list(r['Main investors']),
+            main_competitors=clean_list(r['Main competitors']),
+            strategic_partnerships=clean_list(r['Main partners']),
+            company_status='Active', end_year=None, end_reason=None,
+            organization_type=cur.get('org'),
+        ))
+    return recs
+
 # --------------------------------------------------------------------------- main
 
 def main():
@@ -374,7 +452,7 @@ def main():
     args = ap.parse_args()
 
     ontology = load_ontology()
-    records = build_ise_records() + build_vg_records() + build_bi_records()
+    records = build_ise_records() + build_vg_records() + build_bi_records() + build_neuro_records()
 
     # sector validation
     bad = []
@@ -535,7 +613,8 @@ def main():
             json.dump(dict(date='2026-12-01', sources=[
                 'complementIren/ISE_Licia_Shi.csv',
                 'complementIren/Video_Game_Publishers_Key_Players_guerreau.csv',
-                "complementIren/acteurs_business_intelligence_ (1).csv"],
+                "complementIren/acteurs_business_intelligence_ (1).csv",
+                'complementIren/companies_ai_neuroscience_psychology.csv'],
                 reliability='0.60-0.80 (student research batches citing primary sources, facts 2025-2026)',
                 eur_usd_rate=EUR, operations=audit), f, ensure_ascii=False, indent=2)
         print(f'audit written to {AUDIT_PATH}')
