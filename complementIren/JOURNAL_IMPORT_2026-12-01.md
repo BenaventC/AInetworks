@@ -79,6 +79,22 @@ Répartition des 143 lignes de cet import : 75 `create`, 68 `update` (54 remplis
 ## 7. Points en attente / à suivre
 
 - `database.db` comportait des modifications non commitées **avant** cet import (constat `git status` initial) ; elles sont incluses dans le commit.
-- Étapes recommandées après import (cf. `scripts/README.md`) non exécutées ici : `normalize_all_entity_lists.js` pour aligner les listes `main_investors` / `main_competitors` / `strategic_partnerships` sur les noms canoniques.
+- ~~Étapes recommandées après import (cf. `scripts/README.md`) non exécutées ici : `normalize_all_entity_lists.js`~~ → **exécuté, voir §8**.
 - La description d'Amplitude (#2212) contient du texte français hérité d'un ancien import ; ville en base « Palo Alto » vs « San Francisco » selon la source BI — non modifiée (fiche `is_validated = 1`), à arbitrer.
 - Fiche stub `Sony` (#2135) toujours minimale ; fiche `Zoho recruit` (#3634) pourrait être rattachée à `Zoho Corporation`.
+- Fiche `Llama` (#2421, stub) : les conventions (§1.4) prévoient un remappage vers `MetaAI` — fusion à arbitrer.
+
+## 8. Addendum (même jour) — Normalisation des listes d'entités
+
+Exécution de `node scripts/normalize_all_entity_lists.js` demandée par l'utilisateur.
+
+**Correctifs préalables** (l'aperçu a révélé que la carte canonique du script était détournée par des fiches parasites) :
+
+- Sauvegarde : `database_backups/database_2026-12-01_before_entity_normalization.db`
+- **Suppression** du doublon vide `INtel(88%)` (#3376, aucune donnée, jamais validé) qui, par ordre binaire, prenait la place de `Intel` (#1619) : sans ce correctif, la normalisation aurait réécrit tous les « Intel » corrects en « INtel ». Sa seule référence `partnerships` (#1281, Mobileye–Investor) a été rebranchée sur `Intel` #1619.
+- **Renommage** du stub `LLama` (#2421) → `Llama` (correction de casse ; fusion vers `MetaAI` à arbitrer).
+- Audit systématique des 107 clés canoniques partagées : seuls 3 conflits de casse existaient (`intel`, `meta`, `deepmind`) ; les deux derniers avaient déjà le bon gagnant.
+
+**Application** : 186 fiches modifiées (casse et espaces des noms dans `main_investors`, `main_competitors`, `strategic_partnerships`, `main_acquisitions`, `participation` : `NVIDIA`→`Nvidia`, `INtel`→`Intel`, `Deepmind`→`DeepMind`, `Z.ai`→`Z.AI`, `H company`→`H Company`, etc.). Rejeu : 0 fiche à modifier (idempotent). `PRAGMA integrity_check` : ok.
+
+**Journalisation** : les 222 changements de champs + la suppression et le renommage sont tracés dans `change_log` (source `scripts/normalize_all_entity_lists.js` via la table de contexte, et `manual curation (Copilot session 2026-12-01)` pour les correctifs) — première validation grandeur nature du mécanisme de triggers, y compris pour un script Node non instrumenté.
