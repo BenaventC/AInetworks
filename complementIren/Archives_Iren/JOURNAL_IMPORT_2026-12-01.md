@@ -232,3 +232,25 @@ Résultat : `enterprises` **4708**, `investors` **239**, 0 fiche `Investor` rest
 
 Résultat : `enterprises` **4671**, `investors` **247**, 0 fiche `Investor` restante,
 `PRAGMA integrity_check` ok.
+
+## 15. 2026-12-02 (soir) — Migration de masse : règle « venture/capital » (4e lot)
+
+Règle décidée par l'utilisateur : tout nom d'enterprise contenant « venture » ou « capital » est un
+investisseur. Application prudente (aperçu validé par l'utilisateur avant écriture, sauvegarde
+`database_2026-12-02_before_investor_migration_4.db`) :
+
+- **Nettoyage préalable** : 11 fragments de listes supprimés (`Fika Ventures; Meritech; 30 others`,
+  `venture capital`, `and TPG Capital (prior to acquisition)…`) ; 3 doublons internes absorbés
+  (`HV Capital (Holtzbrinck)`→`HV Capital`, `NVenture`/`NVentures (NVIDIA)`→`NVentures`) ; 4 noms
+  nettoyés (`Felicis Ventures.`, `NewSchools Venture Fund)`, `Golub Capital (Formerly…)`,
+  `Meritech Capital Partners`→`Meritech Capital`) ; **1 faux positif exclu** : `Sub Capitals`
+  (fintech opérationnelle).
+- **Migration** : 233 fiches → **196 insertions** + **37 fusions** vers des investisseurs
+  homonymes existants (Sequoia Capital, Khosla Ventures, CapitalG, Salesforce Ventures…),
+  **342 partnerships** converties en participations.
+- **Qualification** : 43 exceptions (30 Corporate VC avec ownership, 9 Private Equity,
+  2 Fonds public, Family Office, Hedge Fund) + 151 `Venture Capital` par défaut.
+
+Résultat : `enterprises` **4424**, `investors` **443**, 0 fiche `Investor` restante,
+`PRAGMA integrity_check` ok, `change_log` 2049 lignes. Restent 180 investisseurs plus anciens
+sans `investor_type` (hors périmètre de la règle), à qualifier au fil de l'eau.
