@@ -2,7 +2,7 @@
 
 <p align="center">
   <a href="analyses/exports/competition_map_2d_voronoi.html">
-    <img src="analyses/exports/images/competition_map_2d_voronoi.png?v=20261202" alt="AI competition map (Voronoi)" width="100%" />
+    <img src="analyses/images/competition_map_2d_voronoi.png?v=20261202" alt="AI competition map (Voronoi)" width="100%" />
   </a>
 </p>
 

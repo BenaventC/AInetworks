@@ -45,6 +45,22 @@ exécution via nbclient sur le kernel `reseaux-acteurs-venv`.
 
 **Commit** : voir historique du 2026-12-02.
 
+## 2026-12-02 — Lisibilité de la carte Voronoi et dossier images/
+
+**Objet** : notebook (`competition_analysis.ipynb`), organisation du dépôt
+
+**Opération** :
+- carte Voronoi : seuls les 3 premiers acteurs de chaque communauté (ranking score) sont
+  étiquetés (177/521), les autres deviennent des points discrets colorés par zone ;
+  labels de communautés renforcés (Arial Black, 14-21 pt, teinte foncée assortie) ;
+  palette de fond éclaircie et saturée dérivée de la palette terrain existante ;
+- réorganisation : toutes les images générées déménagent de `analyses/exports/images/`
+  vers **`analyses/images/`** ; chemins mis à jour dans les 6 notebooks concernés,
+  `\\graphicspath` du Beamer (recompilé, OK), README racine (image d'en-tête) et
+  `analyses/README.md`. Le README général reste à la racine.
+
+**Commit** : voir historique du 2026-12-02.
+
 ## 2026-12-02 — Re-curation des labels de communautés et dossier latex/
 
 **Objet** : notebook (`competition_analysis.ipynb`), organisation du dépôt

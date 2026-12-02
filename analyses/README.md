@@ -17,8 +17,8 @@ analyses/
 ├── latex/                  # livrables LaTeX/PDF (présentations) + logos
 │   ├── investor_network_beamer.tex / .pdf
 │   └── assets/
-├── exports/
-│   └── images/
+├── images/                 # toutes les images générées (PNG)
+├── exports/                # tables CSV, cartes HTML, GEXF
 └── README.md
 ```
 
@@ -43,7 +43,7 @@ Les notebooks sont en anglais pour les titres de graphiques et suivent une struc
 - `value_concentration.ipynb` : concentration cumulative de la capitalisation du Top 200.
 - `investor_network_map.ipynb` : graphe biparti orienté investisseurs → participations/ownership ; cartes PNG (taille = fonds gérés, couleur = zone géopolitique), exports CSV et GEXF. Une présentation Beamer dérivée est maintenue dans `latex/investor_network_beamer.tex` (logos sous `latex/assets/`).
 
-Les livrables LaTeX/PDF (présentations, rapports) sont regroupés dans le sous-dossier `latex/` ; compiler avec deux passes `pdflatex` depuis ce dossier (les images sont lues dans `../exports/images/`).
+Les livrables LaTeX/PDF (présentations, rapports) sont regroupés dans le sous-dossier `latex/` ; compiler avec deux passes `pdflatex` depuis ce dossier (les images sont lues dans `../images/`).
 
 ## Notebook principal historique
 
@@ -59,7 +59,7 @@ Points clés actuels:
 
 ## Exports générés
 
-Les images générées sont stockées dans `analyses/exports/images/`, quel que soit leur format.
+Les images générées sont stockées dans `analyses/images/`, quel que soit leur format.
 
 Le notebook génère:
 
@@ -82,7 +82,7 @@ Exports:
 - `analyses/exports/sector_umap_sector_coordinates.csv`
 - `analyses/exports/sector_umap_summary.csv`
 - `analyses/exports/sector_positioning_umap.html`
-- `analyses/exports/images/sector_positioning_umap.png`
+- `analyses/images/sector_positioning_umap.png`
 
 Exécution:
 
