@@ -111,17 +111,17 @@ images are exported to [`analyses/exports/`](analyses/exports/). Among the quest
 base lets you explore:
 
 - **Who competes with whom?** A competition network of the AI field, with communities and
-  2D maps (`competition_analysis.ipynb`).
+  2D maps (`02_competition_analysis.ipynb`).
 - **Who funds whom?** The investment network linking investors to their participations and
   acquisitions - a bipartite map where node size reflects funds under management and color
-  the geopolitical zone (`investor_network_map.ipynb`, with a companion slide deck).
+  the geopolitical zone (`08_investor_network_map.ipynb`, with a companion slide deck).
 - **How do actors position themselves?** Semantic similarity of company descriptions and
-  sector positioning across the 12 domains (`semantic_similarity_analysis.ipynb`,
-  `sector_positioning_ca.ipynb`).
+  sector positioning across the 12 domains (`03_semantic_similarity_analysis.ipynb`,
+  `05_sector_positioning_ca.ipynb`).
 - **Where is the value?** Concentration of market capitalization, evolution of the largest
   actors over time, and descriptive statistics of the whole base
-  (`value_concentration.ipynb`, `evolution_capitalisation_meta_google_nvidia.ipynb`,
-  `statistiques_entreprises.ipynb`).
+  (`06_value_concentration.ipynb`, `07_evolution_capitalisation_meta_google_nvidia.ipynb`,
+  `01_statistiques_entreprises.ipynb`).
 
 Notebook conventions are described in [`analyses/README.md`](analyses/README.md).
 

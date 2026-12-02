@@ -6,14 +6,16 @@ Ce dossier contient le notebook d'analyse principal et ses exports.
 
 ```text
 analyses/
-├── competition_analysis.ipynb
-├── evolution_capitalisation_meta_google_nvidia.ipynb
-├── investor_network_map.ipynb
-├── procrustes_alignment_analysis.ipynb
-├── sector_positioning_ca.ipynb
-├── semantic_similarity_analysis.ipynb
-├── statistiques_entreprises.ipynb
-├── value_concentration.ipynb
+├── 01_statistiques_entreprises.ipynb
+├── 02_competition_analysis.ipynb
+├── 03_semantic_similarity_analysis.ipynb
+├── 04_procrustes_alignment_analysis.ipynb
+├── 05_sector_positioning_ca.ipynb
+├── 06_value_concentration.ipynb
+├── 07_evolution_capitalisation_meta_google_nvidia.ipynb
+├── 08_investor_network_map.ipynb
+├── utils/                  # modules Python auxiliaires importés par les notebooks
+│   └── country_palette.py
 ├── latex/                  # livrables LaTeX/PDF (présentations) + logos
 │   ├── investor_network_beamer.tex / .pdf
 │   └── assets/
@@ -21,6 +23,10 @@ analyses/
 ├── exports/                # tables CSV, cartes HTML, GEXF
 └── README.md
 ```
+
+Les notebooks restent à la racine de `analyses/`, numérotés dans l'ordre d'exécution
+recommandé ; les codes Python auxiliaires vivent dans `utils/` (modules de notebooks)
+ou dans `scripts/` à la racine du dépôt (maintenance de la base).
 
 ## Pré requis
 
@@ -34,20 +40,20 @@ pip install pandas numpy matplotlib seaborn plotly umap-learn requests jupyter
 
 Les notebooks sont en anglais pour les titres de graphiques et suivent une structure reproductible : chargement, contrôles, analyse, visualisation et exports. Règle de rédaction : cellules courtes (une définition par cellule), chaque cellule de code précédée d'une cellule markdown expliquant ce qu'elle fait.
 
-- `competition_analysis.ipynb` : réseau de concurrence, communautés et cartes 2D.
-- `semantic_similarity_analysis.ipynb` : proximité sémantique des descriptions.
-- `procrustes_alignment_analysis.ipynb` : comparaison des espaces concurrentiel et sémantique.
-- `sector_positioning_ca.ipynb` : positionnement sectoriel et projection UMAP.
-- `statistiques_entreprises.ipynb` : qualité, couverture, pays et secteurs.
-- `evolution_capitalisation_meta_google_nvidia.ipynb` : évolution de capitalisation des grands acteurs technologiques.
-- `value_concentration.ipynb` : concentration cumulative de la capitalisation du Top 200.
-- `investor_network_map.ipynb` : graphe biparti orienté investisseurs → participations/ownership ; cartes PNG (taille = fonds gérés, couleur = zone géopolitique), exports CSV et GEXF. Une présentation Beamer dérivée est maintenue dans `latex/investor_network_beamer.tex` (logos sous `latex/assets/`).
+- `01_statistiques_entreprises.ipynb` : qualité, couverture, pays et secteurs.
+- `02_competition_analysis.ipynb` : réseau de concurrence, communautés et cartes 2D.
+- `03_semantic_similarity_analysis.ipynb` : proximité sémantique des descriptions.
+- `04_procrustes_alignment_analysis.ipynb` : comparaison des espaces concurrentiel et sémantique.
+- `05_sector_positioning_ca.ipynb` : positionnement sectoriel et projection UMAP.
+- `06_value_concentration.ipynb` : concentration cumulative de la capitalisation du Top 200.
+- `07_evolution_capitalisation_meta_google_nvidia.ipynb` : évolution de capitalisation des grands acteurs technologiques.
+- `08_investor_network_map.ipynb` : graphe biparti orienté investisseurs → participations/ownership ; cartes PNG (taille = fonds gérés, couleur = zone géopolitique), exports CSV et GEXF. Une présentation Beamer dérivée est maintenue dans `latex/investor_network_beamer.tex` (logos sous `latex/assets/`).
 
 Les livrables LaTeX/PDF (présentations, rapports) sont regroupés dans le sous-dossier `latex/` ; compiler avec deux passes `pdflatex` depuis ce dossier (les images sont lues dans `../images/`).
 
 ## Notebook principal historique
 
-Le notebook `statistiques_entreprises.ipynb` est structuré en 8 sections.
+Le notebook `01_statistiques_entreprises.ipynb` est structuré en 8 sections.
 Chaque section suit un format lisible: introduction, résultats (table/graphique), début d'analyse.
 
 Points clés actuels:
@@ -69,7 +75,7 @@ Le notebook génère:
 
 ## Carte sectorielle UMAP
 
-Le notebook `sector_positioning_ca.ipynb` construit une projection UMAP de profils
+Le notebook `05_sector_positioning_ca.ipynb` construit une projection UMAP de profils
 entreprises × labels sectoriels pondérés en TF-IDF pour les entreprises dont
 `capitalization > 100` (USD millions). Les entreprises sont projetées avec la
 distance cosinus; les secteurs sont positionnés à leur barycentre TF-IDF dans le
@@ -87,7 +93,7 @@ Exports:
 Exécution:
 
 ```bash
-jupyter nbconvert --to notebook --execute analyses/sector_positioning_ca.ipynb --output sector_positioning_ca_output.ipynb
+jupyter nbconvert --to notebook --execute analyses/05_sector_positioning_ca.ipynb --output sector_positioning_ca_output.ipynb
 ```
 
 ## Exécution
@@ -97,7 +103,7 @@ Depuis VS Code: ouvrir le notebook et exécuter toutes les cellules.
 Depuis la ligne de commande:
 
 ```bash
-jupyter nbconvert --to notebook --execute statistiques_entreprises.ipynb --output output.ipynb
+jupyter nbconvert --to notebook --execute 01_statistiques_entreprises.ipynb --output output.ipynb
 ```
 
 ## Dépannage rapide

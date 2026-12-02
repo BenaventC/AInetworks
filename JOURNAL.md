@@ -45,6 +45,23 @@ exécution via nbclient sur le kernel `reseaux-acteurs-venv`.
 
 **Commit** : voir historique du 2026-12-02.
 
+## 2026-12-02 — Skills spécialisés, notebooks numérotés, modules auxiliaires rangés
+
+**Objet** : organisation du dépôt, gouvernance
+
+**Opération** :
+- le skill monolithique `database-completion` est divisé en **7 skills spécialisés** par
+  opération (`data-import`, `source-arbitration`, `sector-ontology`, `investor-management`,
+  `traceability`, `validation-publication`, `notebook-analyses`) ; `database-completion`
+  devient un hub court : invariants transverses + table de routage ;
+- notebooks renommés avec un préfixe d'ordre d'exécution recommandé (`01_statistiques…` →
+  `08_investor_network_map`), références croisées et READMEs mis à jour ;
+- codes Python auxiliaires déplacés : `country_palette.py` → `analyses/utils/` (import
+  ajusté dans le notebook 01), `deduplicate_enterprises.py` et `sync_wikipedia_companies.py`
+  → `scripts/` (documentés dans `scripts/README.md`).
+
+**Commit** : voir historique du 2026-12-02.
+
 ## 2026-12-02 — Lisibilité de la carte Voronoi et dossier images/
 
 **Objet** : notebook (`competition_analysis.ipynb`), organisation du dépôt
