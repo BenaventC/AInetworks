@@ -254,3 +254,10 @@ investisseur. Application prudente (aperçu validé par l'utilisateur avant écr
 Résultat : `enterprises` **4424**, `investors` **443**, 0 fiche `Investor` restante,
 `PRAGMA integrity_check` ok, `change_log` 2049 lignes. Restent 180 investisseurs plus anciens
 sans `investor_type` (hors périmètre de la règle), à qualifier au fil de l'eau.
+
+## 16. 2026-12-02 — Remise à zéro de la validation des investisseurs
+
+À la demande de l'utilisateur, `is_validated = 0` pour les **443** fiches de la table `investors`
+(188 modifiées : 6 en statut 1, 8 en statut 2, 174 en statut 3), afin de repartir sur une revue
+manuelle complète de cette table. Nota : `investors` n'étant pas couverte par les triggers
+`change_log`, l'opération est tracée ici.
