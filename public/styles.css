@@ -193,6 +193,7 @@ header h1 {
   box-shadow: 0 0 0 3px rgba(184,114,122,.14);
 }
 .form-group textarea { resize: vertical; min-height: 52px; }
+#entDescription, #invDescription { min-height: 140px; font-size: 0.9em; line-height: 1.45; }
 
 .field-help { display: block; margin: 4px 0 7px; color: var(--muted); font-size: 0.80em; font-style: italic; }
 
