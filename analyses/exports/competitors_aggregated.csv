@@ -16,21 +16,14 @@ Google,Baidu,1
 Apple,Google,1
 Apple,Microsoft,1
 Apple,Samsung,1
-Apple,Xiaomi,1
-Apple,Huawei,1
-Apple,Dell,1
-Apple,Lenovo,1
-Apple,HP,1
-Apple,Spotify,1
-Apple,Netflix,1
-Apple,Amazon,1
-Alphabet,Microsoft,1
-Alphabet,Amazon,1
-Alphabet,Apple,1
-Alphabet,Meta,1
-Alphabet,ByteDance,1
-Alphabet,Tesla,1
-Alphabet,Alibaba,1
+Apple,Xiaomi(smartphone),1
+Apple,Huawei(smartphone),1
+Apple,Dell(PC),1
+Apple,Lenovo(PC),1
+Apple,HP(PC),1
+Apple,Spotify (Entertainment),1
+Apple,Netflix(Entertainment),1
+Apple,Amazon(Entertainment),1
 Microsoft,Amazon,1
 Microsoft,Google,1
 Microsoft,Meta,1
@@ -94,15 +87,6 @@ Tesla,Baidu,1
 Tesla,Xpeng,1
 Tesla,Mobileye,1
 Tesla,Nvidia,1
-Samsung Electronics,Apple,1
-Samsung Electronics,Xiaimi,1
-Samsung Electronics,Oppo,1
-Samsung Electronics,SK hynix,1
-Samsung Electronics,Micron technology,1
-Samsung Electronics,TSMC,1
-Samsung Electronics,LG lectronics,1
-Samsung Electronics,Hisense,1
-Samsung Electronics,TCL,1
 AMD,Nvidia,1
 AMD,Broadcom,1
 AMD,Marvell,1
@@ -110,12 +94,6 @@ AMD,Intel,1
 AMD,Qualcomm,1
 AMD,Apple,1
 AMD,Google,1
-Y combinator,Techstars,1
-Y combinator,500 Global,1
-Y combinator,Sequoia,1
-Y combinator,Horowitz,1
-Y combinator,Antler,1
-Y combinator,Entrepreneur First,1
 ByteDance,Meta,1
 ByteDance,Google,1
 ByteDance,Tencent,1
@@ -136,6 +114,9 @@ Cisco,CrowdStrike,1
 Cisco,Check Point,1
 Cisco,Microsoft,1
 Cisco,Zoom,1
+Cisco Systems,Arista,1
+Cisco Systems,Juniper,1
+Cisco Systems,Broadcom,1
 Oracle,Amazon,1
 Oracle,Google Cloud,1
 Oracle,Microsoft,1
@@ -155,6 +136,20 @@ Palantir,Booz Allen Hamilton,1
 Palantir,ChapsVision,1
 Palantir,Anduril,1
 Palantir,Thales,1
+Huawei,Nvidia,1
+Huawei,Ericsson,1
+Huawei,Nokia,1
+Huawei,ZTE,1
+Huawei,Cisco,1
+Huawei,Apple,1
+Huawei,Samsung,1
+Huawei,Xiami,1
+Huawei,Oppo,1
+Huawei,Vivo,1
+Huawei,Alibaba Cloud,1
+Huawei,AWS,1
+Huawei,Microsoft,1
+Huawei,Tencent clould,1
 Alibaba,Pinduoduo,1
 Alibaba,JD.com,1
 Alibaba,ByteDance,1
@@ -175,6 +170,11 @@ Adobe,Midjourney / Magnific AI,1
 Adobe,OpenAI,1
 Adobe,Runway,1
 Adobe,Rephrase.ai,1
+Marvell Technology,AMD,1
+SAP,Oracle Analytics,1
+SAP,IBM Cognos,1
+SAP,Microsoft Power BI,1
+SAP,Board International,1
 IBM,Microsoft,1
 IBM,Oracle,1
 IBM,Google Cloud,1
@@ -190,9 +190,9 @@ Databricks,Snowflake,1
 Databricks,Google Cloud,1
 Databricks,AWS,1
 Databricks,Microsoft,1
-Salesforce,Microsoft,1
+Salesforce,Microsoft (Dynamics 365),1
 Salesforce,Oracle,1
-Salesforce,SAP,1
+Salesforce,SAP (Customer Experience),1
 Salesforce,HubSpot,1
 Qualcomm,MediaTek,1
 Qualcomm,Nvidia,1
@@ -215,16 +215,25 @@ OpenAI,Deep Mind,1
 OpenAI,Meta,1
 OpenAI,Moonshot AI,1
 OpenAI,DeepSeek,1
-OpenAI,Z.ai,1
+OpenAI,Z.AI,1
 OpenAI,MiniMax,1
 OpenAI,Alibaba Cloud,1
 OpenAI,Tencent,1
 OpenAI,Baidu,1
 OpenAI,ByteDance,1
-BlackRock,The Vanguard Group,1
-BlackRock,State Street Global Advisors,1
-BlackRock,Fidelity Investments,1
-BlackRock,Brookfield Asset Management,1
+Delta Electronics,Mitsubishi Electric,1
+Delta Electronics,Omron,1
+Delta Electronics,Inovance,1
+Delta Electronics,Siemens,1
+Zhongji Innolight,Eoptolink,1
+Zhongji Innolight,Coherent,1
+Zhongji Innolight,Accelink Technologies,1
+Stripe,Ant Group,1
+Stripe,Adyen,1
+Stripe,PayPal,1
+Stripe,Braintree,1
+Stripe,Checkout.com,1
+Stripe,Shift4,1
 Waymo,Tesla,1
 Waymo,Zoox,1
 Waymo,Cruise,1
@@ -232,24 +241,31 @@ Waymo,Baidu,1
 Waymo,WeRide,1
 Snowflake,Databricks,1
 Snowflake,Google Cloud,1
-Snowflake,Amazon,1
+Snowflake,Amazon(Redshift),1
 Cambricon Technologies,Huawei,1
 Cambricon Technologies,Moore Threads Technology,1
 Cambricon Technologies,Hygon Information Technology,1
 Cambricon Technologies,Biren Technology,1
 Cambricon Technologies,Enflame,1
-Cambricon Technologies,Alibaba Group,1
+Cambricon Technologies,Alibaba Group (T-Head),1
 Cambricon Technologies,Baidu,1
 Cambricon Technologies,Nvidia,1
 Cloudflare,Akamai,1
 Cloudflare,Fastly,1
 Cloudflare,Imperva,1
-Cloudflare,Amazon,1
+Cloudflare,Amazon(AWS Shield),1
 Cloudflare,Microsoft,1
-Ant Group,Tencent,1
-Ant Group,Visa,1
-Ant Group,Mastercard,1
-Ant Group,Stripe,1
+Lumentum,Coherent,1
+Lumentum,Applied Optoelectronics,1
+Datadog,Dynatrace,1
+Datadog,New Relic,1
+Datadog,Cisco( Splunk),1
+Datadog,Elastic,1
+Datadog,Grafana,1
+Eoptolink,Zhongji Innolight,1
+Eoptolink,Coherent,1
+Eoptolink,Accelink Technologies,1
+Eoptolink,Applied Optoelectronics,1
 Thomson Reuters,Bloomberg,1
 Thomson Reuters,Wolters Kluwer,1
 Thomson Reuters,LexisNexis,1
@@ -257,45 +273,124 @@ Thomson Reuters,Harvey AI,1
 Thomson Reuters,Luminance,1
 Thomson Reuters,Dow Jones,1
 Thomson Reuters,S&P Global,1
-Zhipu AI,Moonshot AI,1
-Zhipu AI,DeepSeek,1
-Zhipu AI,MiniMax,1
-Zhipu AI,OpenAI,1
-Zhipu AI,Anthropic,1
-Anduril Industries,Lockheed Martin,1
-Anduril Industries,Raytheon,1
-Anduril Industries,Boeing,1
-Anduril Industries,Northrop Grumman,1
-Anduril Industries,Shield AI,1
-Anduril Industries,Helsing,1
-Anduril Industries,Mach Industries,1
-Anduril Industries,Skydio,1
-Anduril Industries,Teal Drones,1
-Anduril Industries,Quantum Systems,1
+NetEase,Tencent,1
+NetEase,miHoYo (HoYoverse),1
+NetEase,ByteDance,1
+NetEase,Alibaba,1
+NetEase,New Oriental,1
+NetEase,TAL Education,1
+NetEase,Tencent Music,1
+Z.AI,Moonshot AI,1
+Z.AI,DeepSeek,1
+Z.AI,MiniMax,1
+Z.AI,OpenAI,1
+Z.AI,Anthropic,1
+Nebius Group,Crusoe,1
+Nebius Group,CoreWeave,1
+Nebius Group,Lambda Labs,1
+Nebius Group,Lambda Cloud,1
+Nebius Group,AWS,1
+Nebius Group,Google Cloud,1
+Nebius Group,Microsoft,1
+Teradyne,Advantest,1
+Teradyne,FormFactor,1
+Coherent,Lumentum,1
+Coherent,Zhongji Innolight,1
+Coherent,Eoptolink,1
+Coherent,Applied Optoelectronics,1
+Keysight Technologies,Anritsu,1
+Keysight Technologies,Teradyne,1
+Ciena,Oriole Networks,1
+RELX,Thomson Reuters(Westlaw),1
+RELX,Wolters Kluwer,1
+RELX,Springer Nature,1
+RELX,John Wiley & Sons.,1
+Fujikura,Furukawa Electric,1
+Fujikura,Corning,1
+Fujikura,Sumitomo Electric,1
+Anduril,Lockheed Martin,1
+Anduril,Raytheon,1
+Anduril,Boeing,1
+Anduril,Northrop Grumman,1
+Anduril,Shield AI,1
+Anduril,Helsing,1
+Anduril,Mach Industries,1
+Anduril,Skydio,1
+Anduril,Teal Drones,1
+Anduril,Quantum Systems,1
 DeepSeek,OpenAI,1
 DeepSeek,Anthropic,1
-DeepSeek,Moonshot AI,1
+DeepSeek,Moonshot AI (Kimi),1
 DeepSeek,Zhipu AI,1
 DeepSeek,Alibaba,1
 Anysphere,DeepMind,1
-Anysphere,Microsoft,1
-Anysphere,Anthropic,1
+Anysphere,Microsoft(GitHub Copilot),1
+Anysphere,Anthropic(Claude Code),1
 Anysphere,Windsurf,1
 Anysphere,Codeium,1
 Anysphere,OpenAI,1
-Anysphere,Meta,1
-Microchip Technology Inc,NXP Semiconductors,1
-Microchip Technology Inc,STMicroelectronics,1
-Microchip Technology Inc,Renesas Electronics,1
-Microchip Technology Inc,Infineon Technologies,1
-Microchip Technology Inc,Texas Instruments,1
-Microchip Technology Inc,Analog Devices,1
-Microchip Technology Inc,onsemi,1
-Figure AI,Tesla,1
-Figure AI,Boston Dynamics,1
-Figure AI,Agility Robotics,1
+Anysphere,Meta(Muse),1
+Strategy (ex-MicroStrategy),SAP Analytics Cloud,1
+Strategy (ex-MicroStrategy),Oracle Analytics,1
+Strategy (ex-MicroStrategy),Qlik,1
+Strategy (ex-MicroStrategy),Domo,1
+Strategy (ex-MicroStrategy),IBM Cognos,1
+UMC,Tower Semiconductor,1
+UMC,GlobalFoundries,1
+UMC,STMicroelectronics,1
+Nintendo,Sony Interactive Entertainment,1
+Nintendo,Microsoft,1
+Nintendo,Valve,1
+Nintendo,Tencent,1
+Astera Labs,Kandou AI,1
+Electronic Arts,Take-Two Interactive,1
+Electronic Arts,Microsoft,1
+Electronic Arts,Ubisoft,1
+Electronic Arts,Konami,1
+AutoDesk,Dassault Systèmes (CATIA),1
+AutoDesk,Bentley Systems,1
+AutoDesk,Nemetschek (Archicad),1
+AutoDesk,Siemens Digital Industries Software,1
+AutoDesk,SolidWorks,1
+AutoDesk,Adobe,1
+AutoDesk,Blender (Open Source),1
+AutoDesk,Epic Games (Unreal Engine),1
+Sumitomo Electric,Fujikura,1
+Sumitomo Electric,Furukawa Electric,1
+Sumitomo Electric,Corning,1
+STMicroelectronics,Microchip Technology Inc,1
+Credo Technology Group,Marvell Technology,1
+Credo Technology Group,Broadcom,1
+Credo Technology Group,MaxLinear,1
+Microchip Technology,NXP Semiconductors,1
+Microchip Technology,STMicroelectronics,1
+Microchip Technology,Renesas Electronics,1
+Microchip Technology,Infineon Technologies,1
+Microchip Technology,Texas Instruments,1
+Microchip Technology,Analog Devices,1
+Microchip Technology,onsemi,1
+Figure AI,Tesla (Optimus),1
+Figure AI,Boston Dynamics (Atlas),1
+Figure AI,Agility Robotics (Digit),1
 Figure AI,Unitree,1
 Figure AI,AgiBot,1
+Take-Two Interactive,Electronic Arts,1
+Take-Two Interactive,Microsoft,1
+Take-Two Interactive,Ubisoft,1
+Take-Two Interactive,Tencent,1
+Twilio,Sinch,1
+Twilio,Vonage (Ericsson),1
+Twilio,Infobip,1
+Twilio,MessageBird,1
+Twilio,Plivo,1
+FANUC,Franka Emika,1
+FANUC,ABB,1
+FANUC,KUKA,1
+FANUC,Siemens,1
+FANUC,Epson Robot,1
+FANUC,Mujin,1
+FANUC,Covariant,1
+FANUC,Physical Intelligence,1
 GitHub,Gitlab,1
 GitHub,AtlassianBitBucket,1
 GitHub,Cursor,1
@@ -305,19 +400,55 @@ Moonshot AI,DeepSeek,1
 Moonshot AI,Zhipu AI,1
 Moonshot AI,OpenAI,1
 Moonshot AI,Anthropic,1
+Roblox,Epic Games,1
+Roblox,Microsoft,1
+Roblox,Unity,1
+Roblox,Tencent,1
+Safe Superintelligence,OpenAI,1
+Safe Superintelligence,Anthropic,1
+Safe Superintelligence,DeepMind,1
+Safe Superintelligence,Meta (Superintelligence Labs),1
+Fanatics,Nike,1
+Fanatics,Adidas,1
+Fanatics,Under Armour,1
+Reddit,Stack Overflow,1
+Reddit,News Corp,1
+Reddit,Shutterstock,1
+Tower Semiconductor,GlobalFoundries,1
+Tower Semiconductor,TSMC,1
 Scale AI,Surge AI,1
 Scale AI,Snorkel AI,1
 Scale AI,Data Annotation,1
 Scale AI,Appen,1
-Scale AI,Telus digital,1
+Scale AI,TELUS Digital,1
 Scale AI,Sama,1
-Scale AI,Cloudfactory,1
+Scale AI,CloudFactory,1
 Scale AI,Labelbox,1
-Scale AI,Superannotate,1
+Scale AI,SuperAnnotate,1
 Scale AI,Encord,1
 Scale AI,iMerit,1
 Scale AI,Refuel,1
 Scale AI,PublicAI,1
+Slack,Microsoft(Teams),1
+Slack,Mattermost,1
+Slack,Rocket.Chat,1
+Slack,Discord,1
+Slack,Chnaty,1
+Slack,Twist,1
+Reflection,DeepSeek,1
+Reflection,OpenAI,1
+Reflection,aNTHROPIC? cOGNITION ai,1
+GlobalFoundries,TSMC,1
+GlobalFoundries,Tower Semiconductor,1
+Hewlett Packard Enterprise (HPE),Dell Technologies,1
+Hewlett Packard Enterprise (HPE),Lenovo,1
+Hewlett Packard Enterprise (HPE),Supermicro,1
+Hewlett Packard Enterprise (HPE),Cisco Systems,1
+Hewlett Packard Enterprise (HPE),Inspur.,1
+MACOM Technology Solutions,Semtech,1
+MACOM Technology Solutions,MaxLinear,1
+MACOM Technology Solutions,Qorvo,1
+MACOM Technology Solutions,Skyworks,1
 Cognition AI,Cursor,1
 Cognition AI,Microsoft,1
 Cognition AI,Anthropic,1
@@ -328,6 +459,24 @@ Kuaishou,OpenAI,1
 Kuaishou,Black Forest Labs,1
 Kuaishou,Runway,1
 Kuaishou,Midjourney,1
+AST SpaceMobile,SPACE42,1
+CoreWeave,Microsoft,1
+CoreWeave,AWS,1
+CoreWeave,Google Cloud,1
+CoreWeave,Lambda Labs,1
+CoreWeave,Crusoe Energy,1
+CoreWeave,Nebius,1
+CoreWeave,FluidStack,1
+CoreWeave,SpaceX,1
+Zoom Video Communications,Microsoft (Teams),1
+Zoom Video Communications,Cisco Systems (Webex),1
+Zoom Video Communications,Google,1
+Zoom Video Communications,Slack (Salesforce),1
+Zoom Video Communications,RingCentral,1
+Bandai Namco,Sony,1
+Bandai Namco,Nintendo,1
+Bandai Namco,Sega Sammy,1
+Bandai Namco,Takara Tomy,1
 Cohere,Anthropic,1
 Cohere,Mistral,1
 Cohere,OpenAI,1
@@ -335,60 +484,128 @@ Cohere,Meta,1
 Cohere,DeepMind,1
 Perplexity,OpenAI,1
 Perplexity,DeepMind,1
-Perplexity,Microsoft,1
-Perplexity,Anthropic,1
+Perplexity,Microsoft(Copilot),1
+Perplexity,Anthropic(Claude),1
 Perplexity,you.com,1
 Boston Dynamics,Figure AI,1
-Boston Dynamics,Tesla,1
+Boston Dynamics,Tesla(Optimus),1
 Boston Dynamics,Agility Robotics,1
 Boston Dynamics,Unitree Robotics,1
+Furukawa Electric,Fujikura,1
+Furukawa Electric,Corning,1
+Furukawa Electric,Sumitomo Electric,1
+Inovance Technology,Mitsubishi Electric,1
+Inovance Technology,Delta,1
+Inovance Technology,Estun,1
+Inovance Technology,STEP,1
+Konami,Bandai Namco,1
+Konami,Capcom,1
+Konami,Sega Sammy,1
+Konami,Electronic Arts,1
 Anthropic,OpenAI,1
 Anthropic,MistralAI,1
 Anthropic,DeepMind,1
 Anthropic,Cohere,1
 Anthropic,DeepSeek,1
 Anthropic,Alibaba,1
+Cap Gemini,IBM,1
+Cap Gemini,Accenture,1
+Cap Gemini,Cognizant,1
+Cap Gemini,Infosys,1
+Cap Gemini,Wipro,1
+Cap Gemini,Sopa steria,1
+Cap Gemini,Atos,1
+Cap Gemini,Inetum,1
+Epic Systems,Oracle Health,1
+Epic Systems,MEDITECH,1
+Epic Systems,athenahealth,1
+Epic Systems,Allscripts,1
+Epic Systems,IBM,1
+Epic Systems,McKesson,1
+Accelink Technologies,Zhongji Innolight,1
+Accelink Technologies,Eoptolink,1
+Accelink Technologies,Coherent,1
 Cerebras,Nvidia,1
 Cerebras,AMD,1
 Cerebras,Intel,1
 Cerebras,Google Cloud,1
 Cerebras,Microsoft,1
 Cerebras,CoreWeave,1
-Helsing,Anduril,1
-Helsing,Palantir,1
-Helsing,Harmattan AI,1
+Helsing AI,Anduril,1
+Helsing AI,Palantir,1
+Helsing AI,Harmattan AI,1
 Kling AI,OpenAI,1
 Kling AI,DeepMind,1
 Kling AI,Runway,1
 Kling AI,Luma AI,1
-Kling AI,BytesDance,1
+Kling AI,ByteDance(Seedance),1
 Kling AI,Jimeng,1
 Kling AI,Hailuo AI,1
 Kling AI,MiniMax,1
+Akamai,Cloudflare,1
+Akamai,Fastly,1
+Akamai,AWS,1
+Akamai,Microsoft,1
+Akamai,Google Cloud,1
+ZTO Express,SF Express,1
+ZTO Express,YTO Express,1
+ZTO Express,STO Express,1
+ZTO Express,Yunda Express,1
+ZTO Express,J&T Express,1
+ZTO Express,Alibaba(Cainiao Network),1
+BE Semiconductor Industries,ASMPT,1
+BE Semiconductor Industries,Kulicke & Soffa,1
+Fabrinet,Celestica,1
+Fabrinet,Benchmark,1
 Dynatrace,Datadog,1
 Dynatrace,Splunk,1
 Dynatrace,New Relic,1
 Dynatrace,Elastic,1
 Dynatrace,Cisco,1
-Sierra,Decagon,1
-Sierra,Cresta AI,1
-Sierra,Poly AI,1
-Sierra,Cognugy,1
-Sierra,Parloa,1
-Sierra,Ada Support,1
+News Corp,Axel Springer,1
+News Corp,Reddit,1
+Sierra AI,Decagon,1
+Sierra AI,Cresta AI,1
+Sierra AI,POly AI,1
+Sierra AI,Cognugy,1
+Sierra AI,Parloa,1
+Sierra AI,Ada Support,1
+Applied Intuition,dSPACE,1
+Applied Intuition,Ansys,1
+Applied Intuition,Vector Informatik,1
 Langfuse,LangSmith.Arize Phoenix,1
 Langfuse,Trulens,1
-Langfuse,WandB Prompts,1
+Langfuse,WandB Prompts (Weights & Biases),1
 Langfuse,MLflow,1
+Century Huatong,Tencent,1
+Century Huatong,NetEase,1
+Century Huatong,37 Interactive Entertainment,1
+Century Huatong,Lilith Games,1
 Nscale,CoreWeave,1
-Nscale,Lambda Labs,1
+Nscale,Lambda Labs (Lambda),1
 Nscale,Crusoe,1
 Nscale,Hyperstack,1
 Nscale,Scaleway,1
 Nscale,OVHcloud,1
-Nscale,Nebius Group,1
+Nscale,Nebius Group (Nebius),1
 Nscale,RunPod,1
 Nscale,Spheron,1
+Amkor Technology,ASE Group,1
+Amkor Technology,JCET Group,1
+Amkor Technology,TSMC,1
+Skild AI,Physical Intelligence,1
+Skild AI,Covariant AI,1
+Skild AI,DeepMind,1
+Skild AI,Figure AI,1
+Skild AI,Tesla (Projet Optimus),1
+Skild AI,1X Technologies,1
+Lovable,Bolt,1
+Lovable,Vercel,1
+Lovable,Cursor,1
+Nexon,NCSoft,1
+Nexon,Krafton,1
+Nexon,Netmarble,1
+Nexon,Tencent,1
 Aurora Innovation,KodiakRobotics,1
 Aurora Innovation,Waabi,1
 Aurora Innovation,Stack AV,1
@@ -398,14 +615,40 @@ Aurora Innovation,Einride,1
 Aurora Innovation,Waymo,1
 Aurora Innovation,Wayve,1
 Aurora Innovation,Nuro,1
-Celonis,SAP,1
-Celonis,Microsoft,1
+Biren Technology,Cambricon Technologies,1
+Biren Technology,AMD,1
+Biren Technology,Nvidia,1
+OpenEvidence,UpToDate,1
+OpenEvidence,OpenAI,1
+OpenEvidence,Hippocratic AI,1
+Baseten,Modal,1
+Baseten,Replicate,1
+Baseten,Fireworks AI,1
+Baseten,Together AI,1
+Baseten,Anyscale,1
+Cyera,Wiz,1
+Cyera,Varonis,1
+Cyera,BigID,1
+Cyera,Securitin,1
+Cyera,Rubrick,1
+Celonis,SAP(Signavio),1
+Celonis,Microsoft( Power Automate),1
 Celonis,UiPath,1
 Celonis,IBM,1
-Celonis,Software AG,1
+Celonis,Software AG(ARIS),1
 Celonis,Appian,1
 Celonis,ServiceNow,1
 Celonis,Durable Capital Partners,1
+Viasat,SPACE42,1
+Viasat,Starlink (SpaceX),1
+Viasat,Kuiper,1
+Viasat,Eutelsat OneWeb (fusionné),1
+Viasat,SES,1
+Viasat,Intelsat.,1
+Applied Optoelectronics,Coherent,1
+Applied Optoelectronics,Lumentum,1
+Applied Optoelectronics,Eoptolink,1
+Applied Optoelectronics,Zhongji Innolight,1
 Mistral AI,OpenAI,1
 Mistral AI,Cohere,1
 Mistral AI,Anthropic,1
@@ -417,8 +660,22 @@ Mistral AI,Poolside,1
 Mistral AI,DeepL,1
 Mistral AI,Helsing,1
 Mistral AI,Black Forest Labs,1
-Harvey,CoCounsel,1
-Harvey,Lexis+ AI / Protégé,1
+Xpeng,Nio,1
+Xpeng,Li Auto,1
+Xpeng,BYD,1
+Xpeng,Tesla,1
+Xpeng,Xiaomi,1
+FormFactor,Teradyne,1
+FormFactor,Advantest,1
+StepFun,Zhipu AI,1
+StepFun,MiniMax,1
+StepFun,Moonshot AI,1
+StepFun,DeepSeek,1
+StepFun,OpenAI,1
+StepFun,Anthropic,1
+StepFun,Mistral AI,1
+Harvey,CoCounsel(Thomson Reuters),1
+Harvey,Lexis+ AI / Protégé(LexisNexis),1
 Harvey,Legora,1
 Harvey,LegalFly,1
 Harvey,Spellbook,1
@@ -434,6 +691,18 @@ Physical Intelligence,Figure AI,1
 Physical Intelligence,Tesla,1
 Physical Intelligence,1X Technologies,1
 Physical Intelligence,Apptronik,1
+Capcom,Square Enix,1
+Capcom,Bandai Namco,1
+Capcom,Konami,1
+Capcom,Electronic Arts,1
+Elastic,Glean Technologies,1
+Elastic,Pinecone,1
+Elastic,Milvus,1
+Elastic,Weaviate,1
+Elastic,Qdrant,1
+Elastic,Splunk (Cisco),1
+Elastic,Datadog,1
+Elastic,Dynatrace,1
 MiniMax,Kuaishou,1
 MiniMax,OpenAI,1
 MiniMax,Runway,1
@@ -442,18 +711,27 @@ MiniMax,Moonshot AI,1
 MiniMax,Zhipu AI,1
 MiniMax,ElevenLabs,1
 MiniMax,Character.ai,1
+Supercell,King,1
+Supercell,Scopely,1
+Supercell,Playrix,1
+Supercell,Moon Active,1
+Mercor,Scale AI,1
+Mercor,Surge AI,1
+Mercor,Turing,1
+Mercor,Handshake AI,1
+Mercor,micro1,1
 "Midjourney, Inc.",OpenAI,1
 "Midjourney, Inc.",Stabilitye AI,1
 "Midjourney, Inc.",Ideogram,1
 "Midjourney, Inc.",Flux,1
 "Midjourney, Inc.",Adobe,1
-1X Technologies,Tesla,1
+1X Technologies,Tesla(Optimus),1
 1X Technologies,Figure AI,1
 1X Technologies,Agility Robotics,1
 1X Technologies,Boston Dynamics,1
 1X Technologies,Apptronik,1
-Cognition,Anysphere,1
-Cognition,Anthropic,1
+Cognition,Anysphere(Cursor),1
+Cognition,Anthropic(Claude),1
 Cognition,Githbub,1
 Cognition,Openhands,1
 Crusoe,CoreWeave,1
@@ -467,6 +745,15 @@ Crusoe,Constellation Energy,1
 Crusoe,Deep Green,1
 Crusoe,Digital Realty,1
 Crusoe,Equinix,1
+Qlik,Microsoft Power BI,1
+Qlik,Tableau,1
+Qlik,MicroStrategy,1
+Qlik,ThoughtSpot,1
+Qlik,SAP Analytics Cloud,1
+MaxLinear,NXP,1
+MaxLinear,Marvell Technology,1
+MaxLinear,Broadcom,1
+MaxLinear,MACOM Technology Solutions,1
 Cognex,Keyence,1
 Cognex,SICK AG,1
 Cognex,Omron,1
@@ -478,7 +765,7 @@ Wayve,Zoox,1
 Wayve,Cruise,1
 Wayve,Mobileye,1
 Wayve,Bosch,1
-Wayve,Pony.AI,1
+Wayve,Pony.ai,1
 Kraken Technologies,Salesforce,1
 Kraken Technologies,Oracle,1
 Kraken Technologies,SAP,1
@@ -487,7 +774,33 @@ Kraken Technologies,gridX,1
 Kraken Technologies,Kaluza,1
 Tempus AI,Guardant Health,1
 Tempus AI,Natera,1
-Tempus AI,Roche,1
+Tempus AI,Roche (Flatiron Health ),1
+Praktika,Speak,1
+Praktika,Talkpal,1
+Praktika,ELSA Speak,1
+Praktika,Duolingo,1
+Praktika,Langotalk,1
+Praktika,Tutor Lily,1
+Quantum Systems,Anduril,1
+Quantum Systems,Helsing,1
+Quantum Systems,AeroVironment,1
+Quantum Systems,Teledyne,1
+Quantum Systems,Delair,1
+Quantum Systems,Parrot,1
+SenseTime,Baidu,1
+SenseTime,Tencent,1
+SenseTime,Megvii (Face++),1
+SenseTime,Kuaishou,1
+SenseTime,Moonshot AI,1
+SenseTime,Baichuan Intelligen,1
+Duolingo,Busuu,1
+Duolingo,Babbel,1
+Duolingo,Rosetta Stone,1
+Duolingo,Memrise,1
+Duolingo,Coursera,1
+Duolingo,and emerging AI-native conversational tools.,1
+Bilibili,Douyin,1
+Bilibili,Kuaishou,1
 Glean Technologies,Heptabase,1
 Glean Technologies,Notion,1
 Glean Technologies,ClickUp,1
@@ -496,30 +809,85 @@ Glean Technologies,Elasticsearch,1
 Glean Technologies,Coveo,1
 Glean Technologies,Dust / Gumloop,1
 SentinelOne,CrowdStrike Falcon,1
-SentinelOne,Microsoft,1
+SentinelOne,Microsoft(Defender),1
 SentinelOne,Cortex XDR,1
 SentinelOne,Sophos Endpoint,1
 SentinelOne,Vision One,1
-Groq,Cerebras,1
-Groq,SambaNova,1
-Groq,Tenstorrent,1
-Groq,Nvidia,1
-Groq,Google Cloud,1
-Groq,AWS,1
-Groq,SiliconFlow,1
-Groq,Fireworks AI,1
+"Hinge Health, Inc.",Sword Health,1
+"Hinge Health, Inc.",Omada Health,1
+"Hinge Health, Inc.",Vori Health,1
+OpenRouter,EdenAI,1
+OpenRouter,AI/ML API,1
+OpenRouter,Porkey,1
+OpenRouter,Requesty,1
+OpenRouter,LiteLLM,1
+OpenRouter,Cloudflare,1
+OpenRouter,Vercel AI,1
+OpenRouter,Together AI,1
+OpenRouter,Fireworks AI,1
+OpenRouter,Groq,1
+Neura Robotics,Figure AI,1
+Neura Robotics,Tesla(Opetimus),1
+Neura Robotics,Boston Dynamics,1
+Neura Robotics,Unitree Robotics,1
+Neura Robotics,AgiBot,1
+Neura Robotics,Zhyyuan,1
+Neura Robotics,UBtech,1
+Neura Robotics,Agile Robots,1
+Neura Robotics,1X Technologies,1
+Neura Robotics,PAL robotics,1
+Neura Robotics,Universal Robot,1
+Neura Robotics,ABB,1
+Neura Robotics,FANUC,1
+Lumen Technologies,AT&T,1
+Lumen Technologies,Verizon Communications,1
+Lumen Technologies,Comcast Business,1
+Lumen Technologies,Colt Technology Services,1
+Lumen Technologies,Zayo Group,1
+Soitec,Shin-Etsu,1
+Soitec,GlobalWafers,1
 Mobileye,Nvidia,1
 Mobileye,Qualcomm,1
 Mobileye,Tesla,1
 Mobileye,Waymo,1
+Amdocs Limited,Ericsson,1
+Amdocs Limited,Netcracker,1
+Amdocs Limited,Oracle Communications,1
+Amdocs Limited,Huawei,1
+Amdocs Limited,CSG Systems,1
+Amdocs Limited,Salesforce,1
+Amdocs Limited,ServiceNow,1
+Krafton,Nexon,1
+Krafton,NCSoft,1
+Krafton,Tencent,1
+Krafton,Epic Games,1
+CD Projekt,Larian Studios,1
+CD Projekt,Bethesda,1
+CD Projekt,Rockstar Games,1
+CD Projekt,Ubisoft,1
 UiPath,Automation Anywhere,1
 UiPath,SS&C Blue Prism,1
-UiPath,Microsoft,1
+UiPath,Microsoft( Power Automate),1
 UiPath,SAP,1
 UiPath,Zapier,1
 UiPath,Workato,1
 UiPath,Make,1
 UiPath,n8n,1
+AgiBot,Figure AI,1
+AgiBot,Unitree Robotics,1
+AgiBot,UBTECH Robotics,1
+AgiBot,Fourier Intelligence,1
+AgiBot,Tesla (Optimus),1
+AgiBot,Agility Robotics,1
+AgiBot,Boston Dynamics,1
+Square Enix,Capcom,1
+Square Enix,Bandai Namco,1
+Square Enix,Sega,1
+Square Enix,Nintendo,1
+AutoStore,Exotec,1
+AutoStore,GreyOrange,1
+AutoStore,Addverb,1
+AutoStore,Geek+,1
 ContentSquare,Glassbox,1
 ContentSquare,Fullstoryn,1
 ContentSquare,Quantum metric,1
@@ -527,12 +895,30 @@ ContentSquare,Amplitude,1
 ContentSquare,Mixpanel,1
 ContentSquare,pendo,1
 ContentSquare,Microsoft,1
+Lyra Health,Spring Health,1
+Lyra Health,Talkspace,1
+Lyra Health,Headspace,1
 Presight AI,IBM,1
 Presight AI,Palantir,1
 Presight AI,HPE,1
 Presight AI,Splunk,1
 Presight AI,Elastic,1
 Presight AI,SPACE42,1
+SambaNova,Nvidia,1
+SambaNova,Groq,1
+SambaNova,Cerebras,1
+SambaNova,Google Cloud,1
+SambaNova,AWS,1
+SambaNova,Meta,1
+SambaNova,AMS,1
+SambaNova,Intel,1
+Apptronik,1X Technologies,1
+Apptronik,Figure AI .Tesla (Optimus),1
+Apptronik,Agility Robotics (Digit),1
+37 Interactive Entertainment,Tencent,1
+37 Interactive Entertainment,NetEase,1
+37 Interactive Entertainment,Century Huatong,1
+37 Interactive Entertainment,Perfect World,1
 Suno AI,Udio,1
 Suno AI,MiniMax,1
 Suno AI,ElevenLabs,1
@@ -540,6 +926,8 @@ Suno AI,Saunoto,1
 Suno AI,Mureka,1
 Suno AI,AIVA,1
 Suno AI,Beatoven.ai,1
+AXT,Sumitomo Electric,1
+AXT,JX Advanced Metals,1
 Runway,Luma AI,1
 Runway,Pika Labs,1
 Runway,World Labs,1
@@ -549,17 +937,42 @@ Runway,Kling AI,1
 Runway,Hailuo AI,1
 Runway,MiniMax,1
 Runway,Vidu,1
-Abridge,Microsoft,1
 Abridge,Ambience Healthcare,1
-Abridge,DeepScribe,1
+Abridge,Microsoft,1
 Abridge,Nabla,1
-Abridge,Freed,1
+Abridge,Suki AI,1
+Abridge,Heidi Health,1
 Ineffable Intelligence,DeepMind,1
 Ineffable Intelligence,Recursive Superintelligence,1
 Ineffable Intelligence,AMI Labs,1
+AIXTRON,Veeco,1
+AIXTRON,AMEC,1
 World Labs,AMI Labs,1
 World Labs,DeepMind,1
 World Labs,Odyssey,1
+OakNorth Credit Intelligence,Moody,1
+OakNorth Credit Intelligence,nCino,1
+OakNorth Credit Intelligence,Numerated,1
+OakNorth Credit Intelligence,Abrigo,1
+5C,AIME,1
+5C,CoreWeave,1
+5C,Lambda Labs,1
+5C,Voltage Park,1
+5C,Equinix,1
+5C,Digital Realty,1
+5C,Vantage Data Centers,1
+Neuralink,Synchron,1
+Neuralink,Precision Neuroscience,1
+Neuralink,Paradromics,1
+Neuralink,Blackrock Neurotech,1
+LG CNS,Samsung SDS,1
+LG CNS,SK C&C,1
+LG CNS,Accenture,1
+LG CNS,Cognizant,1
+"Doximity, Inc.",Sermo,1
+"Doximity, Inc.",Docplanner,1
+"Doximity, Inc.",Microsoft,1
+"Doximity, Inc.",OpenEvidence,1
 Recursive Superintelligence,AMI Labs,1
 Recursive Superintelligence,Ineffable Intelligence,1
 Recursive Superintelligence,SSI,1
@@ -569,12 +982,17 @@ Recursive Superintelligence,Mirendil,1
 Recursive Superintelligence,OpenAI,1
 Recursive Superintelligence,DeepMind,1
 Recursive Superintelligence,Anthropic,1
-Hugging Face,Microsoft,1
+Color Health,Accolade,1
+Color Health,Included Health,1
+Color Health,23andMe,1
+Color Health,Tempus,1
+Hugging Face,Microsoft(Github Models),1
 Hugging Face,Replicate,1
 Hugging Face,TogetherAI,1
 Hugging Face,Fireworks AI,1
 Hugging Face,civitai,1
 Hugging Face,Kaggle,1
+Hugging Face,VLLM,1
 Decagon,Sierra,1
 Decagon,Ada Support,1
 Decagon,Salesforce,1
@@ -582,12 +1000,34 @@ Decagon,POly AI,1
 Decagon,Zendesk AI,1
 Decagon,Bland AI,1
 Decagon,Retell AI,1
+Zapier,UiPath,1
+Zapier,Make,1
+Zapier,n8n,1
+Zapier,Workato,1
+Zapier,Tray.io,1
+Zapier,Microsoft,1
+Alteryx,Dataiku,1
+ThoughtSpot,Sigma Computing,1
+ThoughtSpot,Power BI,1
+ThoughtSpot,Tableau,1
+ThoughtSpot,Looker,1
+ThoughtSpot,Domo,1
 Fermi Inc.,Digital Realty Trust,1
 Fermi Inc.,Equinix,1
 Fermi Inc.,Constellation Energy,1
+Sega Sammy,Bandai Namco,1
+Sega Sammy,Capcom,1
+Sega Sammy,Konami,1
+Sega Sammy,Square Enix,1
+Doctolib,Docplanner,1
+Doctolib,Maiia,1
+Doctolib,Zocdoc,1
+Doctolib,Nabla,1
+Doctolib,Heidi Health,1
+Doctolib,Tandem Health,1
 Synthesia,HeyGen,1
 Synthesia,OpenAI,1
-Synthesia,Runway,1
+Synthesia,Runway(Gen-2 / Gen-3),1
 Synthesia,Hour One,1
 Synthesia,Colossyan,1
 Luma AI,Runway,1
@@ -596,36 +1036,84 @@ Luma AI,DeepMind,1
 Luma AI,Kiri Engine,1
 Luma AI,CSM.ai,1
 Luma AI,Kling AI,1
+Sword Health,Hinge Health,1
+Sword Health,Omada Health,1
+Sword Health,Vori Health,1
+insightsoftware,Board International,1
+insightsoftware,Anaplan,1
+insightsoftware,GoodData,1
+insightsoftware,Yellowfin,1
 Dataiku,C3 AI,1
 Dataiku,Palentir,1
 Dataiku,Alterx,1
 Dataiku,Databricks,1
 Dataiku,Snowflake,1
-Doctolib,Nabla,1
-Doctolib,Scribe Médical,1
-Doctolib,Tandem Health,1
-Doctolib,Heidi Health,1
-Doctolib,Microsoft,1
-Doctolib,Synapse Medicine,1
-Doctolib,Maiia,1
-Doctolib,Zocdoc,1
-Doctolib,MioDottore,1
-Doctolib,Docplanner,1
-Doctolib,TopDoctors,1
-AMI,Physical Intelligence,1
-AMI,World Labs,1
-AMI,Skild AI,1
-AMI,OpenAI,1
-AMI,DeepMind,1
-AMI,MetaAI,1
-AMI,Ineffable Intelligence,1
-AMI,Thinking Machines Lab,1
+Kadokawa,Bandai Namco,1
+Kadokawa,Capcom,1
+Kadokawa,Square Enix,1
+Kadokawa,Sega,1
+HIWIN Technologies,IAI,1
+HIWIN Technologies,Yamaha,1
+HIWIN Technologies,Delta,1
+HIWIN Technologies,THK-adjacent motion suppliers,1
+Ambarella,Teraki,1
+Ambarella,Mobileye (Intel),1
+Ambarella,Nvidia,1
+Ambarella,Qualcomm,1
+Ambarella,HiSilicon (Huawei),1
+Ambarella,OmniVision,1
+Ambarella,Texas Instruments,1
+Ambarella,Novatek,1
+Koei Tecmo,Capcom,1
+Koei Tecmo,Square Enix,1
+Koei Tecmo,Bandai Namco,1
+Koei Tecmo,Sega,1
+AMI Labs,Physical Intelligence,1
+AMI Labs,World Labs,1
+AMI Labs,Skild AI,1
+AMI Labs,OpenAI,1
+AMI Labs,DeepMind,1
+AMI Labs,MetaAI,1
+AMI Labs,Ineffable Intelligence,1
+AMI Labs,Thinking Machines Lab,1
+Snorkel AI,Mercor,1
+Snorkel AI,Handshake AI,1
+Snorkel AI,micro1,1
+Snorkel AI,Scale AI,1
+NCSoft,Nexon,1
+NCSoft,Krafton,1
+NCSoft,Netmarble,1
+NCSoft,Kakao Games,1
+Handshake AI,Mercor,1
+Handshake AI,Invisible Technologies,1
+Handshake AI,Prolific,1
+Handshake AI,Surge AI,1
+Innovaccer,Health Catalyst,1
+Innovaccer,Epic Systems,1
+Innovaccer,Oracle Health,1
+Innovaccer,Datavant,1
 Pony AI,WeRide,1
 Pony AI,Baidu,1
 Pony AI,Waymo,1
 Pony AI,Aurora Innovation,1
 Pony AI,Kodiak Robitics,1
 Pony AI,Inceptio technology,1
+Horizon Robotics,Nvidia,1
+Horizon Robotics,Mobileye,1
+Horizon Robotics,Qualcomm,1
+Horizon Robotics,Black Sesame Technologies,1
+Horizon Robotics,Huawei,1
+Veeco Instruments,AIXTRON,1
+Veeco Instruments,Applied Materials,1
+Veeco Instruments,Riber,1
+Doosan Robotics,Franka Emika,1
+Komodo Health,IQVIA,1
+Komodo Health,Flatiron Health,1
+Komodo Health,Clarify Health,1
+Komodo Health,Owkin,1
+Spring Health,Lyra Health,1
+Spring Health,Talkspace,1
+Spring Health,Headspace,1
 Black Forest Labs,Midjourney,1
 Black Forest Labs,OpenAI,1
 Black Forest Labs,Stability AI,1
@@ -641,6 +1129,12 @@ Black Forest Labs,Recraft AI,1
 Black Forest Labs,Runway,1
 Black Forest Labs,Luma AI,1
 Black Forest Labs,MiniMax,1
+Upstart,LendingClub,1
+Upstart,Prosper,1
+Upstart,SoFi,1
+Upstart,Avant,1
+Upstart,Credibly,1
+Aehr Test Systems,Advantest,1
 Recursion Pharmaceuticals,Schrödinger,1
 Recursion Pharmaceuticals,Insilico Medicine,1
 Recursion Pharmaceuticals,Exscientia,1
@@ -648,6 +1142,23 @@ Recursion Pharmaceuticals,DeepMind,1
 Recursion Pharmaceuticals,Numerion Labs,1
 Recursion Pharmaceuticals,Valo Health,1
 Recursion Pharmaceuticals,Relay Therapeutics,1
+Sigma Computing,ThoughtSpot,1
+Sigma Computing,Looker,1
+Sigma Computing,Power BI,1
+Sigma Computing,Hex,1
+Sigma Computing,Tableau,1
+Headspace,Spring Health,1
+Headspace,Lyra Health,1
+Headspace,Talkspace,1
+Headspace,Woebot Health,1
+Perfect World,Tencent,1
+Perfect World,NetEase,1
+Perfect World,miHoYo,1
+Perfect World,37 Interactive Entertainment,1
+Siasun Robot & Automation,Estun,1
+Siasun Robot & Automation,EFORT,1
+Siasun Robot & Automation,STEP,1
+Siasun Robot & Automation,Inovance,1
 SoundHound AI,Vapi,1
 SoundHound AI,Bland AI,1
 SoundHound AI,Retell AI,1
@@ -661,11 +1172,6 @@ SoundHound AI,Google Cloud,1
 SoundHound AI,AWS,1
 SoundHound AI,Microsoft,1
 SoundHound AI,Talkdesk,1
-Upstart,LendingClub,1
-Upstart,Prosper,1
-Upstart,SoFi,1
-Upstart,Avant,1
-Upstart,Credibly,1
 Sakana AI,OpenAI,1
 Sakana AI,Anthropic,1
 Sakana AI,DeepMind,1
@@ -679,12 +1185,65 @@ Sakana AI,Recursive Superintelligence,1
 Sakana AI,Mirendil,1
 Sakana AI,Ricursive Intelligence,1
 Sakana AI,FARS,1
-ManoMano,Leroy Merlin,1
+Wiley,Taylor & Francis,1
+Wiley,Elsevier,1
+Wiley,Springer Nature,1
+Five9,Genesys,1
+Five9,NICE,1
+Quantexa,Palantir,1
+Genspark.ai,Microsoft(365 Copilot),1
+Genspark.ai,Google,1
+Genspark.ai,OpenAI,1
+Genspark.ai,Anthropic,1
+Genspark.ai,Lovable,1
+Genspark.ai,Replit,1
+Genspark.ai,Perplexity,1
+ManoMano,Leroy Merlin(Groupe Adeo),1
 ManoMano,Groupe Kingfisher,1
 ManoMano,Bricoman,1
 ManoMano,Bricoprivé,1
 ManoMano,Bricozor,1
 ManoMano,Plomberie-Pro,1
+Character.ai,Replika,1
+Character.ai,JanitorAI,1
+Character.ai,SpicyChat AI,1
+Character.ai,Loverse,1
+Character.ai,Chai AI,1
+Groq,Cerebras,1
+Groq,SambaNova,1
+Groq,Tenstorrent,1
+Groq,Nvidia,1
+Groq,Google Cloud,1
+Groq,AWS,1
+Groq,SiliconFlow,1
+Groq,Fireworks AI,1
+Baichuan Intelligence,DeepSeek,1
+Baichuan Intelligence,Moonshot AI,1
+Baichuan Intelligence,MiniMax,1
+Baichuan Intelligence,01.AI,1
+Baichuan Intelligence,Alibaba Cloud( Qwen),1
+Baichuan Intelligence,Baidu,1
+Baichuan Intelligence,Tencent,1
+Baichuan Intelligence,ByteDance,1
+Agility Robotics,Figure AI,1
+Agility Robotics,Apptronik,1
+Agility Robotics,Tesla(Optimus),1
+Agility Robotics,Unitree,1
+Agility Robotics,AgitBot,1
+Uniphore,NICE,1
+Uniphore,Verint,1
+Uniphore,CallMiner,1
+Uniphore,Observe.AI,1
+Uniphore,Salesforce,1
+Uniphore,Microsoft,1
+Uniphore,Balto,1
+Uniphore,Cresta,1
+XD Inc,Tencent,1
+XD Inc,NetEase,1
+XD Inc,miHoYo,1
+XD Inc,Bilibili,1
+Oxford Instruments,KLA-SPTS,1
+Oxford Instruments,Plasma-Therm,1
 EliseAI,Funnel Leasing,1
 EliseAI,RealPage,1
 EliseAI,BetterBot,1
@@ -696,6 +1255,18 @@ EliseAI,Flexbone AI,1
 EliseAI,Assort Health,1
 EliseAI,Notable,1
 EliseAI,Phreesia,1
+Turing,Mercor,1
+Turing,Scale AI,1
+Turing,Toptal,1
+Turing,Andela,1
+Netmarble,Nexon,1
+Netmarble,NCSoft,1
+Netmarble,Krafton,1
+Netmarble,Kakao Games,1
+"Butterfly Network, Inc.",GE HealthCare,1
+"Butterfly Network, Inc.",Philips,1
+"Butterfly Network, Inc.",Siemens Healthineers,1
+"Butterfly Network, Inc.",Clarius,1
 SPACE42,Inmarsat,1
 SPACE42,SES Satellites,1
 SPACE42,Palantir,1
@@ -715,11 +1286,11 @@ Aleph Alpha,Anthropic,1
 Aleph Alpha,Cohere,1
 Aleph Alpha,Mistral,1
 Aleph Alpha,OpenAI,1
-Kaola,JD Worldwide,1
+Kaola,JD Worldwide (groupe JD.com),1
 Kaola,VIP.com,1
 Kaola,Tmall Global,1
-Kaola,Xiaohongshu,1
-Kaola,ByteDance,1
+Kaola,Xiaohongshu (Little Red Book),1
+Kaola,ByteDance (Douyin),1
 5C Group,CoreWeave,1
 5C Group,Lambda Labs,1
 5C Group,Nebius,1
@@ -733,15 +1304,32 @@ Pasqal,Quantinuum,1
 Pasqal,IBM,1
 Pasqal,Rigetti Computing,1
 Pasqal,Google,1
+Verint,NICE,1
+Verint,Genesys,1
+Verint,Five9,1
+Verint,Talkdesk,1
+Verint,Uniphore,1
+Verint,Cresta,1
+Simile AI,Aaru,1
+Simile AI,Minds,1
+Simile AI,Synthetic Users,1
+Simile AI,Ditto,1
+Invisible Technologies,Surge AI,1
+Invisible Technologies,Scale AI,1
+Invisible Technologies,Mercor,1
 Semrush,Ahrefs,1
-Semrush,similarweb,1
-Semrush,SE ranking,1
+Semrush,Similarweb,1
+Semrush,SE Ranking,1
 Semrush,HubSpot AEO,1
 Semrush,Rankfender,1
 Semrush,xSeek,1
 Semrush,Surfer SEO,1
 Semrush,MarketMuse,1
 Semrush,Blazy AI,1
+DAIHEN,FANUC,1
+DAIHEN,Yaskawa,1
+DAIHEN,Kawasaki,1
+DAIHEN,Nachi,1
 WeRide,Pony.ai,1
 WeRide,Baidu,1
 WeRide,Waymo,1
@@ -751,21 +1339,81 @@ Weibo,Douyin,1
 Weibo,Kuaishou,1
 Weibo,Bilibili,1
 Weibo,Xiaohongshu,1
-Weibo,Tencent,1
+Weibo,Tencent(wechat),1
 IQM Quantum Computers,Rigetti Computing,1
 IQM Quantum Computers,Quantinuum,1
 IQM Quantum Computers,Pasqal,1
+IQM,Multiverse Computing,1
+IQM,IBM,1
+IQM,Quantum AI,1
+IQM,Xanadu (Canada),1
+IQM,Infleqtion,1
+IQM,Pasqal,1
+IQM,QuantWare,1
+Embracer Group,Ubisoft,1
+Embracer Group,Take-Two Interactive,1
+Embracer Group,Electronic Arts,1
+Embracer Group,Paradox Interactive,1
+Ahrefs,Semrush,1
+Ahrefs,Moz,1
+Ahrefs,Majectic,1
+Ahrefs,Conductor,1
+Ahrefs,BrightEdge,1
 Domyn,Mistral AI,1
 Domyn,Helsing AI,1
 Domyn,Sierra AI,1
-Domyn,Rasa,1
+Domyn,RAsa,1
 Domyn,Deppseek,1
 Domyn,Alibaba,1
+Amplitude,ContentSquare,1
+Amplitude,Mixpanel,1
+Amplitude,PostHog,1
+Amplitude,Adobe Analytics,1
+Amplitude,Google,1
+H2O.AI,4Paradigm,1
+H2O.AI,DataRobot,1
+H2O.AI,Weights & Biases,1
+H2O.AI,Anyscale,1
+H2O.AI,Databricks,1
+H2O.AI,Snowflake,1
+H2O.AI,Amazon(SageMaker),1
+H2O.AI,Google,1
+H2O.AI,Microsoft,1
+Alation,collibra,1
+Alation,Atlan,1
+Alation,DataGaly,1
+Alation,Azuren Databricks,1
+Alation,AWS,1
+"Teladoc Health, Inc.",Amwell,1
+"Teladoc Health, Inc.",Doximity,1
+"Teladoc Health, Inc.",Included Health,1
+"Teladoc Health, Inc.",K Health,1
+"Teladoc Health, Inc.",Huma,1
+Hippocratic AI,K Health,1
+Hippocratic AI,Teladoc Health,1
+Hippocratic AI,OpenEvidence,1
+Hippocratic AI,Infinitus,1
+Fractal Analytics,Indium,1
+Fractal Analytics,EXL Service,1
+Fractal Analytics,WNS,1
+Fractal Analytics,Mu Sigma,1
+Fractal Analytics,Tredence,1
+Fractal Analytics,Palantir Technologies,1
+Fractal Analytics,C3.ai,1
+Fractal Analytics,Accenture (Applied Intelligence),1
+Paradox Interactive,Sega,1
+Paradox Interactive,Firaxis/2K,1
+Paradox Interactive,Kalypso Media,1
+Paradox Interactive,Slitherine,1
 BigBear.ai,Palantir,1
 BigBear.ai,C3.ai,1
 BigBear.ai,Boeing,1
 BigBear.ai,Lockheed Martin,1
 BigBear.ai,Anduril Industries,1
+DeNA,GREE,1
+DeNA,CyberAgent,1
+DeNA,MIXI,1
+DeNA,GungHo Online Entertainment,1
 Job&Talent,MisterTempo,1
 Job&Talent,GoJob,1
 Job&Talent,Plany,1
@@ -784,17 +1432,37 @@ Oxford Nanopore Technologies,MGI Tech / Complete Genomics,1
 Oxford Nanopore Technologies,Singular Genomics,1
 Oxford Nanopore Technologies,Element Biosciences,1
 Oxford Nanopore Technologies,illumina,1
+Shift Up,Nexon,1
+Shift Up,Krafton,1
+Shift Up,NCSoft,1
+Shift Up,Netmarble,1
+Aidoc,Viz.ai,1
+Aidoc,Qure.ai,1
+Aidoc,HeartFlow,1
+Aidoc,Lunit,1
+Aidoc,Harrison.ai,1
 Harmattan AI,Helsing,1
 Harmattan AI,Anduril Industries,1
 Harmattan AI,Delair,1
 Ambiance Healthcare,Positionnement,1
 Ambiance Healthcare,Abridge,1
-Ambiance Healthcare,Microsoft,1
+Ambiance Healthcare,Microsoft(Nuance DAX copilot),1
 Ambiance Healthcare,Nabla,1
 Ambiance Healthcare,Suki,1
 Ambiance Healthcare,Epic Systems,1
 Ambiance Healthcare,Oracle Health,1
 Ambiance Healthcare,Athnahealth,1
+Megvii,SenseTime,1
+Megvii,CloudWalk,1
+Megvii,Yitu,1
+Megvii,Hikvision,1
+Megvii,Dahua,1
+Megvii,Baidu,1
+Megvii,Alibaba Cloud,1
+Pearl Abyss,Krafton,1
+Pearl Abyss,NCSoft,1
+Pearl Abyss,Nexon,1
+Pearl Abyss,CD Projekt,1
 Lightspeed,Shopify,1
 Lightspeed,Square,1
 Lightspeed,Clover,1
@@ -806,15 +1474,70 @@ Lightspeed,BigCommerce,1
 C3 AI,Palentir,1
 C3 AI,Salesforce,1
 C3 AI,SAP,1
+POET Technologies,Ayar Labs,1
+POET Technologies,Lightmatter,1
+POET Technologies,Celestial AI,1
 Einride,Waymo,1
 Einride,Kodiak Robotics,1
 Einride,Waabi,1
 Einride,Aurora Innovation,1
-DentalMonitoring,Grin,1
-DentalMonitoring,Dentalai,1
-DentalMonitoring,InHand Dental,1
+Dobot,Universal Robots,1
+Dobot,JAKA,1
+Dobot,Aubo,1
+Dobot,Elite Robots,1
+Ambience Healthcare,Abridge,1
+Ambience Healthcare,Microsoft,1
+Ambience Healthcare,Nabla,1
+Ambience Healthcare,Suki AI,1
+Ambience Healthcare,Heidi Health,1
+Ambience Healthcare,Epic Systems,1
+"Freenome, Inc.",Guardant Health,1
+"Freenome, Inc.",Exact Sciences,1
+"Freenome, Inc.",Grail,1
+"Freenome, Inc.",Natera,1
 DentalMonitoring,Align Technology,1
 DentalMonitoring,Straumann Group,1
+DentalMonitoring,Grin,1
+Ada Support,Decagon,1
+Ada Support,Sierra,1
+Ada Support,HubSpot,1
+Ada Support,Zendesk,1
+Ada Support,alesforce (Einstein Service Agent),1
+Jasper,PhotoRoom,1
+Jasper,Copy.ai,1
+Jasper,Writesonic,1
+Jasper,Copysmith,1
+Jasper,HubSpot AI,1
+Jasper,Salesforce(Einstein),1
+Jasper,OpenAI,1
+Jasper,Anthropic,1
+Viz.ai,Aidoc,1
+Viz.ai,Qure.ai,1
+Viz.ai,HeartFlow,1
+Viz.ai,RapidAI,1
+Sivers Semiconductors,Lumentum,1
+Sivers Semiconductors,Coherent,1
+Sivers Semiconductors,MACOM Technology Solutions,1
+Replit,Microsoft,1
+Replit,Anysphere(Cursor),1
+Replit,Cognition AI ( Devin),1
+Skyryse,Garmin,1
+Skyryse,Reliable Robotics,1
+Skyryse,Merlin,1
+Skyryse,Honeywell Aerospace,1
+Sana,Glean,1
+Sana,Microsoft (Copilot),1
+Sana,Salesforce,1
+CommerceIQ,Profitero,1
+CommerceIQ,Flywheel Digital,1
+CommerceIQ,Pacvue,1
+CommerceIQ,Helium 10,1
+CommerceIQ,Perpetua,1
+Sisense,Looker,1
+Sisense,ThoughtSpot,1
+Sisense,GoodData,1
+Sisense,AWS QuickSight,1
+Sisense,Domo,1
 WhiteFiber,CoreWeave,1
 WhiteFiber,Lambda Labs,1
 WhiteFiber,Voltage Park,1
@@ -823,8 +1546,13 @@ WhiteFiber,Equinix DataBank,1
 WhiteFiber,Google Cloud,1
 WhiteFiber,Microsoft,1
 WhiteFiber,AWS,1
+IQE,AXT,1
+IQE,Sumitomo Electric,1
+X-FAB,GlobalFoundries,1
+X-FAB,Tower Semiconductor,1
+X-FAB,UMC,1
 01.AI,Moonshot AI,1
-01.AI,Z.ai,1
+01.AI,Z.AI,1
 01.AI,MiniMax,1
 01.AI,Baichuan Intelligence,1
 01.AI,StepFun,1
@@ -862,31 +1590,119 @@ Shift Technology,Akur8,1
 Stability AI,Midjourney,1
 Stability AI,BlackForest Labs,1
 Stability AI,OpenAI,1
+Agile Robots,ABB,1
+Agile Robots,KUKA,1
+Agile Robots,FANUC,1
+Agile Robots,Universal Robot,1
+Agile Robots,Flexiv Robotics,1
+Agile Robots,Figure AI,1
+Agile Robots,Tesla (Optimus),1
+Agile Robots,1X Technologies(OpenAI),1
 Franka Emika,Agile Robots,1
 Franka Emika,KUKA,1
 Franka Emika,Kinova,1
 Franka Emika,Universal Robots,1
 Franka Emika,Doosan Robotics,1
-Franka Emika,Fanuc,1
-Dash0,Datadog,1
+Franka Emika,FANUC,1
+Dash0,Datadog (Bits AI),1
 Dash0,New Relic,1
 Dash0,Dynatrace,1
-Dash0,Middleware,1
+Dash0,Middleware (AI Agent),1
 Dash0,Better Stack,1
 Dash0,Resolve AI,1
 Dash0,incident.io,1
+ChapsVision,Palantir,1
+ChapsVision,Splunk,1
+ChapsVision,Snowflake,1
+ChapsVision,Microsoft,1
+ChapsVision,Google Cloud,1
+ChapsVision,Thales,1
+ChapsVision,Atheos,1
+Mixpanel,ContentSquare,1
+Genki Robotics,Tesla(Optimus),1
+Genki Robotics,Figure AI,1
+Cera Care,Home Instead,1
+Cera Care,Care UK,1
+Cera Care,Honor,1
+Cera Care,Birdie,1
+Reliable Robotics,Merlin,1
+Reliable Robotics,Skyryse,1
+Reliable Robotics,Near Earth Autonomy,1
+Pyramid Analytics,ThoughtSpot,1
+Pyramid Analytics,Power BI,1
+Pyramid Analytics,Tableau,1
+Pyramid Analytics,Qlik,1
+Pyramid Analytics,Domo,1
+K Health,Teladoc Health,1
+K Health,Ada Health,1
+K Health,Babylon Health,1
+K Health,Hippocratic AI,1
+Playtika,Scopely,1
+Playtika,Moon Active,1
+Playtika,Aristocrat,1
+Playtika,Zynga,1
+Everplay Group,Devolver Digital,1
+Everplay Group,Paradox Interactive,1
+Everplay Group,Pullup Entertainment,1
+Everplay Group,Embracer Group,1
+insitro,Recursion,1
+insitro,Exscientia,1
+insitro,BenevolentAI,1
+insitro,Generate Biomedicines,1
+FLYR,Fetcherr,1
+FLYR,PROS,1
+FLYR,Sabre,1
+FLYR,Amadeus,1
+Merlin Labs,Reliable Robotics,1
+Merlin Labs,Shield AI,1
+Merlin Labs,Skyryse,1
+Merlin Labs,Near Earth Autonomy,1
+Ubisoft,Electronic Arts,1
+Ubisoft,Take-Two Interactive,1
+Ubisoft,Microsoft,1
+Ubisoft,Embracer Group,1
 Glean,Guru,1
-Glean,Amazon,1
+Glean,Amazon(Kendra),1
 Glean,Coveo,1
 Glean,Sinequa,1
 Glean,Slack AI,1
 Glean,DeepMind,1
+Nachi-Fujikoshi,Kawasaki,1
+Nachi-Fujikoshi,FANUC,1
+Nachi-Fujikoshi,Yaskawa,1
+Nachi-Fujikoshi,DAIHEN,1
 PolyAI,Bland AI,1
 PolyAI,Vapi,1
 PolyAI,Retell AI,1
 PolyAI,Parloa,1
 PolyAI,IBM,1
 PolyAI,Google Cloud,1
+PathAI,Paige AI,1
+PathAI,Ibex Medical Analytics,1
+PathAI,Aignostics,1
+PathAI,Roche,1
+Pinecone,Qdrant,1
+Pinecone,Weaviate,1
+Pinecone,Milvus,1
+Pinecone,PostgresSQL,1
+Kakao Games,Nexon,1
+Kakao Games,Netmarble,1
+Kakao Games,NCSoft,1
+Kakao Games,Krafton,1
+ODDITY Tech,e.l.f. Beauty (ELF),1
+ODDITY Tech,The Honest Company,1
+ODDITY Tech,Coty (COTY),1
+ODDITY Tech,The Estée Lauder Companies (EL),1
+Basler,Cognex,1
+Cleerly,HeartFlow,1
+Cleerly,Elucid,1
+Cleerly,Ultromics,1
+Cleerly,CorVista Health,1
+Similarweb,Semrush,1
+Shibaura Machine,Epson,1
+Shibaura Machine,Yamaha,1
+Shibaura Machine,Yushin,1
+Shibaura Machine,Sepro,1
 Run:ai,dstack,1
 Run:ai,ClearML,1
 Run:ai,SkyPilot,1
@@ -898,6 +1714,35 @@ Graphcore,Meta,1
 Graphcore,Groq,1
 Graphcore,Cerebras,1
 Graphcore,Tenstorrent,1
+Udemy,Coursera,1
+Udemy,edX,1
+Udemy,LinkedIn Learning,1
+Udemy,Skillshare,1
+Udemy,Pluralsight,1
+Milvus,Qdrant,1
+Milvus,Weaviate,1
+Milvus,Pinecone,1
+Milvus,ChromaDB,1
+Milvus,LanceDB,1
+Synchron,Neuralink,1
+Synchron,Precision Neuroscience,1
+Synchron,Paradromics,1
+Synchron,Blackrock Neurotech,1
+Robostar,Hyundai Robotics,1
+Robostar,Samsung-affiliated automation,1
+Robostar,SIASUN,1
+Robostar,Epson,1
+General Counsel AI,Harvey AI,1
+General Counsel AI,Ivo,1
+General Counsel AI,Spellbook,1
+General Counsel AI,Robin AI,1
+General Counsel AI,Thomson Reuters (Cocounsel),1
+Encord,Labelbox,1
+Encord,Scale AI,1
+Encord,SuperAnnotate,1
+Talkspace,Spring Health,1
+Talkspace,Lyra Health,1
+Talkspace,Woebot Health,1
 RobCo GmbH,Neura Robotics,1
 RobCo GmbH,Orangewood Labs,1
 RobCo GmbH,Sereact,1
@@ -918,6 +1763,49 @@ Luminance,Harvey AI,1
 Luminance,Noxtua,1
 Luminance,Jus Mundi,1
 Luminance,Lawx,1
+Akur8,Earnix,1
+Akur8,Quantee,1
+Akur8,Lumnion,1
+Akur8,Guidewire Software,1
+Akur8,Verisk Analytics,1
+Akur8,Duck Creek Technologies,1
+Akur8,Addactis,1
+Suki AI,Abridge,1
+Suki AI,Ambience Healthcare,1
+Suki AI,Nabla,1
+Suki AI,Microsoft,1
+Precision Neuroscience,Neuralink,1
+Precision Neuroscience,Synchron,1
+Precision Neuroscience,Blackrock Neurotech,1
+Precision Neuroscience,Paradromics,1
+Precision Neuroscience,Inbrain Neuroelectronics,1
+Science Corporation,Neuralink,1
+Science Corporation,Second Sight Medical Products,1
+Science Corporation,CorTec,1
+JAKA Robotics,Aubo,1
+JAKA Robotics,Universal Robots,1
+JAKA Robotics,Techman,1
+micro1,Surge AI,1
+micro1,Handshake AI,1
+micro1,Scale AI,1
+micro1,iMerit,1
+Lunit,Aidoc,1
+Lunit,Qure.ai,1
+Lunit,HeartFlow,1
+Lunit,Harrison.ai,1
+Heidi Health,Abridge,1
+Heidi Health,Nabla,1
+Heidi Health,Suki AI,1
+Heidi Health,Ambience Healthcare,1
+Heidi Health,Doctolib,1
+Dedrone,Alpine Eagle,1
+Serve Robotics,Starship Technologies,1
+Serve Robotics,Cartken,1
+Serve Robotics,Kiwibot,1
+Serve Robotics,Xiaomanlv,1
+Click Therapeutics,Akili Interactive,1
+Click Therapeutics,Big Health,1
+Click Therapeutics,Woebot Health,1
 Cradle,EvolutionaryScale,1
 Cradle,Generate Biomedicines,1
 Cradle,Nimbus Therapeutics,1
@@ -927,6 +1815,63 @@ Kandou AI,Broadcom,1
 Kandou AI,Marvell Technology,1
 Kandou AI,Alphawave Semi,1
 Kandou AI,Rambus,1
+Kandou,Astera Labs,1
+Kandou,Eliyan,1
+Kandou,Credo Technology Group,1
+Kandou,Ayar Labs,1
+Kandou,Salience Labs,1
+Kandou,Broadcom,1
+Kandou,Nvidia,1
+OLLAMA,VLLM,1
+OLLAMA,Llama.ccp,1
+OLLAMA,LM studio,1
+OLLAMA,LangChain,1
+OLLAMA,LLAMAIndex,1
+OLLAMA,Huggingface,1
+Forward,One Medical,1
+Forward,Carbon Health,1
+Forward,Teladoc Health,1
+Forward,Included Health,1
+Yitu Technology,SenseTime,1
+Yitu Technology,Megvii,1
+Yitu Technology,CloudWalk,1
+Yitu Technology,Hikvision,1
+Yitu Technology,Dahua,1
+Yitu Technology,Infervision,1
+Yitu Technology,Deepwise,1
+Yitu Technology,United Imaging Intelligence,1
+Big Health,Click Therapeutics,1
+Big Health,Akili Interactive,1
+Big Health,Woebot Health,1
+Regard,Pieces,1
+Regard,Solventum,1
+Regard,Abridge,1
+Regard,Epic Systems,1
+Rokid,Xreal,1
+Rokid,RayNeo (TCL),1
+Rokid,INMO,1
+Rokid,Meta,1
+Rokid,Vuzix,1
+Rokid,Even Realities,1
+Blackrock Neurotech,Neuralink,1
+Blackrock Neurotech,Paradromics,1
+Blackrock Neurotech,Precision Neuroscience,1
+Blackrock Neurotech,Ripple Neuro,1
+Hailo,Teraki,1
+Aubo Robotics,Universal Robots,1
+Aubo Robotics,JAKA,1
+Aubo Robotics,Dobot,1
+BigHat Biosciences,Silica Corpora,1
+BigHat Biosciences,insitro,1
+BigHat Biosciences,Antiverse,1
+BigHat Biosciences,ProteinQure,1
+BigHat Biosciences,Xaira Therapeutics,1
+BigHat Biosciences,Manifold Bio,1
+BigHat Biosciences,Phenomic AI,1
+BigHat Biosciences,Chai Discovery,1
+Musixmatch,Genius,1
+Musixmatch,AZLyrics,1
+Musixmatch,MetroLyrics,1
 Dust,Glean,1
 Dust,TWIN,1
 Dust,Manus,1
@@ -938,60 +1883,322 @@ Indium,Coforge,1
 Indium,Fractal Analytics,1
 Indium,Cognizant,1
 Indium,Infosys Accenture,1
+Kyutai,Lalal.ai,1
+Kyutai,Audimee,1
+Kyutai,Ace Studio,1
+Kyutai,Controlla.xyz,1
+Kyutai,Lalals.com,1
+Huma,Teladoc Health,1
+Huma,Current Health,1
+Huma,Biofourmis,1
+ZeroNorth,Nautilus Labs,1
+ZeroNorth,DeepSea Technologies,1
+ZeroNorth,Bearing AI,1
+ZeroNorth,StormGeo,1
+ZeroNorth,Weathernews Inc.,1
+Unisound,iFlytek,1
+Unisound,AISpeech,1
+Unisound,Baidu,1
+Unisound,Alibaba (DAMO Academy),1
+Unisound,Tencent,1
+Unisound,Mobvoi,1
+Air Space Intelligence,OpenAirlines,1
+Air Space Intelligence,Jeppesen ForeFlight,1
+Air Space Intelligence,Lufthansa Systems,1
+Kernel,Emotiv,1
+Kernel,Bitbrain,1
+Kernel,OpenBCI,1
+Amboss,Osmosis,1
+Amboss,Picmonic,1
+Amboss,Lecturio,1
+Amboss,OnlineMedEd,1
+Amboss,UWorld,1
+LinkedIn Learning,Coursera,1
+LinkedIn Learning,Udemy,1
+LinkedIn Learning,Pluralsight,1
+LinkedIn Learning,Skillshare,1
+LinkedIn Learning,edX,1
+LinkedIn Learning,MasterClass,1
+LinkedIn Learning,Udacity,1
+LightOn,Yseop,1
+LightOn,Mistral AI,1
+LightOn,Dust,1
+LightOn,Pryon,1
 Corti,Microsoft,1
 Corti,AWS,1
 Corti,Huma,1
 Corti,MedeAnalytics,1
 Corti,Suki AI,1
 Corti,Nabla,1
-Kyutai,Lalal.ai,1
-Kyutai,Audimee,1
-Kyutai,Ace Studio,1
-Kyutai,Controlla.xyz,1
-Kyutai,Lalals.com,1
-LightOn,Yseop,1
-LightOn,Mistral AI,1
-LightOn,Dust,1
-LightOn,Pryon,1
+NeuroPace,Medtronic,1
+NeuroPace,LivaNova,1
 Appen,Scale AI,1
 Appen,Labelbox,1
 Appen,Snorkel AI,1
-Appen,Dataloop,1
+Appen,DataLoop,1
 Appen,Centaur Labs,1
 Appen,Isahit,1
+Riiid,Duolingo,1
+Riiid,Knewton,1
+Riiid,GoStudent,1
+Riiid,Century Tech,1
+Riiid,Carnegie Learning,1
+Basecamp Research,Arbor Biotechnologies,1
+Basecamp Research,Deep Genomics,1
+Basecamp Research,Protai Bio,1
+Basecamp Research,Isomorphic Labs,1
+AISpeech,iFlytek,1
+AISpeech,Unisound,1
+AISpeech,Baidu,1
+AISpeech,Cerence,1
+AISpeech,Mobvoi,1
+Paradromics,Neuralink,1
+Paradromics,Blackrock Neurotech,1
+Paradromics,Precision Neuroscience,1
+Paradromics,Synchron,1
+Woebot Health,Wysa,1
+Woebot Health,Limbic,1
+Woebot Health,Talkspace,1
+Woebot Health,Headspace,1
+Aitia,Recursion Pharmaceuticals,1
+Aitia,Insilico Medicine,1
+Aitia,Owkin,1
+Annalise.ai,Gleamer,1
+Harrison.ai,Page.AI,1
+Harrison.ai,Radnet,1
+Harrison.ai,DeepHealth,1
+Harrison.ai,Tempus,1
+Pluralsight,Udemy,1
+Pluralsight,Coursera,1
+Pluralsight,O'Reilly Media,1
+Pluralsight,LinkedIn Learning,1
+Pluralsight,Codecademy,1
+Pluralsight,Cloud Academy,1
+Riber,Veeco,1
 Gleamer,Aidoc,1
 Gleamer,RapidAI,1
 Gleamer,Rad AI,1
 Gleamer,Annalise.ai,1
+Smartly.io,VidMob,1
+Smartly.io,CreativeX,1
+Smartly.io,Anyword,1
+Daedalean,Merlin,1
+Daedalean,Reliable Robotics,1
+Daedalean,Beacon AI,1
+AirOps,Scrunch AI,1
+AirOps,Profound,1
+ClassDojo,Remind,1
+ClassDojo,Seesaw,1
+ClassDojo,Brightwheel,1
+ClassDojo,ClassTag,1
+ClassDojo,Bloomz,1
+ClassDojo,Classcraft,1
+"QumulusAI, Inc.",CoreWeave,1
+"QumulusAI, Inc.",Lambda Labs,1
+"QumulusAI, Inc.",Crusoe Energy,1
+"QumulusAI, Inc.",Akash Networ,1
+"QumulusAI, Inc.",Together AI,1
+Peec AI,Profound,1
+Peec AI,AthenaHQ,1
+Peec AI,BrandRank.AI,1
+Peec AI,Bluefish AI,1
+Peec AI,Scrunch AI,1
+Beacon Biosignals,Cumulus Neuroscience,1
+Beacon Biosignals,Rune Labs,1
+Beacon Biosignals,Linus Health,1
+Conductor,BrightEdge,1
+Conductor,seoClarity,1
+Conductor,Semrush,1
+Holmusk,Beacon Biosignals,1
+Holmusk,Rune Labs,1
+Holmusk,Tempus AI,1
+Stillfront Group,Playtika,1
+Stillfront Group,Embracer Group,1
+Stillfront Group,Modern Times Group,1
+Stillfront Group,Paradox Interactive,1
+Heyjobs,Adway,1
+Heyjobs,Join,1
+Heyjobs,Gaia,1
+Heyjobs,Indeed,1
+Heyjobs,ZenJob,1
+Heyjobs,Stepstone,1
+Heyjobs,Personio,1
+Heyjobs,Zoho recruit,1
+Heyjobs,Paylocity,1
+Diabeloop,Medtronic,1
+Diabeloop,Tandem Diabetes Care,1
+Diabeloop,Insulet,1
+Incorta,SAP Analytics Cloud,1
+Incorta,Oracle Analytics,1
+Incorta,Qlik,1
+Incorta,Board International,1
+Labelbox,Scale AI,1
+Labelbox,Encord,1
+Labelbox,SuperAnnotate,1
+Labelbox,Snorkel AI,1
+Seesaw,ClassDojo,1
+Seesaw,Google,1
+Seesaw,Brightwheel,1
+Seesaw,Toddle,1
+Seesaw,Remind,1
+BigCommerce,Lightspeed,1
+BigCommerce,Shopify,1
+Inbrain Neuroelectronics,Precision Neuroscience,1
+Inbrain Neuroelectronics,Blackrock Neurotech,1
+Inbrain Neuroelectronics,Neuralink,1
+Eleos Health,Limbic,1
+Eleos Health,Wysa,1
+Eleos Health,Talkspace,1
+Hex,Mode Analytics,1
+Hex,Deepnote,1
+Hex,Sigma Computing,1
+Hex,Observable,1
+Delair,Harmattan AI,1
+Delair,Quantum Systems,1
+Delair,Drone Volt,1
+Delair,Parrot,1
+Delair,Anduril,1
+Delair,AeroVironment,1
+Delair,DJI Enterprise,1
+Delair,Wingtra,1
+Jellysmack,VidMob,1
+Jellysmack,Lumen5,1
+Jellysmack,Reface,1
+Domo,Tableau,1
+Domo,Power BI,1
+Domo,Qlik,1
+Domo,Sisense,1
+Domo,Grow.com,1
+Shutterstock,Getty Images,1
+Shutterstock,Adobe Stock,1
+Profound,AthenaHQ,1
+Profound,Peec AI,1
+Profound,Scrunch AI,1
+Profound,Evertune,1
+Profound,Brandlight,1
+Fetcherr,FLYR,1
+Fetcherr,PROS,1
+Fetcherr,Sabre,1
+Fetcherr,Amadeus,1
+CYANITE,AudioShake,1
+CYANITE,Audioburst,1
+CYANITE,Harmix,1
+CYANITE,Soundcharts,1
+Almawave,Microsoft,1
+Almawave,Alvaria,1
+Almawave,LumenVox,1
+Almawave,ChapsVision,1
+Almawave,Mistral AI,1
+Almawave,Bip,1
+Almawave,Sistemi Informativi (I,1
 4.screen,Telenav,1
 4.screen,Cerence,1
 4.screen,Connected Travel,1
 4.screen,Here technologies,1
 4.screen,Google,1
-4.screen,Apple,1
+4.screen,Apple(carply),1
+Linus Health,Cognetivity Neurosciences,1
+Linus Health,ViewMind,1
+Linus Health,Cumulus Neuroscience,1
+Janome,IAI,1
+Janome,Epson,1
+Janome,Yamaha,1
+Janome,DENSO WAVE,1
+Preset,Metabase,1
+Preset,Redash,1
+Preset,Looker Studio,1
+Preset,Hex,1
+Skillshare,MasterClass,1
+Skillshare,Udemy,1
+Skillshare,Coursera,1
+Skillshare,CreativeLive,1
+Skillshare,Domestika,1
+Skillshare,LinkedIn Learning,1
+Better Stack,Dash0,1
+Better Stack,Datadog,1
+Better Stack,New Relic,1
+Better Stack,Dynatrace,1
+Better Stack,Splunk,1
+Better Stack,Axiom,1
+Better Stack,Graylog,1
+Better Stack,grafana Labs,1
+Better Stack,Coralogix,1
+Rune Labs,Beacon Biosignals,1
+Rune Labs,Alto Neuroscience,1
+Rune Labs,Medtronic,1
+VidMob,CreativeX,1
+VidMob,Smartly.io,1
+VidMob,Anyword,1
 Prophesee,Samsung Electronics,1
 Prophesee,OmniVision Technologies,1
 Prophesee,Sony,1
-Prophesee,iniVation,1
+Prophesee,iniVation(Suisse),1
 Prophesee,Oculi,1
 Prophesee,Insightness,1
 Prophesee,Cognex,1
 Prophesee,Keyence,1
 Prophesee,SICK AG,1
+QEVLAR AI,Torq,1
+QEVLAR AI,Tines,1
+QEVLAR AI,Swimlane,1
+QEVLAR AI,Hadian.io,1
+QEVLAR AI,Cyware,1
+QEVLAR AI,7AI,1
 Comand AI,Anduril Industries,1
 Comand AI,Palantir,1
 Comand AI,Thales,1
-Comand AI,Airbus,1
+Comand AI,Airbus (Defence and Space),1
+Explosion,Hugging Face,1
+Explosion,Replicate,1
+Explosion,Labelbox,1
+Explosion,Scale AI,1
+Explosion,Snorkel AI,1
 Yseop,Wisedocs,1
 Yseop,Pryon,1
 Yseop,LightOn,1
-Yseop,grandes CRO,1
+Yseop,grandes CRO (Clinical Research Organizations),1
 Yseop,Cognizant,1
 Nabla,Abridge,1
-Nabla,Microsoft & Oracle,1
+Nabla,Ambience Healthcare,1
+Nabla,Microsoft,1
+Nabla,Suki AI,1
+Nabla,Heidi Health,1
+Doctrine,LexisNexis,1
+Doctrine,Dalloz (Lefebvre Sarrut),1
+Doctrine,Lamy Liaisons,1
+Doctrine,Lextenso,1
+Doctrine,Sinequa,1
+Alto Neuroscience,BioXcel Therapeutics,1
+Alto Neuroscience,Cumulus Neuroscience,1
+Alto Neuroscience,Beacon Biosignals,1
+Wysa,Woebot Health,1
+Wysa,Limbic,1
+Wysa,Big Health,1
+Wysa,Spring Health,1
+Protege,Defined.ai,1
+Protege,Troveo,1
+Protege,Wirestock,1
+Protege,Scale AI,1
+Kyligence,Apache Kylin,1
+Kyligence,Kyvos Insights,1
+Kyligence,AtScale,1
+GumGum,Quantcast,1
+GumGum,Adthena,1
+GoodData,Sisense,1
+GoodData,Yellowfin,1
+GoodData,Logi Analytics,1
+GoodData,Cumul.io,1
+Blaize,Teraki,1
 AMC Robotics Corporation,Boston Dynamics,1
 AMC Robotics Corporation,Unitree Robotics,1
 AMC Robotics Corporation,Symbotic,1
+XXII,Veesion,1
+XXII,Wintics,1
+XXII,BriefCam,1
+XXII,ChapsVision,1
+Kintsugi,Sonde Health,1
+Kintsugi,Ellipsis Health,1
+Kintsugi,Canary Speech,1
 Quantum Diamonds,KLA Corporation,1
 Quantum Diamonds,Applied Materials,1
 Quantum Diamonds,ASML,1
@@ -1004,59 +2211,391 @@ Multiverse Computing,Neural Magic,1
 Multiverse Computing,Deci AI,1
 Multiverse Computing,Pasqal,1
 Multiverse Computing,IQM,1
+NABOO,Cvent,1
+NABOO,NextRetreat,1
+NABOO,Brex,1
+NABOO,Ramp,1
+NABOO,Zaggle,1
+ALTA ARES,Anduril Industries,1
+ALTA ARES,Elsing,1
+Centaur Labs,Appen,1
+Centaur Labs,Scale AI,1
+Centaur Labs,Labelbox,1
+Centaur Labs,iMerit,1
+Devolver Digital,Annapurna Interactive,1
+Devolver Digital,Everplay/Team17,1
+Devolver Digital,Raw Fury,1
+Devolver Digital,Humble Games,1
+AtScale,dbt Semantic Layer,1
+AtScale,Cube.dev,1
+AtScale,Looker,1
 Volta medical,Biosense Webster,1
 Volta medical,Johnson & Johnson,1
 Volta medical,Medtronic,1
 Volta medical,Abbott,1
-OLLAMA,VLLM,1
-OLLAMA,Llama.ccp,1
-OLLAMA,LM studio,1
-OLLAMA,LangChain,1
-OLLAMA,LLAMAIndex,1
-OLLAMA,Huggingface,1
+Ellipsis Health,Kintsugi,1
+Ellipsis Health,Sonde Health,1
+Ellipsis Health,Canary Speech,1
+Brainomix,RapidAI,1
+Brainomix,Viz.ai,1
+Brainomix,Aidoc,1
+Flitto,Appen,1
+Flitto,Defined.ai,1
+Flitto,LXT,1
+Flitto,Crowdworks,1
+Brightwheel,Procare Solutions,1
+Brightwheel,ClassDojo,1
+Brightwheel,Seesaw,1
+Brightwheel,HiMama,1
+Brightwheel,Tadpoles,1
+Brightwheel,SmartCare,1
+Qdrant,Pinecone,1
+Qdrant,Weaviate,1
+Qdrant,Milvus,1
+Qdrant,Chroma,1
+Qdrant,PostgreSQL,1
+Qdrant,Redis,1
+Qdrant,OpenSearch,1
+Qdrant,Elasticsearch,1
+Pyka,Near Earth Autonomy,1
+Pyka,Elroy Air,1
+Pyka,Hylio,1
+Sama,Scale AI,1
+Sama,iMerit,1
+Sama,CloudFactory,1
+Sama,Appen,1
+Sama,TELUS Digital,1
+Botify,BrightEdge,1
+Botify,Conductor,1
+Botify,seoClarity,1
+Botify,Semrush,1
 Paige AI,PathAI,1
 Paige AI,Ibex Medical Analytics,1
 Paige AI,Proscia,1
+edX,Coursera,1
+edX,Udemy,1
+edX,Pluralsight,1
+edX,Skillshare,1
+edX,LinkedIn Learning,1
+edX,FutureLearn,1
+Memora Health,Luma Health,1
+Memora Health,Wellframe,1
+Memora Health,Twistle,1
+Memora Health,Commure,1
+Emotiv,Bitbrain,1
+Emotiv,Neurable,1
+Emotiv,Kernel,1
+Cumulus Neuroscience,Beacon Biosignals,1
+Cumulus Neuroscience,Linus Health,1
+Cumulus Neuroscience,Cognetivity Neurosciences,1
+Canary Speech,Kintsugi,1
+Canary Speech,Sonde Health,1
+Canary Speech,Ellipsis Health,1
+Odysight.ai,GPMS International,1
+Odysight.ai,Safran,1
+Odysight.ai,GE Aerospace,1
+Defined.ai,Appen,1
+Defined.ai,Protege,1
+Defined.ai,LXT,1
+Defined.ai,Toloka,1
+Defined.ai,Scale AI,1
+CloudFactory,Sama,1
+CloudFactory,iMerit,1
+CloudFactory,Scale AI,1
+CloudFactory,Appen,1
+CloudFactory,Labelbox,1
+Neurable,Emotiv,1
+Neurable,Bitbrain,1
+Neurable,Kernel,1
+Pullup Entertainment,Nacon,1
+Pullup Entertainment,Paradox Interactive,1
+Pullup Entertainment,Embracer Group,1
+Pullup Entertainment,Everplay/Team17,1
+Toloka,Scale AI,1
+Toloka,Surge AI,1
+Toloka,Mercor,1
+Toloka,Appen,1
+Toloka,Prolific,1
 Arago,Lightmatter,1
 Arago,Luminous Computing,1
 Arago,Rain AI,1
 Arago,Groq,1
 Arago,Nvidia,1
 Arago,AMD,1
+Limbic,Woebot Health,1
+Limbic,Wysa,1
+Limbic,Eleos Health,1
+SuperAnnotate,Labelbox,1
+SuperAnnotate,Encord,1
+SuperAnnotate,V7,1
+SuperAnnotate,Kili Technology,1
+SuperAnnotate,Scale AI,1
+Deepen AI,Teraki,1
+Persado,Anyword,1
+Persado,Jasper,1
+ViewMind,Cognetivity Neurosciences,1
+ViewMind,Linus Health,1
+ViewMind,Beacon Biosignals,1
+Bluefish AI,Peec AI,1
+Bluefish AI,Profound,1
+Bluefish AI,Scrunch AI,1
+Unstructured,LLAMAIndex,1
+Unstructured,Reducto,1
+Unstructured,cloud document-AI services,1
+AutogenAI,Brainial,1
+AutogenAI,Loopio,1
+AutogenAI,Responsive,1
+AutogenAI,PandaDoc,1
+AutogenAI,Skyselect,1
+MagicSchool AI,Brisk Teaching,1
+MagicSchool AI,Diffit,1
+MagicSchool AI,Playlab,1
+MagicSchool AI,Eduaide.ai,1
+MagicSchool AI,Khanmigo,1
+BrightEdge,Conductor,1
+BrightEdge,seoClarity,1
+BrightEdge,Semrush,1
+Remind,ClassDojo,1
+Remind,Seesaw,1
+Remind,TalkingPoints,1
+Remind,Sdui,1
+Remind,Brightwheel,1
+Cognixion,Synchron,1
+Cognixion,Neuralink,1
+Cognixion,Neurable,1
+Sonde Health,Kintsugi,1
+Sonde Health,Ellipsis Health,1
+Sonde Health,Canary Speech,1
+Centific,Scale AI,1
+Centific,TELUS Digital,1
+Centific,Appen,1
+Centific,Innodata,1
+Centific,Turing,1
+DatologyAI,Voxel51,1
+DatologyAI,Scale AI,1
+DatologyAI,Snorkel AI,1
+DatologyAI,in-house curation at AI labs,1
 Bodyguard.ai,Tisane Labs,1
 Bodyguard.ai,Besedo,1
-Bodyguard.ai,Two Hat,1
+Bodyguard.ai,Two Hat (Microsoft),1
 Bodyguard.ai,OpenAI Moderation API,1
+OpenAirlines,Air Space Intelligence,1
+OpenAirlines,StorkJet,1
+OpenAirlines,Jeppesen ForeFlight,1
+OpenAirlines,SITA,1
 Art Recognition,Startbahn,1
 Art Recognition,Verisart,1
 Art Recognition,InsightART.,1
 Art Recognition,Hephaestus Analytical,1
+Baobab,Eye Security,1
+Baobab,Stoïk,1
+Baobab,Envelop Risk,1
+Baobab,Coalition,1
+Flank,Harvey AI,1
+Flank,Luminence,1
+Flank,HAIKU,1
+Flank,Robin AI,1
 DarwinAI,Landing AI,1
 DarwinAI,Edge Impulse,1
 DarwinAI,Instrumental,1
 DarwinAI,Neural Magic,1
 DarwinAI,Deci AI,1
+Lecturio,Amboss,1
+Lecturio,Osmosis,1
+Lecturio,Sketchy,1
+Lecturio,Picmonic,1
+Lecturio,OnlineMedEd,1
+Lecturio,UWorld,1
+Lecturio,ATI Testing,1
+Phocas Software,Domo,1
+Phocas Software,Board International,1
+Phocas Software,Yellowfin,1
+Phocas Software,Sage Intacct Analytics,1
+Akili Interactive,Click Therapeutics,1
+Akili Interactive,Big Health,1
+Akili Interactive,Woebot Health,1
+Cambridge Cognition,Cognetivity Neurosciences,1
+Cambridge Cognition,Linus Health,1
+Cambridge Cognition,Cumulus Neuroscience,1
+Voxel51,Encord,1
+Voxel51,Labelbox,1
+Voxel51,DatologyAI,1
+Voxel51,Superb AI,1
+Superb AI,Encord,1
+Superb AI,V7,1
+Superb AI,SuperAnnotate,1
+Superb AI,Labelbox,1
+Superb AI,Crowdworks,1
+Metabase,Preset,1
+Metabase,Redash,1
+Metabase,Looker Studio,1
+LINKUP,Tavily,1
+LINKUP,Exa,1
+LINKUP,Brave Search API,1
+LINKUP,Firecrawl (par Mendable),1
+LINKUP,Jina AI (Reader API),1
+LINKUP,Crawl4AI,1
+LINKUP,Google,1
+LINKUP,Perplexity AI,1
+V7,Encord,1
+V7,Labelbox,1
+V7,SuperAnnotate,1
+V7,Superb AI,1
+V7,Kili Technology,1
 Ubble,Yoti,1
 Ubble,Onfido,1
 Ubble,Veriff,1
 Ubble,IDnow,1
+Bitbrain,Emotiv,1
+Bitbrain,Neurable,1
+Bitbrain,Kernel,1
 Oriole Networks,Cisco,1
 Oriole Networks,Nvidia,1
 Oriole Networks,Ciena,1
+Cognetivity Neurosciences,Linus Health,1
+Cognetivity Neurosciences,ViewMind,1
+Cognetivity Neurosciences,Cumulus Neuroscience,1
+Brandlight,Bera AI,1
+Brandlight,Profound,1
+Brandlight,Evertune,1
+Prolific,Surge AI,1
+Prolific,Toloka,1
+Prolific,Mercor,1
+Prolific,Amazon Mechanical Turk,1
+Prolific,Rapidata,1
+QC Ware,Multiverse Computing,1
+Kili Technology,Labelbox,1
+Kili Technology,SuperAnnotate,1
+Kili Technology,V7,1
+Kili Technology,Encord,1
+Kili Technology,HumanSignal,1
+Hedra,RunwayML,1
+Hedra,Synthesia,1
+Hedra,Pika Labs,1
+Hedra,Reface,1
+Hedra,Tavus,1
+Anyword,Persado,1
+Anyword,Jasper,1
+Anyword,Copy.ai,1
 Colossyan,Synthesia,1
 Colossyan,HeyGen,1
 Colossyan,DeepBrain AI,1
 Colossyan,Runway,1
+Human signal,Labelbox,1
+Human signal,SuperAnnotate,1
+Human signal,Kili Technology,1
+Human signal,Datasaur,1
+Human signal,Encord,1
+Siege Media,iPullRank,1
+Siege Media,Animalz,1
+Siege Media,Grow and Convert,1
+Siege Media,MADX Digital,1
 Doubleword,Baseten Technologies,1
 Doubleword,Fireworks AI,1
 Doubleword,Liquid AI,1
 Doubleword,Scale AI,1
 Doubleword,Comet,1
+Assaia,SITA,1
+Assaia,ADB SAFEGATE,1
+Assaia,Searidge Technologies,1
+Grow.com,Databox,1
+Grow.com,Klipfolio,1
+Grow.com,Domo,1
+Grow.com,Zoho Analytics,1
+Wirestock,Troveo,1
+Wirestock,Protege,1
+Wirestock,Shutterstock,1
+Wirestock,Defined.ai,1
+Qblox,Quantum Machines,1
+Qblox,Zurich Instruments,1
+Qblox,Keysight Technologies,1
+OnlineMedEd,Amboss,1
+OnlineMedEd,Osmosis,1
+OnlineMedEd,Sketchy,1
+OnlineMedEd,Picmonic,1
+OnlineMedEd,UWorld,1
+Gizmo,Quizlet,1
+Gizmo,Anki,1
+Gizmo,StudySmarter,1
+Gizmo,RemNote,1
+Gizmo,Voovo,1
+CreativeX,VidMob,1
+CreativeX,Smartly.io,1
+Deccan AI,Mercor,1
+Deccan AI,Turing,1
+Deccan AI,Surge AI,1
+Deccan AI,micro1,1
+Deccan AI,Datacurve,1
+iMerit,Scale AI,1
+Acorai,Endotronix,1
+Acorai,Vectorious Medical Technologies,1
+Acorai,HemoTag,1
+Acorai,Implicity,1
+Acorai,Cardiosense,1
+ZAION,Eloquant (Harris),1
+ZAION,Calldesk,1
+ZAION,Leeto,1
+ZAION,Odigo,1
+ZAION,Diabolocom,1
+ZAION,Zendesk,1
+Scrunch AI,AthenaHQ,1
+Scrunch AI,Profound,1
+Scrunch AI,Brandwatch,1
+Brisk Teaching,MagicSchool AI,1
+Brisk Teaching,Diffit,1
+Brisk Teaching,Eduaide.ai,1
+Brisk Teaching,Khanmigo,1
+Brisk Teaching,Playlab,1
+Motor Ai,Wayve,1
+Motor Ai,Mobileye,1
+Motor Ai,Cruise,1
+Motor Ai,Zoox,1
+Near Earth Autonomy,Shield AI,1
+Near Earth Autonomy,Merlin,1
+Near Earth Autonomy,Reliable Robotics,1
+Astrid Education,Duolingo,1
+Astrid Education,Buddy.ai,1
+Astrid Education,ELSA Speak,1
+Astrid Education,Busuu,1
+Astrid Education,and Novakid.,1
+Fabfilter,Waves Audio,1
+Fabfilter,iZotope,1
+Copy.ai,Jasper,1
+Copy.ai,Anyword,1
+Copy.ai,Writer,1
+Beacon AI,Merlin,1
+Beacon AI,Daedalean,1
+Beacon AI,Honeywell Aerospace,1
+Evertune,Profound,1
+Evertune,Peec AI,1
+Evertune,AthenaHQ,1
+Klipfolio,Databox,1
+Klipfolio,Grow.com,1
+Klipfolio,Geckoboard,1
+Klipfolio,Google,1
 Zapia AI,Luzia,1
 Zapia AI,Memorae AI,1
 Zapia AI,Notis,1
 Zapia AI,Poke,1
 Zapia AI,The Librarian,1
+Donecle,Mainblades,1
+Donecle,Airbus,1
+Donecle,Voliro,1
+Crowdworks,Flitto,1
+Crowdworks,Superb AI,1
+Crowdworks,Selectstar,1
+Crowdworks,Appen,1
+Ambiance,VidMob,1
+Ambiance,TVision,1
+Ambiance,EDO,1
+Ambiance,Innovid,1
+Datacurve,Mercor,1
+Datacurve,Turing,1
+Datacurve,Surge AI,1
+Datacurve,Scale AI,1
+Datacurve,Deccan AI,1
+ePlane AI,Skyselect,1
+ePlane AI,PartsBase,1
 Teraki,Hailo,1
 Teraki,Blaize,1
 Teraki,Ambarella,1
@@ -1065,8 +2604,36 @@ Teraki,Scale AI,1
 Teraki,Numurus,1
 Teraki,Oxa,1
 Teraki,Applied Intuition,1
+HAIKU,Doctrine,1
+HAIKU,Lefevbre Dalloz,1
+HAIKU,LexisNexis,1
+HAIKU,Lexbase,1
+HAIKU,Ordalie,1
+HAIKU,LegalProd IA,1
+HAIKU,Jimini AI,1
+HAIKU,Pappers Justice,1
+Augmentus,RobCo GmbH,1
+AdsGency,Jellysmack,1
+AdsGency,Smartly.io,1
+AdsGency,VidMob,1
+AdsGency,CreativeX,1
+AdsGency,Media.Monks,1
+AdsGency,LTV.ai,1
+AdsGency,Paramark,1
+AdsGency,CreatorDB,1
+Toucan Toco,Power BI,1
+Toucan Toco,Qlik,1
+Toucan Toco,Dataiku,1
 BenevolentAI,Exscientia,1
-EbenBuild,Dassault Systèmes,1
+Databox,Grow.com,1
+Databox,Klipfolio,1
+Databox,Geckoboard,1
+Databox,AgencyAnalytics,1
+Diffbot,Bright Data,1
+Diffbot,Zyte,1
+Diffbot,Firecrawl,1
+Diffbot,Apify,1
+EbenBuild,Dassault Systèmes(Projet Living Heart / Living Lung),1
 EbenBuild,InSilicoTrials,1
 EbenBuild,Virtonomy,1
 Alpine Eagle,Anduril Industries,1
@@ -1074,6 +2641,13 @@ Alpine Eagle,Helsing AI,1
 Alpine Eagle,Epirus,1
 Alpine Eagle,D-Fend Solutions,1
 Alpine Eagle,Dedrone,1
+Replika,Nomi AI,1
+Replika,Kindroid,1
+Replika,Character.ai,1
+Replika,Botify AI,1
+Replika,Chai AI,1
+Replika,Wysa / Woebot,1
+BrandRank.AI,Profound,1
 Altavo GmbH,Atos Medical,1
 Altavo GmbH,Lip Reading systems,1
 Amberscript,Happy Scribe,1
@@ -1092,19 +2666,50 @@ Brainial,Loopio,1
 Quantistry,PhaseCraft,1
 Quantistry,SandboxAQ,1
 Quantistry,Pasqal,1
+Yaak Technologies,Wayve,1
+Yaak Technologies,Oxa,1
+Yaak Technologies,Outrider,1
+Yaak Technologies,Waabi,1
+Yaak Technologies,Bruno,1
+Yaak Technologies,Insomnia,1
+Yaak Technologies,Hoppscotch,1
+ARMIS.tech,Bonial,1
+ARMIS.tech,Shopmium,1
+ARMIS.tech,Aristid,1
+ARMIS.tech,Google,1
+ARMIS.tech,Meta,1
+Craft AI,Dataiku,1
+Craft AI,LangChain,1
+Craft AI,LLAMAIndex,1
 Ameba,Decagon AI & Sierra AI,1
 Ameba,Blue Yonder,1
 Ameba,Manhattan Associates,1
 Ameba,Sourceful,1
 Ameba,Zencargo,1
-20face,brighter AI,1
-20face,BioID,1
-20face,iProov,1
-20face,PrivateID,1
-20face,Oosto,1
-20face,Incode Technologies,1
-20face,Thales Group,1
-20face,Cognitec Systems,1
+Nacon,Pullup Entertainment,1
+Nacon,Embracer Group,1
+Nacon,Turtle Beach,1
+Nacon,PowerA/Logitech,1
+Rapidata,Prolific,1
+Rapidata,Toloka,1
+Rapidata,Surge AI,1
+Rapidata,Scale AI,1
+Human Archive,Build AI,1
+Human Archive,Objectways,1
+Human Archive,Encord,1
+Human Archive,Scale AI,1
+20face,brighter AI(Allemagne),1
+20face,BioID(Allemagne),1
+20face,iProov(Royaume-Uni),1
+20face,PrivateID(États-Unis),1
+20face,Oosto(anciennement AnyVision - Israël/USA),1
+20face,Incode Technologies(États-Unis),1
+20face,Thales Group(France),1
+20face,Cognitec Systems(Allemagne),1
+Datasaur,HumanSignal,1
+Datasaur,Kili Technology,1
+Datasaur,Labelbox,1
+Datasaur,SuperAnnotate,1
 Lawx,Harvey AI,1
 Lawx,Noxtua,1
 Lawx,Datev,1
@@ -1113,21 +2718,103 @@ Lawx,Wolters Kluwer,1
 Lawx,Septeo,1
 Lawx,Luminance,1
 Lawx,Definely,1
+GPMS International,Safran,1
+GPMS International,GE Aerospace,1
+GPMS International,Odysight.ai,1
+Picmonic,Osmosis,1
+Picmonic,Amboss,1
+Picmonic,Sketchy,1
+Picmonic,Lecturio,1
+Picmonic,UWorld,1
+Picmonic,Anki,1
+Acaris,Piavita,1
+Acaris,EquiTex,1
+Acaris,Nightwatch,1
+Osmosis,Amboss,1
+Osmosis,Lecturio,1
+Osmosis,Sketchy Medical,1
+Osmosis,Picmonic,1
+Osmosis,OnlineMedEd,1
+Osmosis,BoardVitals,1
 3ive AI,Dassault Systèmes,1
 3ive AI,Siemens Digital Industries Software,1
 3ive AI,PTC,1
-3ive AI,Simus Systems,1
-3ive AI,CADENAS,1
+3ive AI,Simus Systems(Classmate CAD),1
+3ive AI,CADENAS(PARTsolutions),1
+abaut GmbH,OpenSpace.ai,1
+abaut GmbH,CompanyCam,1
+abaut GmbH,StructionSite,1
+abaut GmbH,Caterpillar (Cat Minestar),1
+abaut GmbH,Komatsu.,1
 Dexter,Workato,1
 Dexter,Automation Anywhere,1
 Dexter,Coupa Software,1
-PharmAI,Isomorphic Labs,1
-PharmAI,Chai Discovery,1
-PharmAI,Xaira Therapeutics,1
+PharmAI,Isomorphic Labs(Royaume-Uni),1
+PharmAI,Chai Discovery(États-Unis),1
+PharmAI,Xaira Therapeutics(États-Unis),1
+Beatoven.ai,Suno AI,1
+Beatoven.ai,Udio,1
+Beatoven.ai,Soundraw,1
+Besedo,Bodyguard.ai,1
+GetMint,Peec AI,1
+GetMint,Whiteship,1
+GetMint,AthenaHQ,1
+Troveo,Protege,1
+Troveo,Wirestock,1
+Troveo,Defined.ai,1
+AICURA medical,Neko Health,1
+AICURA medical,numares AG,1
+AICURA medical,Incepto Medica,1
+AVES Reality,Cognata,1
+AVES Reality,rFpro,1
+AVES Reality,Foretellix,1
+AVES Reality,Applied Intuition,1
+bao AI,Gong,1
+bao AI,Chorus.AI,1
+bao AI,Cognism,1
+bao AI,Refract,1
+bao AI,UiPath,1
+bao AI,Celonis,1
+ContractHero GmbH,Inhubber,1
+Tasq.ai,Toloka,1
+Tasq.ai,Scale AI,1
+Tasq.ai,Rapidata,1
+Tasq.ai,Prolific,1
+Apify,Bright Data,1
+Apify,Zyte,1
+Ask Mona,Histovery,1
+Ask Mona,Excurio,1
+BetterBot,EliseAI,1
+Zyte,Bright Data,1
+Zyte,Apify,1
+Writesonic,Profound,1
+Writesonic,AthenaHQ,1
+Writesonic,Peec AI,1
+Writesonic,Scrunch AI,1
+FruitPunch AI,Kaggle,1
+FruitPunch AI,Omdena,1
+FruitPunch AI,Topcoder,1
+FruitPunch AI,and HackerEarth.,1
+AthenaHQ,Peec AI,1
+AthenaHQ,BrandRank.AI,1
+AthenaHQ,Profound,1
+Linagora,Nextcloud,1
+Linagora,Jamespot,1
+aiomics,Nabla,1
+aiomics,Corti,1
+aiomics,Glass Health,1
+aiomics,Nuance DAX,1
+aiomics,and DeepScribe.,1
+HexaFarms,CropX,1
+HexaFarms,xFarm,1
+Isahit,Appen,1
+Twine AI,Defined.ai,1
+Twine AI,Appen,1
+Twine AI,LXT,1
 Accentize GmbH,iZotope,1
 Accentize GmbH,Goyo AI,1
 Accentize GmbH,Waves Audio,1
-Accentize GmbH,Adobe,1
+Accentize GmbH,Adobe (Enhance Speech),1
 AI Medical Technology,Skin Analytics,1
 AI Medical Technology,DermaSensor,1
 AI Medical Technology,MetaOptima / DermEngine,1
@@ -1142,6 +2829,15 @@ HughGrants,Egrants,1
 HughGrants,OpenGrants,1
 Skylab,Picterra,1
 Skylab,Orbify,1
+MindChip,Captain AI,1
+Blended,ClassDojo,1
+Blended,Remind,1
+Blended,Seesaw,1
+Blended,Brightwheel,1
+Terakeet,Prophet,1
+yoona.ai,Cala,1
+yoona.ai,NewBlack,1
+yoona.ai,Vue.ai,1
 Prognostix AB,SKF Ensemble,1
 Prognostix AB,Ambyint,1
 Prognostix AB,SparkCognition,1

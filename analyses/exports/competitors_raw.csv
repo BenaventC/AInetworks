@@ -1,192 +1,609 @@
 name,sector,main_competitors,ranking_score
-Nvidia,"Hardware, AI model, GPU","AMD, Intel, Google, Cerebras, Huawei",5000000.0
-Google,"AI model, Media & Entertainment, Sales & Marketing","Microsoft, OpenAI, Amazon, bytedanse, Meta, Netflix, Apple, Tesla, Baidu",4560000.0
-Apple,ICT,"Google, Microsoft, Samsung (smartphone), Xiaomi(smartphone), Huawei(smartphone), Dell(PC), Lenovo(PC), HP(PC), Spotify (Entertainment), Netflix(Entertainment), Amazon(Entertainment)",4500000.0
-Alphabet,"Cloud Provider, Sales & Marketing, Advertising","Microsoft, Amazon, Apple, Meta, ByteDance, Tesla, Alibaba",4120000.0
-Microsoft,"Cloud Provider, AI model, Professional Services","Amazon, Google, Meta, Apple, Sony, Oracle, Open source (Libre Office",3450000.0
-Amazon,"Retail & E-commerce, Cloud Provider, Sales & Marketing","Walmart, Temu, Shein, Alibaba, Microsoft, Google, Netflix, Disney, Apple, Meta",2900000.0
-TSMC,"Hardware, Chip","Samsung Electronics, SMIC, Intel",2170000.0
-Broadcom,"Hardware, ICT, Manufacturing & Operations","Nvidia, Qualcomm, Intel, Marvell Technology",1835000.0
-Meta,"AI model, Media & Entertainment, Advertising","Google, ByteDance, Snap, X, Apple, SnapChat, Amazon, Sony, OpenAI, Anthropic, Telegram, WeChat",1503000.0
-SpaceX,"Cloud Provider, Data, Aerospace","Boeing, ArianeGroup, AWS(AWS), Microsoft Azure, Google Cloud, CoreWeave, Lambda Labs, OpenAI",1480000.0
-AWS,"Hardware, ICT","Microsoft Azure, Google Cloud, Alibaba, IBM, Oracle",1200000.0
-Tesla,"Energy & Utilities, Transport & Mobility, Robotics","BYD, Volkswagen Group, BMW, Hyundai-Kia, Toyota, Rivian, Lucid Motors, Nio, Xiaomi, Waymo, Baidu, Xpeng, Mobileye, Nvidia",1180000.0
-Samsung Electronics,Hardware,"Apple, Xiaimi, Oppo, SK hynix, Micron technology, TSMC, LG lectronics, Hisense, TCL",1000300.0
+Nvidia,"AI model, Hardware","AMD, Intel, Google, Cerebras, Huawei",5470000.0
+Google,"AI model, Marketing, Media & Entertainment, Sales","Microsoft, OpenAI, Amazon, ByteDance, Meta, Netflix, Apple, Tesla, Baidu",4560000.0
+Apple,AI model,"Google, Microsoft, Samsung (smartphone), Xiaomi(smartphone), Huawei(smartphone), Dell(PC), Lenovo(PC), HP(PC), Spotify (Entertainment), Netflix(Entertainment), Amazon(Entertainment)",4500000.0
+Microsoft,"AI model, Cloud Provider, Professional Services","Amazon, Google, Meta, Apple, Sony, Oracle, Open source (Libre Office",3450000.0
+Amazon,"Cloud Provider, Marketing, Retail & E-commerce, Sales, Media & Entertainment","Walmart, Temu, Shein, Alibaba, Microsoft, Google, Netflix, Disney, Apple, Meta",2900000.0
+TSMC,"Hardware, Industrial & Manufacturing","Samsung Electronics, SMIC, Intel",2170000.0
+Broadcom,"Hardware, Industrial & Manufacturing, Operations","Nvidia, Qualcomm, Intel, Marvell Technology",1835000.0
+Meta,"AI model, Advertising, Media & Entertainment","Google, ByteDance, Snap, X, Apple, SnapChat, Amazon, Sony, OpenAI, Anthropic, Telegram, WeChat",1503000.0
+SpaceX,"Aerospace, Cloud Provider, Data, AI model","Boeing, ArianeGroup, AWS(AWS), Microsoft Azure, Google Cloud, CoreWeave, Lambda Labs, OpenAI",1480000.0
+AWS,"Hardware, AI model, Infrastructure, Cloud Provider","Microsoft Azure, Google Cloud, Alibaba, IBM, Oracle",1200000.0
+Tesla,"Energy & ClimateTech, Mobility & Transport, Robotics","BYD, Volkswagen Group, BMW, Hyundai-Kia, Toyota, Rivian, Lucid Motors, Nio, Xiaomi, Waymo, Baidu, Xpeng, Mobileye, Nvidia",1180000.0
 AMD,Hardware,"Nvidia, Broadcom, Marvell, Intel, Qualcomm, Apple, Alphabet(TPU)",794000.0
-Y combinator,,"Techstars, 500 Global, Sequoia, Horowitz, Antler, Entrepreneur First",600000.0
-ByteDance,Media & Entertainment,"Meta, YouTube, Tencent, OpenAI, DeepMind",550000.0
-Intel,"Hardware, CPU, GPU","AMS, Qualcomm, Nvidia, TSMC, Samsung Electronics",508000.0
+ByteDance,"Media & Entertainment, Natural Language Processing","Meta, YouTube, Tencent, OpenAI, DeepMind",550000.0
+Intel,"Hardware, Industrial & Manufacturing, AI model","AMS, Qualcomm, Nvidia, TSMC, Samsung Electronics",508000.0
 Cisco,,"Arista Networks, Juniper Networks, Huawei, Nokia, Palo alto Networks, Fortinet, CrowdStrike, Check Point, Microsoft, Zoom",465000.0
-Oracle,"Cloud Provider, Professional Services, Database","Amazon, Google Cloud, Microsoft Azure, SAP, Salesforce",408000.0
+Cisco Systems,"Semiconductors, Hardware","Arista, Juniper, Broadcom",464680.0
+Oracle,"Cloud Provider, Data, Infrastructure, Professional Services","Amazon, Google Cloud, Microsoft Azure, SAP, Salesforce",408000.0
 YouTube,Media & Entertainment,"TikTok, Instagram, Twitch, Vimeo, Deezer",400000.0
-ASML,"Hardware, lithography","Nikon, Canon, SMEE",380000.0
-Palantir,"Defence, Professional Services, AI model","Lockheed Martin, Raytheon, Booz Allen Hamilton, ChapsVision, Anduril, Thales",318020.0
+ASML,Hardware,"Nikon, Canon, SMEE",380000.0
+Palantir,"AI model, Aerospace, Professional Services, Public Sector, Defence","Lockheed Martin, Raytheon, Booz Allen Hamilton, ChapsVision, Anduril, Thales",318020.0
+Huawei,"AI model, Hardware, Conglomerate","Nvidia, Ericsson, Nokia, ZTE, Cisco, Apple, Samsung, Xiami, Oppo, Vivo, Alibaba Cloud, AWS, Azure, Tencent clould",300000.0
 Alibaba,"Cloud Provider, Financial Services, Retail & E-commerce","Pinduoduo, JD.com, ByteDance, Temu, Shein, Amazon, Made-in-China.com, Global Sources",282750.0
 ARM Holdings,Hardware,"Intel, AMD, Meta, DeepMind, Qualcomm",253350.0
 Adobe,ICT,"Canva, Figma, Apple, Midjourney / Magnific AI, OpenAI(Sora), Runway, Rephrase.ai(2023)",252800.0
+Marvell Technology,"Hardware, Semiconductors",AMD,251990.0
+SAP,Workflow & Productivity,"Oracle Analytics, IBM Cognos, Microsoft Power BI, Board International",243000.0
 IBM,"AI model, Cloud Provider, Professional Services","Microsoft, Oracle, Google Cloud, SAP, Accenture, Capgemini, Infosy, Cognizant, Tata, OpenIA, Palantir",213000.0
-Databricks,ICT,"Snowflake, Google Cloud(BigQuery), AWS, Microsoft Azure",188000.0
-Salesforce,"Professional Services, Sales & Marketing, CRM","Microsoft (Dynamics 365), Oracle (CX Cloud), SAP (Customer Experience), HubSpot",180000.0
+Databricks,Infrastructure,"Snowflake, Google Cloud(BigQuery), AWS, Microsoft Azure",188000.0
+Salesforce,"Marketing, Professional Services, Sales, Agentic, AI model","Microsoft (Dynamics 365), Oracle (CX Cloud), SAP (Customer Experience), HubSpot",180000.0
 Qualcomm,Hardware,"MediaTek, Nvidia, Apple Silicon, Samsung Electronics, Intel, UNISOC, AMD, Semiconductors",172240.0
-Shopify,Retail & E-commerce,"Salesforce, Adobe, Woocommerce, Wix ecommerce, Squarespace, SAP, Amazon",160000.0
-OpenAI,,"Cohere, Anthropic, Deep Mind, Llama, Moonshot AI, DeepSeek, Z.ai, MiniMax, Alibaba Cloud, Tencent, Baidu, Bytedanse",157000.0
-BlackRock,,"The Vanguard Group, State Street Global Advisors, Fidelity Investments, Brookfield Asset Management",145000.0
-Waymo,"Transport & Mobility, AI model","Tesla, Zoox, Cruise, Baidu, WeRide",126000.0
-Snowflake,Datalake,"Databricks, Google Cloud, Amazon(Redshift)",112000.0
-Cambricon Technologies,"Hardware, ICT","Huawei, Moore Threads Technology, Hygon Information Technology, Biren Technology, Enflame, Alibaba Group (T-Head), Baidu, Nvidia",104500.0
+Shopify,"Retail & E-commerce, Agentic, AI model","Salesforce, Adobe, Woocommerce, Wix ecommerce, Squarespace, SAP, Amazon",160000.0
+OpenAI,AI model,"Cohere, Anthropic, Deep Mind, Llama, Moonshot AI, DeepSeek, Z.AI, MiniMax, Alibaba Cloud, Tencent, Baidu, ByteDance",157000.0
+Delta Electronics,"Hardware, Industrial & Manufacturing, Robotics","Mitsubishi Electric, Omron, Inovance, Siemens",155974.84
+Zhongji Innolight,"Semiconductors, Hardware, Infrastructure","Eoptolink, Coherent, Accelink Technologies",137070.0
+Stripe,"AI model, Financial Services, Agentic","Ant Group, Adyen, PayPal, Braintree, Checkout.com, Shift4",129000.0
+Waymo,"AI model, Mobility & Transport","Tesla, Zoox, Cruise, Baidu, WeRide",126000.0
+Snowflake,"Data, Infrastructure","Databricks, Google Cloud, Amazon(Redshift)",112000.0
+Cambricon Technologies,"Hardware, AI model","Huawei, Moore Threads Technology, Hygon Information Technology, Biren Technology, Enflame, Alibaba Group (T-Head), Baidu, Nvidia",104500.0
 Cloudflare,"Cloud Provider, IT & Security","Akamai, Fastly, Imperva, Amazon(AWS Shield), Microsoft(Azure)",103500.0
-Ant Group,"Financial Services, AI model, ICT","Tencent, Visa, Mastercard, Stripe",103000.0
-Thomson Reuters,"Data, Media & Entertainment, News","Bloomberg, Wolters Kluwer, LexisNexis, Harvey AI, Luminance, Dow Jones, S&P Global",78000.0
-Zhipu AI,,"Moonshot AI, DeepSeek, MiniMax, OpenAI, Anthropic",74000.0
-Anduril Industries,"Defence, AI model, Drone","Lockheed Martin, Raytheon, Boeing, Northrop Grumman, Shield AI, Helsing, Mach Industries, Skydio, Teal Drones, Quantum Systems",61000.0
-DeepSeek,"AI model, ICT","OpenAI, Anthropic, Moonshot AI (Kimi), Zhipu AI, Alibaba",60000.0
-Anysphere,"AI model, Code, Saas","Google(Antigravity), Microsoft(GitHub Copilot), Anthropic(Claude Code), Windsurf, Codeium, OpenAI, Meta(Muse)",60000.0
-Microchip Technology Inc,,"NXP Semiconductors, STMicroelectronics, Renesas Electronics, Infineon Technologies, Texas Instruments, Analog Devices, onsemi",40000.0
+Lumentum,"Semiconductors, Hardware, Infrastructure","Coherent, Applied Optoelectronics",102780.0
+Datadog,ICT,"Dynatrace, New Relic, Cisco( Splunk), Elastic, Grafana",84000.0
+Eoptolink,"Semiconductors, Hardware, Infrastructure","Zhongji Innolight, Coherent, Accelink Technologies, Applied Optoelectronics",78710.0
+Thomson Reuters,"Data, Media & Entertainment, Generative Media","Bloomberg, Wolters Kluwer, LexisNexis, Harvey AI, Luminance, Dow Jones, S&P Global",78000.0
+NetEase,"AI model, Gaming, Education, Media & Entertainment, Natural Language Processing","Tencent, miHoYo (HoYoverse), ByteDance, Alibaba, New Oriental, TAL Education, Tencent Music",76000.0
+Z.AI,AI model,"Moonshot AI, DeepSeek, MiniMax, OpenAI, Anthropic",74000.0
+Nebius Group,"Industrial & Manufacturing, Operations, Cloud Provider, Inference & Model Serving, Education","Crusoe, CoreWeave, Lambda Labs, Lambda Cloud, AWS, Google Cloud, Azure",73590.0
+Teradyne,"Semiconductors, Industrial & Manufacturing","Advantest, FormFactor",67280.0
+Coherent,"Semiconductors, Hardware, Infrastructure","Lumentum, Zhongji Innolight, Eoptolink, Applied Optoelectronics",66640.0
+Keysight Technologies,"Semiconductors, Industrial & Manufacturing","Anritsu, Teradyne",66060.0
+Ciena,Hardware,Oriole Networks,62910.0
+RELX,"Data, Media & Entertainment","Thomson Reuters(Westlaw), Wolters Kluwer, Springer Nature, John Wiley & Sons.",62000.0
+Fujikura,"Semiconductors, Hardware, Infrastructure","Furukawa Electric, Corning, Sumitomo Electric",61480.0
+Anduril,"AI model, Public Sector, Defence, IT & Security","Lockheed Martin, Raytheon, Boeing, Northrop Grumman, Shield AI, Helsing, Mach Industries, Skydio, Teal Drones, Quantum Systems",61000.0
+DeepSeek,AI model,"OpenAI, Anthropic, Moonshot AI (Kimi), Zhipu AI, Alibaba",60000.0
+Anysphere,"AI model, Developer Tools","Google(Antigravity), Microsoft(GitHub Copilot), Anthropic(Claude Code), Windsurf, Codeium, OpenAI, Meta(Muse)",60000.0
+Strategy (ex-MicroStrategy),"Data, SaaS, Blockchain & Web3","SAP Analytics Cloud, Oracle Analytics, Qlik, Domo, IBM Cognos",59000.0
+UMC,Semiconductors,"Tower Semiconductor, GlobalFoundries, STMicroelectronics",58350.0
+Nintendo,"Gaming, Hardware, Media & Entertainment","Sony Interactive Entertainment, Microsoft, Valve, Tencent",57000.0
+Astera Labs,Hardware,Kandou AI,55000.0
+Electronic Arts,Gaming,"Take-Two Interactive, Activision Blizzard, Ubisoft, Konami",55000.0
+AutoDesk,"Developer Tools, SaaS, Construction, Industrial & Manufacturing","Dassault Systèmes (CATIA), Bentley Systems, Nemetschek (Archicad), Siemens Digital Industries Software, SolidWorks, Adobe (Substance), Blender (Open Source), Epic Games (Unreal Engine)",53000.0
+Sumitomo Electric,"Semiconductors, Hardware, Infrastructure","Fujikura, Furukawa Electric, Corning",52500.0
+STMicroelectronics,"Semiconductors, Hardware",Microchip Technology Inc,52410.0
+Credo Technology Group,"Semiconductors, Hardware","Marvell Technology, Broadcom, MaxLinear",41500.0
+Microchip Technology,"Semiconductors, Hardware","NXP Semiconductors, STMicroelectronics, Renesas Electronics, Infineon Technologies, Texas Instruments, Analog Devices, onsemi",40000.0
 Figure AI,Robotics,"Tesla (Optimus), Boston Dynamics (Atlas), Agility Robotics (Digit), Unitree, AgiBot",39000.0
-GitHub,"AI model, Professional Services","Gitlab, AtlassianBitBucket, Cursor, Anthropic, Hugging Face",35000.0
+Take-Two Interactive,Gaming,"Electronic Arts, Activision Blizzard, Ubisoft, Tencent",38000.0
+Twilio,"SaaS, Infrastructure, Voice & Audio AI, Customer Experience, Communication","Sinch, Vonage (Ericsson), Infobip, MessageBird, Plivo",36190.0
+FANUC,"Industrial & Manufacturing, Operations, Robotics","Franka Emika, ABB, KUKA, Siemens, Epson Robot, Mujin, Covariant, Physical Intelligence",35418.98
+GitHub,"AI model, Professional Services, Developer Tools","Gitlab, AtlassianBitBucket, Cursor, Anthropic, Hugging Face",35000.0
 Moonshot AI,AI model,"DeepSeek, Zhipu AI, OpenAI, Anthropic",35000.0
-Scale AI,"Data, Annotation","Surge AI, Snorkel AI, Data Annotation, Appen, Telus digital, Sama, Cloudfactory, Labelbox, Superannotate, Encord, iMerit, Refuel, PublicAI",29000.0
-SoftBank Group,"Retail & E-commerce, Investor",N/A,27000.0
-Cognition AI,"AI model, Code","Cursor, GitHub, Anthropic, Gitlab",26000.0
-Kuaishou,"AI model, Computer Vision","ByteDance, Meta, OpenAI, Black Forest Labs, Runway, Midjourney",26000.0
-Cohere,"AI model, Cloud Provider, ICT","Anthropic, Mistral, OpenAI, Meta, DeepMind",20000.0
-Perplexity,"AI model, Hardware, ICT","OpenAI(Chatgpt), Deepmind(Gemini), Microsoft(Copilot), Anthropic(Claude), you.com",20000.0
-Boston Dynamics,"Robotics, AI model","Figure AI, Tesla(Optimus), Agility Robotics, Unitree Robotics",20000.0
-Anthropic,"Hardware, ICT","OpenAI, MistralAI, Deepmind, Cohere, DeepSeek, Alibaba(Qwen)",18400.0
-Cerebras,"Hardware, GPU","Nvidia, AMD, Intel, Google Cloud, Microsoft(Azure), CoreWeave",18000.0
-Helsing,"Public Sector, Manufacturing & Operations, Defence","Anduril, Palantir, Harmattan AI",18000.0
-Kling AI,Image generation,"OpenAI(Sora), Deepmind(Veo), Runway, Luma AI, BytesDance(Seedance), Jimeng, Hailuo AI, MiniMax",18000.0
-Dynatrace,Saas,"Datadog, Splunk, New Relic, Elastic, Cisco",16480.0
-Sierra,Sales & Marketing,"Decagon, Cresta AI, Poly AI, Cognugy, Parloa, Ada Support",15800.0
+Roblox,"Gaming, Media & Entertainment","Epic Games, Microsoft, Unity, Tencent",32600.0
+Safe Superintelligence,"AI model, R&D","OpenAI, Anthropic, Google DeepMind, Meta (Superintelligence Labs)",32000.0
+Fanatics,"Media & Entertainment, Retail & E-commerce, Sport","Nike, Adidas, Under Armour",31000.0
+Reddit,"Media & Entertainment, Data","Stack Overflow, News Corp, Shutterstock",30770.0
+Tower Semiconductor,Semiconductors,"GlobalFoundries, TSMC",29330.0
+Scale AI,"Data, AI model","Surge AI, Snorkel AI, Data Annotation, Appen, TELUS Digital, Sama, CloudFactory, Labelbox, SuperAnnotate, Encord, iMerit, Refuel, PublicAI",29000.0
+Slack,,"Microsoft(Teams), Mattermost, Rocket.Chat, Discord, Chnaty, Twist",27700.0
+Reflection,AI model,"DeepSeek, OpenAI, aNTHROPIC? cOGNITION ai",27500.0
+GlobalFoundries,Semiconductors,"TSMC, Tower Semiconductor",27110.0
+Hewlett Packard Enterprise (HPE),"Hardware, Infrastructure, Cloud Provider, Communication","Dell Technologies, Lenovo, Supermicro, Cisco Systems, Inspur.",27000.0
+MACOM Technology Solutions,"Semiconductors, Hardware","Semtech, MaxLinear, Qorvo, Skyworks",26780.0
+Cognition AI,"AI model, Developer Tools, Agentic","Cursor, GitHub, Anthropic, Gitlab",26000.0
+Kuaishou,"AI model, Computer Vision, Generative Media","ByteDance, Meta, OpenAI, Black Forest Labs, Runway, Midjourney",26000.0
+AST SpaceMobile,"Data, Aerospace, Communication",SPACE42,26000.0
+CoreWeave,"AI model, Cloud Provider, Hardware, Infrastructure","Azure, AWS, Google Cloud, Lambda Labs, Crusoe Energy, Nebius, FluidStack, SpaceX",23000.0
+Zoom Video Communications,"SaaS, Voice & Audio AI, Customer Experience, Communication, Natural Language Processing","Microsoft (Teams), Cisco Systems (Webex), Google (Meet), Slack (Salesforce), RingCentral",22540.0
+Bandai Namco,"Gaming, Media & Entertainment","Sony, Nintendo, Sega Sammy, Takara Tomy",22000.0
+Cohere,"AI model, Cloud Provider, Natural Language Processing","Anthropic, Mistral, OpenAI, Meta, DeepMind",20000.0
+Perplexity,"AI model, Hardware, Inference & Model Serving","OpenAI(Chatgpt), DeepMind(Gemini), Microsoft(Copilot), Anthropic(Claude), you.com",20000.0
+Boston Dynamics,"AI model, Robotics, Industrial & Manufacturing","Figure AI, Tesla(Optimus), Agility Robotics, Unitree Robotics",20000.0
+Furukawa Electric,"Semiconductors, Hardware, Infrastructure","Fujikura, Corning, Sumitomo Electric",19890.0
+Inovance Technology,"Industrial & Manufacturing, Robotics, Automation","Mitsubishi Electric, Delta, Estun, STEP",19433.31
+Konami,"Gaming, Media & Entertainment","Bandai Namco, Capcom, Sega Sammy, Electronic Arts",19000.0
+Anthropic,Hardware,"OpenAI, MistralAI, DeepMind, Cohere, DeepSeek, Alibaba(Qwen)",18400.0
+Cap Gemini,"AI model, Cloud Provider, Professional Services, IT services","IBM, Accenture, Cognizant, Infosys, Wipro, Sopa steria, Atos, Inetum",18200.0
+Epic Systems,"HealthTech, Document AI","Oracle Health, MEDITECH, athenahealth, Allscripts, IBM, McKesson",18140.0
+Accelink Technologies,"Semiconductors, Hardware, Infrastructure","Zhongji Innolight, Eoptolink, Coherent",18010.0
+Cerebras,Hardware,"Nvidia, AMD, Intel, Google Cloud, Microsoft(Azure), CoreWeave",18000.0
+Helsing AI,"Aerospace, Industrial & Manufacturing, Operations, Defence, AI model","Anduril, Palantir, Harmattan AI",18000.0
+Kling AI,"Computer Vision, Generative Media","OpenAI(Sora), DeepMind(Veo), Runway, Luma AI, ByteDance(Seedance), Jimeng, Hailuo AI, MiniMax",18000.0
+Akamai,"Cloud Provider, IT & Security","Cloudflare, Fastly, AWS, Azure, Google Cloud",17960.0
+ZTO Express,"Logistics & Supply Chain, Retail & E-commerce","SF Express, YTO Express, STO Express, Yunda Express, J&T Express, Alibaba(Cainiao Network)",17500.0
+BE Semiconductor Industries,"Semiconductors, Industrial & Manufacturing","ASMPT, Kulicke & Soffa",17490.0
+Fabrinet,"Semiconductors, Hardware, Infrastructure","Celestica, Benchmark",17470.0
+Dynatrace,ICT,"Datadog, Splunk, New Relic, Elastic, Cisco",16480.0
+News Corp,"Media & Entertainment, Data","Axel Springer, Reddit",15950.0
+Sierra AI,"Marketing, Sales","Decagon, Cresta AI, POly AI, Cognugy, Parloa, Ada Support",15800.0
+Applied Intuition,Mobility & Transport,"dSPACE, Ansys, Vector Informatik",15000.0
 Langfuse,AI model,"LangSmith.Arize Phoenix, Trulens, WandB Prompts (Weights & Biases), MLflow",15000.0
-Nscale,"Cloud Provider, neocloud","CoreWeave, Lambda Labs (Lambda), Crusoe, Hyperstack, Scaleway, OVHcloud, Nebius Group (Nebius), RunPod, Spheron",14600.0
-Aurora Innovation,"R&D, ICT","KodiakRobotics, Waabi, Stack AV, Torc Robotics, Gatik, Einride, Waymo, Wayve, Nuro",12370.0
-Celonis,"Manufacturing & Operations, Professional Services","SAP(Signavio), Microsoft( Power Automate), UiPath, IBM (Process Mining), Software AG(ARIS), Appian, ServiceNow, Durable Capital Partners",12000.0
-Mistral AI,"AI model, ICT","OpenAI, Cohere, Anthropic, DeepMind, Meta, Aleph Alpha, H company, Poolside, DeepL, Helsing, Black Forest Labs",11700.0
-Harvey,"Professional Services, Legal tech","CoCounsel(Thomson Reuters), Lexis+ AI / Protégé(LexisNexis), Legora, LegalFly, Spellbook, Robin AI, Luminance",11000.0
-Physical Intelligence,"AI model, Robotics","Skild AI, Nvidia, Deepmind, Rhoda AI, Covariant, Field AI, Figure AI, Tesla, 1X Technologies, Apptronik",11000.0
-MiniMax,"AI model, Image generation","Kuaishou, OpenAI, Runway, DeepSeek, Moonshot AI, Zhipu AI, ElevenLabs, Character.ai",10300.0
-"Midjourney, Inc.","AI model, Computer Vision","OpenAI(DAall-e), Stabilitye AI, Ideogram, Flux, Adobe(firefly)",10000.0
+Century Huatong,"Gaming, Cloud Provider","Tencent, NetEase, 37 Interactive Entertainment, Lilith Games",15000.0
+Nscale,Cloud Provider,"CoreWeave, Lambda Labs (Lambda), Crusoe, Hyperstack, Scaleway, OVHcloud, Nebius Group (Nebius), RunPod, Spheron",14600.0
+Amkor Technology,"Industrial & Manufacturing, Semiconductors, Hardware","ASE Group, JCET Group, TSMC",14500.0
+Skild AI,"Industrial & Manufacturing, Operations","Physical Intelligence, Covariant AI, DeepMind, Figure AI, Tesla (Projet Optimus), 1X Technologies",14000.0
+Lovable,"Agentic, Developer Tools","Bolt, Vercel, Cursor",13300.0
+Nexon,Gaming,"NCSoft, Krafton, Netmarble, Tencent",12900.0
+Aurora Innovation,R&D,"KodiakRobotics, Waabi, Stack AV, Torc Robotics, Gatik, Einride, Waymo, Wayve, Nuro",12370.0
+Biren Technology,"Hardware, Semiconductors","Cambricon Technologies, AMD, Nvidia",12056.0
+OpenEvidence,"HealthTech, Education","UpToDate, OpenAI, Hippocratic AI",12000.0
+Baseten,Inference & Model Serving,"Modal, Replicate, Fireworks AI, Together AI, Anyscale",12000.0
+Cyera,"Data, IT & Security","Wiz, Varonis, BigID, Securitin, Rubrick",12000.0
+Celonis,"Industrial & Manufacturing, Operations, Professional Services","SAP(Signavio), Microsoft( Power Automate), UiPath, IBM (Process Mining), Software AG(ARIS), Appian, ServiceNow, Durable Capital Partners",12000.0
+Viasat,"Data, Infrastructure, Aerospace, Communication","SPACE42, Starlink (SpaceX), Kuiper (Amazon), Eutelsat OneWeb (fusionné), SES, Intelsat.",11900.0
+Applied Optoelectronics,"Semiconductors, Hardware, Infrastructure","Coherent, Lumentum, Eoptolink, Zhongji Innolight",11810.0
+Mistral AI,AI model,"OpenAI, Cohere, Anthropic, DeepMind, Meta, Aleph Alpha, H Company, Poolside, DeepL, Helsing, Black Forest Labs",11700.0
+Xpeng,"Industrial & Manufacturing, Mobility & Transport","Nio, Li Auto, BYD, Tesla, Xiaomi",11450.0
+FormFactor,"Semiconductors, Industrial & Manufacturing","Teradyne, Advantest",11080.0
+StepFun,AI model,"Zhipu AI, MiniMax, Moonshot AI, DeepSeek, OpenAI, Anthropic, Mistral AI",11000.0
+Harvey,"LegalTech, Professional Services","CoCounsel(Thomson Reuters), Lexis+ AI / Protégé(LexisNexis), Legora, LegalFly, Spellbook, Robin AI, Luminance",11000.0
+Physical Intelligence,"AI model, Robotics","Skild AI, Nvidia, DeepMind, Rhoda AI, Covariant, Field AI, Figure AI, Tesla, 1X Technologies, Apptronik",11000.0
+Capcom,Gaming,"Square Enix, Bandai Namco, Konami, Electronic Arts",11000.0
+Elastic,"Data, Professional Services, Infrastructure, AI model","Glean Technologies, Pinecone, Milvus, Weaviate, Qdrant, Splunk (Cisco), Datadog, Dynatrace",10500.0
+MiniMax,"AI model, Computer Vision, Generative Media","Kuaishou, OpenAI, Runway, DeepSeek, Moonshot AI, Zhipu AI, ElevenLabs, Character.ai",10300.0
+Supercell,Gaming,"King, Scopely, Playrix, Moon Active",10200.0
+Mercor,AI model,"Scale AI, Surge AI, Turing, Handshake AI, micro1",10000.0
+"Midjourney, Inc.","AI model, Computer Vision, Generative Media","OpenAI(DAall-e), Stabilitye AI, Ideogram, Flux, Adobe(firefly)",10000.0
 1X Technologies,Robotics,"Tesla(Optimus), Figure AI, Agility Robotics, Boston Dynamics, Apptronik",10000.0
-Cognition,ICT,"Anysphere(Cursor), Anthropic(Claude), Githbub(Copilot), Openhands",10000.0
-Crusoe,"Manufacturing & Operations, Agentic, Automation","CoreWeave, Lambda Labs, RunPod, Nebius Group, Together AI, Fermi Inc., Talen Energy, Constellation Energy, Deep Green, Digital Realty, Equinix",10000.0
-Cognex,"Computer Vision, AI model","Keyence, SICK AG, Omron, Basler, Teledyne",9600.0
-Wayve,ICT,"Waymo, Tesla, Zoox, Cruise, Mobileye, Bosch, Pony.AI",8600.0
+Cognition,AI model,"Anysphere(Cursor), Anthropic(Claude), Githbub(Copilot), Openhands",10000.0
+Crusoe,"Agentic, Automation, Industrial & Manufacturing, Operations, Workflow & Productivity","CoreWeave, Lambda Labs, RunPod, Nebius Group, Together AI, Fermi Inc., Talen Energy, Constellation Energy, Deep Green, Digital Realty, Equinix",10000.0
+Qlik,"Data, SaaS","Microsoft Power BI, Tableau, MicroStrategy, ThoughtSpot, SAP Analytics Cloud",10000.0
+MaxLinear,"Semiconductors, Hardware","NXP, Marvell Technology, Broadcom, MACOM Technology Solutions",9950.0
+Cognex,"AI model, Computer Vision, Industrial & Manufacturing","Keyence, SICK AG, Omron, Basler, Teledyne",9600.0
+Wayve,ICT,"Waymo, Tesla, Zoox, Cruise, Mobileye, Bosch, Pony.ai",8600.0
 Kraken Technologies,ICT,"Salesforce, Oracle, SAP, Arcadia, gridX, Kaluza",8600.0
 Tempus AI,Biotech,"Guardant Health, Natera, Roche (Flatiron Health )",8490.0
-Glean Technologies,"Professional Services, AI model","Heptabase, Notion, ClickUp, Microsoft Azure, Elasticsearch, Coveo, Dust / Gumloop",7200.0
-SentinelOne,Cybersécurité,"CrowdStrike Falcon, Microsoft(Defender), Cortex XDR, Sophos Endpoint, Vision One",7120.0
-Groq,"AI model, Inference","Cerebras, SambaNova, Tenstorrent, Nvidia, Google Cloud, AWS, SiliconFlow, Fireworks AI",6900.0
-Mobileye,"Computer Vision, Transport & Mobility, Hardware","Nvidia, Qualcomm, Tesla, Waymo",6700.0
-UiPath,"Manufacturing & Operations, Professional Services, ICT","Automation Anywhere, SS&C Blue Prism, Microsoft( Power Automate), SAP, Zapier, Workato, Make, n8n",6430.0
-ContentSquare,Sales & Marketing,"Glassbox, Fullstoryn, Quantum metric, Amplitude, Mixpanel, pendo, Microsoft Azure(Microsoft Clarity)",5600.0
-Presight AI,"Energy & Utilities, Financial Services, Smart city","IBM, Palantir, HPE, Splunk, Elastic, SPACE42",5520.0
-Suno AI,"AI model, Music","Udio, MiniMax, ElevenLabs, Saunoto, Mureka, AIVA, Beatoven.ai",5400.0
-Runway,"Media & Entertainment, AI model, Image generation","Luma AI, Pika Labs, World Labs, OpenAI(Sora), Adobe(Firefly), Kling AI, Hailuo AI, MiniMax, Vidu",5300.0
-Abridge,"Health & Social Care, AI model","Microsoft(Nuance DAX Copilot), Ambience Healthcare, DeepScribe, Nabla, Freed",5300.0
+Praktika,"Education, Generative Media, Natural Language Processing, SaaS, Voice & Audio AI","Speak, Talkpal, ELSA Speak, Duolingo, Langotalk, Tutor Lily",8400.0
+Quantum Systems,"Defence, Drone & UAV","Anduril, Helsing, AeroVironment, Teledyne, Delair, Parrot",8000.0
+SenseTime,ICT,"Baidu, Tencent, Megvii (Face++), Kuaishou, Moonshot AI, Baichuan Intelligen",7440.0
+Duolingo,"Education, Natural Language Processing, SaaS, AI model, Gaming","Busuu, Babbel, Rosetta Stone, Memrise, Coursera, and emerging AI-native conversational tools.",7376.0
+Bilibili,"Media & Entertainment, Advertising","Douyin, Kuaishou",7290.0
+Glean Technologies,"AI model, Professional Services","Heptabase, Notion, ClickUp, Microsoft Azure, Elasticsearch, Coveo, Dust / Gumloop",7200.0
+SentinelOne,IT & Security,"CrowdStrike Falcon, Microsoft(Defender), Cortex XDR, Sophos Endpoint, Vision One",7120.0
+"Hinge Health, Inc.",HealthTech,"Sword Health, Omada Health, Vori Health",7050.0
+OpenRouter,"AI model, Inference & Model Serving, Infrastructure, LLM gateways","EdenAI, AI/ML API, Porkey, Requesty, LiteLLM, Cloudflare, Vercel AI, Together AI, Fireworks AI, Groq",7000.0
+Neura Robotics,"AI model, Industrial & Manufacturing, Operations","Figure AI, Tesla(Opetimus), Boston Dynamics, Unitree Robotics, AgiBot, Zhyyuan, UBtech, Agile Robots, 1X Technologies, PAL robotics, Universal Robot, ABB, FANUC",7000.0
+Lumen Technologies,"Infrastructure, Hardware, Communication, Cloud Provider, Digital Twins","AT&T, Verizon Communications, Comcast Business, Colt Technology Services, Zayo Group",6940.0
+Soitec,Semiconductors,"Shin-Etsu, GlobalWafers",6740.0
+Mobileye,"Computer Vision, Hardware, Mobility & Transport","Nvidia, Qualcomm, Tesla, Waymo",6700.0
+Amdocs Limited,"SaaS, Communication, Customer Experience, Automation","Ericsson, Netcracker, Oracle Communications, Huawei, CSG Systems, Salesforce, ServiceNow",6530.0
+Krafton,Gaming,"Nexon, NCSoft, Tencent, Epic Games",6500.0
+CD Projekt,Gaming,"Larian Studios, Bethesda, Rockstar Games, Ubisoft",6500.0
+UiPath,"Industrial & Manufacturing, Operations, Professional Services, Agentic","Automation Anywhere, SS&C Blue Prism, Microsoft( Power Automate), SAP, Zapier, Workato, Make, n8n",6430.0
+AgiBot,Robotics,"Figure AI, Unitree Robotics, UBTECH Robotics, Fourier Intelligence, Tesla (Optimus), Agility Robotics, Boston Dynamics",6400.0
+Square Enix,"Gaming, Media & Entertainment","Capcom, Bandai Namco, Sega, Nintendo",5800.0
+AutoStore,,"Exotec, GreyOrange, Addverb, Geek+",5680.0
+ContentSquare,"Marketing, Sales","Glassbox, Fullstoryn, Quantum metric, Amplitude, Mixpanel, pendo, Microsoft Azure(Microsoft Clarity)",5600.0
+Lyra Health,"HealthTech, SaaS","Spring Health, Talkspace, Headspace",5580.0
+Presight AI,"Energy & ClimateTech, Financial Services","IBM, Palantir, HPE, Splunk, Elastic, SPACE42",5520.0
+SambaNova,"AI model, Hardware","Nvidia, Groq, Cerebras, Google Cloud, AWS, Meta, AMS, Intel",5500.0
+Apptronik,Robotics,"1X Technologies, Figure AI .Tesla (Optimus), Agility Robotics (Digit)",5500.0
+37 Interactive Entertainment,Gaming,"Tencent, NetEase, Century Huatong, Perfect World",5450.0
+Suno AI,"AI model, Media & Entertainment","Udio, MiniMax, ElevenLabs, Saunoto, Mureka, AIVA, Beatoven.ai",5400.0
+AXT,Semiconductors,"Sumitomo Electric, JX Advanced Metals",5400.0
+Runway,"AI model, Computer Vision, Generative Media, Media & Entertainment","Luma AI, Pika Labs, World Labs, OpenAI(Sora), Adobe(Firefly), Kling AI, Hailuo AI, MiniMax, Vidu",5300.0
+Abridge,"HealthTech, AI model","Ambience Healthcare, Microsoft, Nabla, Suki AI, Heidi Health",5300.0
 Ineffable Intelligence,"AI model, R&D","DeepMind, Recursive Superintelligence, AMI Labs",5100.0
+AIXTRON,"Semiconductors, Industrial & Manufacturing","Veeco, AMEC",5010.0
 World Labs,AI model,"AMI Labs, DeepMind, Odyssey",5000.0
-Recursive Superintelligence,"AI model, RSI, Agentic","AMI Labs, Ineffable Intelligence, SSI, Sakana AI, Ricursive Intelligence, Mirendil, OpenAI, Deepmind, Anthropic",4650.0
-Hugging Face,"Hardware, ICT","Microsoft(Github Models), Replicate, TogetherAI, Fireworks AI, civitai, Kaggle",4500.0
-Decagon,"Sales & Marketing, Retail & E-commerce, Chatbot","Sierra, Ada Support, Salesforce, POly AI, Zendesk AI, Bland AI, Retell AI",4500.0
-Fermi Inc.,"Cloud Provider, Energy","Digital Realty Trust, Equinix, Constellation Energy",4240.0
-Synthesia,"AI model, Computer vision","HeyGen, OpenAI(Sora), Runway(Gen-2 / Gen-3), Hour One, Colossyan",4000.0
-Luma AI,,"Runway, OpenAI(Sora, Deepmind (Veo), Kiri Engine, CSM.ai, Kling AI",4000.0
+OakNorth Credit Intelligence,ICT,"Moody, nCino, Numerated, Abrigo",5000.0
+5C,"Cloud Provider, Infrastructure, AI model","AIME, CoreWeave, Lambda Labs, Voltage Park, Equinix, Digital Realty, Vantage Data Centers",5000.0
+Neuralink,"MedTech, Hardware, Robotics","Synchron, Precision Neuroscience, Paradromics, Blackrock Neurotech",5000.0
+LG CNS,"Workflow & Productivity, Industrial & Manufacturing","Samsung SDS, SK C&C, Accenture, Cognizant",4930.0
+"Doximity, Inc.",HealthTech,"Sermo, Docplanner, LinkedIn, OpenEvidence",4760.0
+Recursive Superintelligence,"AI model, Agentic","AMI Labs, Ineffable Intelligence, SSI, Sakana AI, Ricursive Intelligence, Mirendil, OpenAI, DeepMind, Anthropic",4650.0
+Color Health,HealthTech,"Accolade, Included Health, 23andMe, Tempus",4600.0
+Hugging Face,"Cloud Provider, AI model, Data","Microsoft(Github Models), Replicate, TogetherAI, Fireworks AI, civitai, Kaggle, VLLM",4500.0
+Decagon,"Marketing, Natural Language Processing, Retail & E-commerce, Sales","Sierra, Ada Support, Salesforce, POly AI, Zendesk AI, Bland AI, Retell AI",4500.0
+Zapier,"Industrial & Manufacturing, Operations, Professional Services","UiPath, Make, n8n, Workato, Tray.io, Microsoft",4500.0
+Alteryx,"ICT, Data, SaaS",Dataiku,4400.0
+ThoughtSpot,"Data, SaaS, Natural Language Processing","Sigma Computing, Power BI, Tableau, Looker, Domo",4400.0
+Fermi Inc.,"Cloud Provider, Energy & ClimateTech, Biotech, Mobility & Transport, Retail & E-commerce","Digital Realty Trust, Equinix, Constellation Energy",4240.0
+Sega Sammy,"Gaming, Media & Entertainment","Bandai Namco, Capcom, Konami, Square Enix",4200.0
+Doctolib,"HealthTech, AI model","Docplanner, Maiia, Zocdoc, Nabla, Heidi Health, Tandem Health",4140.0
+Synthesia,AI model,"HeyGen, OpenAI(Sora), Runway(Gen-2 / Gen-3), Hour One, Colossyan",4000.0
+Luma AI,"AI model, Generative Media, Computer Vision, R&D","Runway, OpenAI(Sora, DeepMind (Veo), Kiri Engine, CSM.ai, Kling AI",4000.0
+Sword Health,"HealthTech, AI model","Hinge Health, Omada Health, Vori Health",4000.0
+insightsoftware,"Data, SaaS, Financial Services","Board International, Anaplan, GoodData, Yellowfin",4000.0
 Dataiku,ICT,"C3 AI, Palentir, Alterx, Databricks, Snowflake",3700.0
-Doctolib,Health & Social Care,"Nabla, Scribe Médical, Tandem Health, Heidi Health, Microsoft(Nuance), Synapse Medicine, Maiia, Zocdoc, MioDottore, Docplanner, TopDoctors",3600.0
-AMI,"AI model, World Model","Physical Intelligence, World Labs, Skild AI, OpenAI, Deepmind, MetaAI, Ineffable Intelligence, Thinking Machines Lab",3500.0
-Pony AI,Transport & Mobility,"WeRide, Baidu, Waymo, Aurora Innovation, Kodiak Robitics, Inceptio technology",3400.0
-Black Forest Labs,"AI model, Computer Vision, Image generation","Midjourney, OpenAI, Stability AI, Google, Kuaishou, Shengshu Technology, Zhipu AI, Alibaba, Tencent, ByteDance, Ideogram AI, Recraft AI, Runway, Luma AI, MiniMax",3250.0
-Recursion Pharmaceuticals,Biotech,"Schrödinger, Insilico Medicine, Exscientia, Deepmind, Numerion Labs, Valo Health, Relay Therapeutics",3005.0
-SoundHound AI,"AI model, Voice","Vapi, Bland AI, Retell AI, Snthflow, PolyAI, RAsa, Cogngy, Kore.AI, Eleven Labs, Google Cloud, AWS, Nuance Communications(Microsoft), Talkdesk",2850.0
-Upstart,Financial Services,"LendingClub, Prosper, SoFi, Avant, Credibly",2800.0
-Sakana AI,"AI model, Agentic, RSI","OpenAI, Anthropic, DeepMind, Mistral AI, Ineffable Intelligence, Cognition AI, Poolside, Hugging Face, Cohere, Recursive Superintelligence, Mirendil , Ricursive Intelligence, FARS,",2700.0
+Kadokawa,"Gaming, Media & Entertainment","Bandai Namco, Capcom, Square Enix, Sega",3700.0
+HIWIN Technologies,"Industrial & Manufacturing, Robotics, Hardware","IAI, Yamaha, Delta, THK-adjacent motion suppliers",3618.85
+Ambarella,"Mobility & Transport, Spatial Computing","Teraki, Mobileye (Intel), Nvidia, Qualcomm, HiSilicon (Huawei), OmniVision, Texas Instruments, Novatek",3600.0
+Koei Tecmo,Gaming,"Capcom, Square Enix, Bandai Namco, Sega",3600.0
+AMI Labs,AI model,"Physical Intelligence, World Labs, Skild AI, OpenAI, DeepMind, MetaAI, Ineffable Intelligence, Thinking Machines Lab",3500.0
+Snorkel AI,AI model,"Mercor, Handshake AI, micro1, Scale AI",3500.0
+NCSoft,Gaming,"Nexon, Krafton, Netmarble, Kakao Games",3500.0
+Handshake AI,"Data, SaaS, HRM","Mercor, Invisible Technologies, Prolific, Surge AI",3500.0
+Innovaccer,"HealthTech, Data, AI model","Health Catalyst, Epic Systems, Oracle Health, Datavant",3450.0
+Pony AI,Mobility & Transport,"WeRide, Baidu, Waymo, Aurora Innovation, Kodiak Robitics, Inceptio technology",3400.0
+Horizon Robotics,"AI model, Computer Vision, Semiconductors, Hardware, Mobility & Transport","Nvidia, Mobileye, Qualcomm, Black Sesame Technologies, Huawei",3400.0
+Veeco Instruments,"Semiconductors, Industrial & Manufacturing","AIXTRON, Applied Materials, Riber",3400.0
+Doosan Robotics,"Industrial & Manufacturing, Operations, Robotics",Franka Emika,3387.12
+Komodo Health,"HealthTech, Data","IQVIA, Flatiron Health, Clarify Health, Owkin",3300.0
+Spring Health,"HealthTech, SaaS","Lyra Health, Talkspace, Headspace",3300.0
+Black Forest Labs,"AI model, Computer Vision, Generative Media","Midjourney, OpenAI, Stability AI, Google, Kuaishou, Shengshu Technology, Zhipu AI, Alibaba, Tencent, ByteDance, Ideogram AI, Recraft AI, Runway, Luma AI, MiniMax",3250.0
+Upstart,"Financial Services, AI model","LendingClub, Prosper, SoFi, Avant, Credibly",3020.0
+Aehr Test Systems,"Semiconductors, Industrial & Manufacturing",Advantest,3010.0
+Recursion Pharmaceuticals,Biotech,"Schrödinger, Insilico Medicine, Exscientia, DeepMind, Numerion Labs, Valo Health, Relay Therapeutics",3005.0
+Sigma Computing,"Data, SaaS","ThoughtSpot, Looker, Power BI, Hex, Tableau",3000.0
+Headspace,"HealthTech, SaaS","Spring Health, Lyra Health, Talkspace, Woebot Health",3000.0
+Perfect World,"Gaming, Media & Entertainment","Tencent, NetEase, miHoYo, 37 Interactive Entertainment",2950.0
+Siasun Robot & Automation,"Robotics, Industrial & Manufacturing","Estun, EFORT, STEP, Inovance",2861.09
+SoundHound AI,"AI model, Voice & Audio AI","Vapi, Bland AI, Retell AI, Snthflow, PolyAI, RAsa, Cogngy, Kore.AI, Eleven Labs, Google Cloud, AWS, Nuance Communications(Microsoft), Talkdesk",2850.0
+Sakana AI,"AI model, Agentic","OpenAI, Anthropic, DeepMind, Mistral AI, Ineffable Intelligence, Cognition AI, Poolside, Hugging Face, Cohere, Recursive Superintelligence, Mirendil, Ricursive Intelligence, FARS",2700.0
+Wiley,"Media & Entertainment, Data","Taylor & Francis, Elsevier, Springer Nature",2660.0
+Five9,"SaaS, Communication, Agentic, Automation, Voice & Audio AI","Genesys, NICE",2610.0
+Quantexa,"Financial Services, IT & Security",Palantir,2600.0
+Genspark.ai,"AI model, Workflow & Productivity, Generative Media","Microsoft(365 Copilot), Google(Geùmini), OpenAI, Anthropic, Lovable, Replit, Perplexity",2600.0
 ManoMano,Retail & E-commerce,"Leroy Merlin(Groupe Adeo), Groupe Kingfisher, Bricoman, Bricoprivé, Bricozor, Plomberie-Pro",2600.0
-EliseAI,"Real Estate Activities, Health & Social Care, Chatbot","Funnel Leasing, RealPage, BetterBot, ResiDesk, Entrata, DoorLoop, Hyro AI, Flexbone AI, Assort Health, Notable, Phreesia",2200.0
-SPACE42,"Data, Space","Inmarsat, SES Satellites, Palantir, AST SpaceMobile",2130.0
-Innodata,"Data, Annotation","Scale AI, Appen, DataLoop , Labelbox , Cognizant, Infosys,  Wipro,",2070.0
+Character.ai,"Media & Entertainment, Customer Experience","Replika, JanitorAI, SpicyChat AI, Loverse, Chai AI",2500.0
+Groq,"AI model, Inference & Model Serving","Cerebras, SambaNova, Tenstorrent, Nvidia, Google Cloud, AWS, SiliconFlow, Fireworks AI",2500.0
+Baichuan Intelligence,"AI model, MedTech","DeepSeek, Moonshot AI, MiniMax, 01.AI, Alibaba Cloud( Qwen), Baidu, Tencent, ByteDance",2500.0
+Agility Robotics,"Robotics, Industrial & Manufacturing","Figure AI, Apptronik, Tesla(Optimus), Unitree, AgitBot",2500.0
+Uniphore,"Voice & Audio AI, AI model","NICE, Verint, CallMiner, Observe.AI, Salesforce, Azure, Balto, Cresta",2500.0
+XD Inc,Gaming,"Tencent, NetEase, miHoYo, Bilibili",2400.0
+Oxford Instruments,"Semiconductors, Industrial & Manufacturing","KLA-SPTS, Plasma-Therm",2270.0
+EliseAI,"HealthTech, Natural Language Processing, Real Estate & PropTech","Funnel Leasing, RealPage, BetterBot, ResiDesk, Entrata, DoorLoop, Hyro AI, Flexbone AI, Assort Health, Notable, Phreesia",2200.0
+Turing,"AI model, Mobility & Transport","Mercor, Scale AI, Toptal, Andela",2200.0
+Netmarble,Gaming,"Nexon, NCSoft, Krafton, Kakao Games",2200.0
+"Butterfly Network, Inc.","MedTech, Hardware","GE HealthCare, Philips, Siemens Healthineers, Clarius",2180.0
+SPACE42,Data,"Inmarsat, SES Satellites, Palantir, AST SpaceMobile",2130.0
+Innodata,"Data, AI model","Scale AI, Appen, DataLoop, Labelbox, Cognizant, Infosys, Wipro",2070.0
 DeepL,ICT,"Google Translate, Microsoft Translator, Reverso and Yandex, Translate.",2000.0
 Aleph Alpha,AI model,"Anthropic, Cohere, Mistral, OpenAI",2000.0
 Kaola,Retail & E-commerce,"JD Worldwide (groupe JD.com), VIP.com, Tmall Global, Xiaohongshu (Little Red Book), ByteDance (Douyin)",2000.0
 5C Group,"Hardware, Infrastructure","CoreWeave, Lambda Labs, Nebius, Crusoe Energy, AWS, Microsoft Azure, Google Cloud",2000.0
-Pasqal,Quantic,"Infleqtion, Atom Computing, Quantinuum, IBM(Quantum), Rigetti Computing, Google(Quantum AI)",2000.0
-Semrush,"Data, Sales & Marketing","Ahrefs, similarweb, SE ranking, HubSpot AEO, Rankfender, xSeek, Surfer SEO, MarketMuse, Blazy AI",1960.0
-WeRide,Transport & Mobility,"Pony.ai, Baidu (Apollo Go), Waymo",1940.0
+Pasqal,"Quantic, Hardware","Infleqtion, Atom Computing, Quantinuum, IBM(Quantum), Rigetti Computing, Google(Quantum AI)",2000.0
+Verint,"SaaS, Sales, Customer Experience, Agentic","NICE, Genesys, Five9, Talkdesk, Uniphore, Cresta",2000.0
+Simile AI,"Digital Twins, Social simulation","Aaru, Minds, Synthetic Users, Ditto",2000.0
+Invisible Technologies,"Data, SaaS","Surge AI, Scale AI, Mercor",2000.0
+Semrush,"Data, Marketing, Sales","Ahrefs, Similarweb, SE Ranking, HubSpot AEO, Rankfender, xSeek, Surfer SEO, MarketMuse, Blazy AI",1960.0
+DAIHEN,"Robotics, Industrial & Manufacturing","FANUC, Yaskawa, Kawasaki, Nachi",1942.56
+WeRide,Mobility & Transport,"Pony.ai, Baidu (Apollo Go), Waymo",1940.0
 Weibo,Media & Entertainment,"N/Baidu, Zhihu, Douyin, Kuaishou, Bilibili, Xiaohongshu, Tencent(wechat)",1900.0
-IQM Quantum Computers,"Hardware, Quantic","Rigetti Computing, Quantinuum, Pasqal",1800.0
-Domyn,ICT,"Mistral AI, Helsing AI, Sierra AI, Rasa, Deppseek, Alibaba(Qwen)",1700.0
-BigBear.ai,Defence,"Palantir, C3.ai , Boeing , Lockheed Martin, Anduril Industries",1550.0
+IQM Quantum Computers,Hardware,"Rigetti Computing, Quantinuum, Pasqal",1800.0
+IQM,Quantic,"Multiverse Computing, IBM(Quantum), Quantum AI, Xanadu (Canada), Infleqtion, Pasqal, QuantWare",1800.0
+Embracer Group,Gaming,"Ubisoft, Take-Two Interactive, Electronic Arts, Paradox Interactive",1800.0
+Ahrefs,"Data, Marketing, Sales","Semrush, Moz, Majectic, Conductor, BrightEdge",1750.0
+Domyn,ICT,"Mistral AI, Helsing AI, Sierra AI, RAsa, Deppseek, Alibaba(Qwen)",1700.0
+Amplitude,"Marketing, Sales","ContentSquare, Mixpanel, PostHog, Adobe Analytics, Google (Google Analytics)",1700.0
+H2O.AI,"AI model, Professional Services, Developer Tools","4Paradigm, DataRobot, Weights & Biases, Anyscale, Databricks, Snowflake, Amazon(SageMaker), Google(Vertex AI), Azure",1700.0
+Alation,Data,"collibra, Atlan, DataGaly, Azuren Databricks, AWS",1700.0
+"Teladoc Health, Inc.",HealthTech,"Amwell, Doximity, Included Health, K Health, Huma",1660.0
+Hippocratic AI,"HealthTech, AI model, Agentic","K Health, Teladoc Health, OpenEvidence, Infinitus",1640.0
+Fractal Analytics,"Data, AI model","Indium, EXL Service, WNS, Mu Sigma, Tredence, Palantir Technologies, C3.ai, Accenture (Applied Intelligence)",1600.0
+Paradox Interactive,Gaming,"Sega, Firaxis/2K, Kalypso Media, Slitherine",1600.0
+BigBear.ai,"Aerospace, Public Sector, Defence","Palantir, C3.ai, Boeing, Lockheed Martin, Anduril Industries",1550.0
+DeNA,"Gaming, Media & Entertainment, HealthTech","GREE, CyberAgent, MIXI, GungHo Online Entertainment",1510.0
 Job&Talent,ICT,"MisterTempo, GoJob, Plany, Bruce, Adecco, Manpower, Randstad, StaffMe, Brigad",1500.0
-Harvey AI,"Professional Services, LawTech","Luminance, Noxtua, Thonson Reuteur, Lawx",1500.0
-Oxford Nanopore Technologies,"AI model, Health & Social Care","Pacific Biosciences, MGI Tech / Complete Genomics, Singular Genomics, Element Biosciences, illumina",1440.0
-Harmattan AI,"Defence, Drone","Helsing, Anduril Industries, Delair",1400.0
-Ambiance Healthcare,Health & Social Care,"Positionnement, Abridge, Microsoft(Nuance DAX copilot), Nabla, Suki, Epic Systems, Oracle Health, Athnahealth",1400.0
+Harvey AI,"LegalTech, Professional Services","Luminance, Noxtua, Thonson Reuteur, Lawx",1500.0
+Oxford Nanopore Technologies,"AI model, HealthTech","Pacific Biosciences, MGI Tech / Complete Genomics, Singular Genomics, Element Biosciences, illumina",1440.0
+Shift Up,Gaming,"Nexon, Krafton, NCSoft, Netmarble",1440.0
+Aidoc,"MedTech, Computer Vision","Viz.ai, Qure.ai, HeartFlow, Lunit, Harrison.ai",1400.0
+Harmattan AI,"Aerospace, Drone & UAV, Public Sector","Helsing, Anduril Industries, Delair",1400.0
+Ambiance Healthcare,HealthTech,"Positionnement, Abridge, Microsoft(Nuance DAX copilot), Nabla, Suki, Epic Systems, Oracle Health, Athnahealth",1400.0
+Megvii,"AI model, Computer Vision, Robotics, Automation, Logistics & Supply Chain","SenseTime, CloudWalk, Yitu, Hikvision, Dahua, Baidu, Alibaba Cloud (City Brain)",1400.0
+Pearl Abyss,Gaming,"Krafton, NCSoft, Nexon, CD Projekt",1400.0
 Lightspeed,"Professional Services, Retail & E-commerce","Shopify, Square, Clover, Toast, Zelty, Mews, Adobe(Magento), BigCommerce",1350.0
-C3 AI,ICT,"Palentir, Salesforce, SAP",1330.0
-Einride,"Transport & Mobility, Trucks","Waymo, Kodiak Robotics, Waabi, Aurora Innovation",1315.0
-DentalMonitoring,"AI model, Health & Social Care, dental","Grin, Dentalai, InHand Dental, Align Technology, Straumann Group",1200.0
-WhiteFiber,"Cloud Provider, ICT","CoreWeave, Lambda Labs, Voltage Park, IREN Cloud, Equinix DataBank, Google Cloud, Microsoft Azure, AWS(AWS)",1060.0
-01.AI,"AI model, ICT","Moonshot AI, Z.ai, MiniMax, Baichuan Intelligence, StepFun, DeepSeek, Alibaba Cloud, Tencent, LLama, MistralAI",1000.0
+C3 AI,AI model,"Palentir, Salesforce, SAP",1330.0
+POET Technologies,"Semiconductors, Hardware, Infrastructure","Ayar Labs, Lightmatter, Celestial AI",1330.0
+Einride,Mobility & Transport,"Waymo, Kodiak Robotics, Waabi, Aurora Innovation",1315.0
+Dobot,"Robotics, Industrial & Manufacturing","Universal Robots, JAKA, Aubo, Elite Robots",1300.0
+Ambience Healthcare,"HealthTech, AI model","Abridge, Microsoft, Nabla, Suki AI, Heidi Health, Epic Systems",1250.0
+"Freenome, Inc.",Biotech,"Guardant Health, Exact Sciences, Grail, Natera",1240.0
+DentalMonitoring,"MedTech, AI model","Align Technology, Straumann Group, Grin",1200.0
+Ada Support,"Marketing, Natural Language Processing, Retail & E-commerce, Sales","Decagon, Sierra, HubSpot, Zendesk, alesforce (Einstein Service Agent)",1200.0
+Jasper,"Computer Vision, Generative Media, Media & Entertainment","PhotoRoom, Copy.ai, Writesonic, Copysmith, HubSpot AI, Salesforce(Einstein), OpenAI, Anthropic",1200.0
+Viz.ai,"MedTech, Computer Vision","Aidoc, Qure.ai, HeartFlow, RapidAI",1200.0
+Sivers Semiconductors,"Semiconductors, Hardware, Infrastructure","Lumentum, Coherent, MACOM Technology Solutions",1170.0
+Replit,Developer Tools,"GitHub( Copilot), Anysphere(Cursor), Cognition AI ( Devin)",1160.0
+Skyryse,"Aerospace, Automation, Hardware","Garmin, Reliable Robotics, Merlin, Honeywell Aerospace",1150.0
+Sana,"HRM, Workflow & Productivity","Glean, Microsoft (Copilot), Salesforce (Agentforce)",1100.0
+CommerceIQ,"AI model, Retail & E-commerce","Profitero, Flywheel Digital, Pacvue, Helium 10, Perpetua",1100.0
+Sisense,"Data, SaaS","Looker, ThoughtSpot, GoodData, AWS QuickSight, Domo",1100.0
+WhiteFiber,Cloud Provider,"CoreWeave, Lambda Labs, Voltage Park, IREN Cloud, Equinix DataBank, Google Cloud, Microsoft Azure, AWS(AWS)",1060.0
+IQE,Semiconductors,"AXT, Sumitomo Electric",1010.0
+X-FAB,Semiconductors,"GlobalFoundries, Tower Semiconductor, UMC",1010.0
+01.AI,AI model,"Moonshot AI, Z.AI, MiniMax, Baichuan Intelligence, StepFun, DeepSeek, Alibaba Cloud, Tencent, Llama, MistralAI",1000.0
 H Company,"AI model, Agentic","Anthropic, Open1I, UiPath, Mistral AI",1000.0
-Owkin,"AI model, Health & Social Care","Isomorphic Labs, Exscientia, Recursion Pharmaceuticals, Insilico Medicine, Schrödinger, Iktos, Aqemia, BioMap, Tempus, Paige AI, Tribun Health",1000.0
-Shift Technology,"Financial Services, Legal tech","Guidewire, Duck Creek, Descartes Underwriting, Friss, Akur8",1000.0
+Owkin,"AI model, HealthTech","Isomorphic Labs, Exscientia, Recursion Pharmaceuticals, Insilico Medicine, Schrödinger, Iktos, Aqemia, BioMap, Tempus, Paige AI, Tribun Health",1000.0
+Shift Technology,"Financial Services, LegalTech, Agentic","Guidewire, Duck Creek, Descartes Underwriting, Friss, Akur8",1000.0
 4Paradigm,"AI model, Professional Services","DataRobot, H2O.AI, Dataiky, Baidu, Alibaba Cloud, Tencent Cloud",1000.0
-Stability AI,"AI model, Biotech, Image generation","Midjourney, BlackForest Labs, OpenAI",1000.0
-Franka Emika,"Manufacturing & Operations, Robotics","Agile Robots, KUKA, Kinova, Universal Robots, Doosan Robotics, Fanuc",1000.0
+Stability AI,"AI model, Biotech, Computer Vision, Generative Media","Midjourney, BlackForest Labs, OpenAI",1000.0
+Agile Robots,"AI model, Robotics","ABB, KUKA, FANUC, Universal Robot, Flexiv Robotics, Figure AI, Tesla (Optimus), 1X Technologies(OpenAI)",1000.0
+Franka Emika,"Industrial & Manufacturing, Operations, Robotics","Agile Robots, KUKA, Kinova, Universal Robots, Doosan Robotics, FANUC",1000.0
 Dash0,AI model,"Datadog (Bits AI), New Relic, Dynatrace, Middleware (AI Agent), Better Stack, Resolve AI, incident.io",1000.0
+ChapsVision,"AI model, Aerospace, Professional Services, Public Sector","Palantir, Splunk, Snowflake, Azure, Google Cloud, Thales, Atheos",1000.0
+Mixpanel,"Marketing, Sales",ContentSquare,1000.0
+Genki Robotics,Robotics,"Tesla(Optimus), Figure AI",1000.0
+Cera Care,HealthTech,"Home Instead, Care UK, Honor, Birdie",1000.0
+Reliable Robotics,"Aerospace, Automation, Defence","Merlin, Skyryse, Near Earth Autonomy",1000.0
+Pyramid Analytics,"Data, SaaS","ThoughtSpot, Power BI, Tableau, Qlik, Domo",1000.0
+K Health,"HealthTech, AI model","Teladoc Health, Ada Health, Babylon Health, Hippocratic AI",900.0
+Playtika,Gaming,"Scopely, Moon Active, Aristocrat, Zynga",860.0
+Everplay Group,Gaming,"Devolver Digital, Paradox Interactive, Pullup Entertainment, Embracer Group",850.0
+insitro,"Biotech, AI model","Recursion, Exscientia, BenevolentAI, Generate Biomedicines",800.0
+FLYR,"Aerospace, SaaS, AI model, Sales","Fetcherr, PROS, Sabre, Amadeus",800.0
+Merlin Labs,"Aerospace, Automation, Defence, AI model","Reliable Robotics, Shield AI, Skyryse, Near Earth Autonomy",800.0
+Ubisoft,Gaming,"Electronic Arts, Take-Two Interactive, Activision Blizzard, Embracer Group",800.0
 Glean,,"Guru, Amazon(Kendra), Coveo, Sinequa, Slack AI, Google(Gemini)",770.0
-PolyAI,"AI model, Sales & Marketing, Voice","Bland AI, Vapi, Retell AI, Parloa, IBM(watsonx), Google Cloud",750.0
-Run:ai,AI tools,"dstack, ClearML, SkyPilot, Kubeflow.",700.0
+Nachi-Fujikoshi,"Robotics, Industrial & Manufacturing","Kawasaki, FANUC, Yaskawa, DAIHEN",764.29
+PolyAI,"AI model, Marketing, Sales, Voice & Audio AI","Bland AI, Vapi, Retell AI, Parloa, IBM(watsonx), Google Cloud",750.0
+PathAI,"MedTech, Computer Vision","Paige AI, Ibex Medical Analytics, Aignostics, Roche",750.0
+Pinecone,"Inference & Model Serving, RAG","Qdrant, Weaviate, Milvus, PostgresSQL",750.0
+Kakao Games,Gaming,"Nexon, Netmarble, NCSoft, Krafton",750.0
+ODDITY Tech,"AI model, HealthTech, Cosmetics","e.l.f. Beauty (ELF), The Honest Company, Coty (COTY), The Estée Lauder Companies (EL)",740.0
+Basler,Computer Vision,Cognex,730.0
+Cleerly,"MedTech, Computer Vision","HeartFlow, Elucid, Ultromics, CorVista Health",729.0
+Similarweb,"Data, Marketing, Sales",Semrush,715.0
+Shibaura Machine,"Robotics, Industrial & Manufacturing","Epson, Yamaha, Yushin, Sepro",706.97
+Run:ai,AI model,"dstack, ClearML, SkyPilot, Kubeflow.",700.0
 Graphcore,ICT,"Nvidia, Google Cloud, AWS, Meta, Groq, Cerebras, Tenstorrent",682.0
-RobCo GmbH,"ICT, Manufacturing & Operations","NEURA Robotics, Orangewood Labs , Sereact, Augmentus, Universal Robots, Franka Robotics, Agile Robots",500.0
-PhotoRoom,"Media & Entertainment, Image generation","Pixelcut, Playyy, WizStudio, Jasper, Flair.ai, Pebblely, Canva, Adobe, Firefly",500.0
+Udemy,"Education, SaaS, Workflow & Productivity, Developer Tools, Professional Services","Coursera, edX, LinkedIn Learning, Skillshare, Pluralsight",670.0
+Milvus,"Infrastructure, Data","Qdrant, Weaviate, Pinecone, ChromaDB, LanceDB",650.0
+Synchron,"MedTech, Hardware","Neuralink, Precision Neuroscience, Paradromics, Blackrock Neurotech",600.0
+Robostar,"Robotics, Industrial & Manufacturing","Hyundai Robotics, Samsung-affiliated automation, SIASUN, Epson",565.86
+General Counsel AI,"AI model, LegalTech","Harvey AI, Ivo, Spellbook, Robin AI, Thomson Reuters (Cocounsel)",555.0
+Encord,"AI model, Data, Computer Vision","Labelbox, Scale AI, SuperAnnotate",550.0
+Talkspace,"HealthTech, SaaS","Spring Health, Lyra Health, Woebot Health",520.0
+RobCo GmbH,"Industrial & Manufacturing, Operations, Developer Tools","Neura Robotics, Orangewood Labs, Sereact, Augmentus, Universal Robots, Franka Robotics, Agile Robots",500.0
+PhotoRoom,"Computer Vision, Generative Media, Media & Entertainment","Pixelcut, Playyy, WizStudio, Jasper, Flair.ai, Pebblely, Canva, Adobe, Firefly",500.0
 Luminance,,"Harvey AI, Noxtua, Jus Mundi, Lawx",500.0
+Akur8,Financial Services,"Earnix, Quantee, Lumnion, Guidewire Software, Verisk Analytics, Duck Creek Technologies, Addactis",500.0
+Suki AI,"HealthTech, AI model, Voice & Audio AI","Abridge, Ambience Healthcare, Nabla, Microsoft",500.0
+Precision Neuroscience,"MedTech, Hardware","Neuralink, Synchron, Blackrock Neurotech, Paradromics, Inbrain Neuroelectronics",500.0
+Science Corporation,"MedTech, Hardware, Biotech","Neuralink, Second Sight Medical Products, CorTec",500.0
+JAKA Robotics,"Robotics, Industrial & Manufacturing","Aubo, Universal Robots, Techman",500.0
+micro1,"Data, SaaS","Surge AI, Handshake AI, Scale AI, iMerit",500.0
+Lunit,"MedTech, Computer Vision","Aidoc, Qure.ai, HeartFlow, Harrison.ai",496.0
+Heidi Health,"HealthTech, AI model","Abridge, Nabla, Suki AI, Ambience Healthcare, Doctolib",465.0
+Dedrone,"Drone & UAV, Operations, Public Sector, IT & Security",Alpine Eagle,461.0
+Serve Robotics,"Robotics, Mobility & Transport","Starship Technologies, Cartken, Kiwibot , Xiaomanlv(alibaba)",450.0
+Click Therapeutics,"HealthTech, SaaS, Biotech","Akili Interactive, Big Health, Woebot Health",450.0
 Cradle,Biotech,"EvolutionaryScale, Generate Biomedicines, Nimbus Therapeutics, DeepMind(Alphafold)",420.0
-Kandou AI,"Hardware, Chip","Astera Labs, Broadcom,  Marvell Technology, Alphawave Semi , Rambus",400.0
-Dust,"Health & Social Care, Agentic","Glean, Twin, Manus, Metaflow AI",300.0
-Indium,Data,"Happiest Minds Technologies , Persistent Systems , LatentView Analytics , Coforge, Fractal Analytics, Cognizant , Infosys Accenture",300.0
-Corti,"Health & Social Care, AI model","Microsoft(DAX), AWS(AWS HealthScribe), Huma, MedeAnalytics, Suki AI, Nabla",300.0
-Kyutai,"AI model, Voice","Lalal.ai, Audimee, Ace Studio, Controlla.xyz, Lalals.com",300.0
-LightOn,AI model,"Yseop, Mistral AI, Dust, Pryon",288.0
-Appen,ICT,"Scale AI, Labelbox, Snorkel AI, Dataloop, Centaur Labs, Isahit",263.0
-Gleamer,"AI model, Health & Social Care","Aidoc, RapidAI, Rad AI, Annalise.ai",230.0
-4.screen,"Transport & Mobility, Media & Entertainment","Telenav, Cerence, Connected Travel, Here technologies, Google( Android Auto), Apple(carply)",150.0
-Prophesee,"Computer Vision, AI model, Robotics","Samsung Electronics, OmniVision Technologies, Sony, iniVation(Suisse), Oculi, Insightness, Cognex, Keyence, SICK AG",130.0
-Comand AI,"AI model, Aerospace & Defence","Anduril Industries, Palantir, Thales, Airbus (Defence and Space)",124.0
-Yseop,"AI model, Health & Social Care","Wisedocs, Pryon, LightOn, grandes CRO (Clinical Research Organizations), Cognizant",120.0
-Nabla,"AI model, Health & Social Care","Abridge, Microsoft(Nuance/DAX Epic) & Oracle (Oracle Health)",120.0
-AMC Robotics Corporation,Robotics,"Boston Dynamics, Unitree Robotics, Symbotic",110.0
-Quantum Diamonds,"R&D, Quantic","KLA Corporation, Applied Materials, ASML, Quantum Design, NVision Imaging",104.0
-Multiverse Computing,Quantic,"SandboxAQ, Zapata Computing, QC Ware, Neural Magic, Deci AI, Pasqal, IQM",100.0
-Volta medical,"AI model, Health & Social Care, Cardio","Biosense Webster, Johnson & Johnson, Medtronic, Abbott",90.0
-OLLAMA,"AI model, Inference","VLLM, Llama.ccp, LM studio, LangChain, LLAMAIndex, Huggingface(Transformers)",88.0
-Paige AI,"Biotech, Health & Social Care, Oncology","PathAI, Ibex Medical Analytics, Proscia",81.0
-Arago,"Hardware, Photonic","Lightmatter, Luminous Computing, Rain AI, Groq, Nvidia, AMD",70.0
-Bodyguard.ai,"IT & Security, Cyber","Tisane Labs, Besedo, Two Hat (Microsoft), OpenAI Moderation API",55.0
-Art Recognition,"IT & Security, Art","Startbahn, Verisart, InsightART., Hephaestus Analytical",50.0
-DarwinAI,"Manufacturing & Operations, ICT","Landing AI, Edge Impulse, Instrumental, Neural Magic, Deci AI",50.0
-Ubble,"AI model, IDV","Yoti, Onfido, Veriff, IDnow",40.0
-Oriole Networks,"Hardware, Photonic","Cisco, Nvidia, Ciena",35.0
+Kandou AI,Hardware,"Astera Labs, Broadcom, Marvell Technology, Alphawave Semi, Rambus",400.0
+Kandou,Semiconductors,"Astera Labs, Eliyan, Credo Technology Group, Ayar Labs, Salience Labs, Broadcom, Nvidia",400.0
+OLLAMA,"AI model, Inference & Model Serving","VLLM, Llama.ccp, LM studio, LangChain, LLAMAIndex, Huggingface(Transformers)",400.0
+Forward,HealthTech,"One Medical, Carbon Health, Teladoc Health, Included Health",400.0
+Yitu Technology,"AI model, Computer Vision, MedTech, Public Sector, Semiconductors","SenseTime, Megvii, CloudWalk, Hikvision, Dahua, Infervision, Deepwise, United Imaging Intelligence",400.0
+Big Health,"HealthTech, SaaS","Click Therapeutics, Akili Interactive, Woebot Health",400.0
+Regard,"HealthTech, Document AI","Pieces, Solventum, Abridge, Epic Systems",350.0
+Rokid,"Spatial Computing, Voice & Audio AI, Hardware, AI model, Computer Vision","Xreal, RayNeo (TCL), INMO, Meta, Vuzix, Even Realities",350.0
+Blackrock Neurotech,"MedTech, Hardware","Neuralink, Paradromics, Precision Neuroscience, Ripple Neuro",350.0
+Hailo,"Hardware, Semiconductors, Infrastructure",Teraki,340.0
+Aubo Robotics,"Robotics, Industrial & Manufacturing","Universal Robots, JAKA, Dobot",320.0
+BigHat Biosciences,"Biotech, R&D","Silica Corpora, insitro, Antiverse, ProteinQure, Xaira Therapeutics, Manifold Bio, Phenomic AI, Chai Discovery",304.0
+Musixmatch,"Media & Entertainment, Generative Media","Genius, AZLyrics, MetroLyrics",300.0
+Dust,"Agentic, HealthTech","Glean, TWIN, Manus, Metaflow AI",300.0
+Indium,"Data, Agentic","Happiest Minds Technologies, Persistent Systems, LatentView Analytics, Coforge, Fractal Analytics, Cognizant, Infosys Accenture",300.0
+Kyutai,"AI model, Voice & Audio AI","Lalal.ai, Audimee, Ace Studio, Controlla.xyz, Lalals.com",300.0
+Huma,"HealthTech, AI model","Teladoc Health, Current Health, Biofourmis",300.0
+ZeroNorth,"Logistics & Supply Chain, Mobility & Transport, Naval, Meteo","Nautilus Labs, DeepSea Technologies, Bearing AI, StormGeo, Weathernews Inc.",300.0
+Unisound,"Voice & Audio AI, AI model, Natural Language Processing, HealthTech, Semiconductors","iFlytek, AISpeech, Baidu, Alibaba (DAMO Academy), Tencent, Mobvoi",300.0
+Air Space Intelligence,"Aerospace, AI model, Operations, Defence","OpenAirlines, Jeppesen ForeFlight, Lufthansa Systems",300.0
+Kernel,"MedTech, Hardware","Emotiv, Bitbrain, OpenBCI",300.0
+Amboss,"Education, HealthTech, MedTech, SaaS, Workflow & Productivity","Osmosis, Picmonic, Lecturio, OnlineMedEd, UWorld",292.0
+LinkedIn Learning,Education,"Coursera, Udemy, Pluralsight, Skillshare, edX, MasterClass, Udacity",289.0
+LightOn,"AI model, R&D","Yseop, Mistral AI, Dust, Pryon",288.0
+Corti,"AI model, HealthTech","Microsoft(DAX), AWS(HealthScribe), Huma, MedeAnalytics, Suki AI, Nabla",280.0
+NeuroPace,"MedTech, Hardware","Medtronic, LivaNova",280.0
+Appen,AI model,"Scale AI, Labelbox, Snorkel AI, DataLoop, Centaur Labs, Isahit",263.0
+Riiid,"Education, Natural Language Processing, SaaS, Workflow & Productivity","Duolingo, Knewton, GoStudent, Century Tech, Carnegie Learning",256.0
+Basecamp Research,"AI model, Data, Biotech","Arbor Biotechnologies, Deep Genomics, Protai Bio, Isomorphic Labs",250.0
+AISpeech,"Voice & Audio AI, Natural Language Processing, AI model, Customer Experience, Semiconductors","iFlytek, Unisound, Baidu, Cerence, Mobvoi",250.0
+Paradromics,"MedTech, Hardware","Neuralink, Blackrock Neurotech, Precision Neuroscience, Synchron",250.0
+Woebot Health,"HealthTech, Natural Language Processing, SaaS","Wysa, Limbic, Talkspace, Headspace",250.0
+Aitia,"HealthTech, Biotech, Digital Twins","Recursion Pharmaceuticals, Insilico Medicine, Owkin",250.0
+Annalise.ai,"AI model, HealthTech",Gleamer,240.0
+Harrison.ai,MedTech,"Page.AI, Radnet, DeepHealth, Tempus",240.0
+Pluralsight,"Education, Developer Tools, SaaS, Workflow & Productivity","Udemy, Coursera, O'Reilly Media, LinkedIn Learning, Codecademy, Cloud Academy",235.0
+Riber,"Semiconductors, Industrial & Manufacturing",Veeco,233.0
+Gleamer,"AI model, HealthTech","Aidoc, RapidAI, Rad AI, Annalise.ai",230.0
+Smartly.io,"Communication, Advertising, Marketing, Data, AI Automation","VidMob, CreativeX, Anyword",229.0
+Daedalean,"Aerospace, Computer Vision, Defence","Merlin, Reliable Robotics, Beacon AI",225.0
+AirOps,"Marketing, SaaS","Scrunch AI, Profound",225.0
+ClassDojo,"Education, SaaS, Workflow & Productivity","Remind, Seesaw, Brightwheel, ClassTag, Bloomz, Classcraft",221.0
+"QumulusAI, Inc.","AI model, Cloud Provider","CoreWeave, Lambda Labs, Crusoe Energy, Akash Networ, Together AI",220.0
+Peec AI,"Marketing, Sales","Profound, AthenaHQ, BrandRank.AI, Bluefish AI, Scrunch AI",220.0
+Beacon Biosignals,"HealthTech, SaaS, AI model","Cumulus Neuroscience, Rune Labs, Linus Health",220.0
+Conductor,"Marketing, SaaS","BrightEdge, seoClarity, Semrush",210.0
+Holmusk,"HealthTech, Data, SaaS","Beacon Biosignals, Rune Labs, Tempus AI",210.0
+Stillfront Group,Gaming,"Playtika, Embracer Group, Modern Times Group, Paradox Interactive",207.0
+Heyjobs,"Marketing, Sales","Adway, Join, Gaia, Indeed, ZenJob, Stepstone, Personio, Zoho recruit, Paylocity",200.0
+Diabeloop,"MedTech, AI model","Medtronic, Tandem Diabetes Care, Insulet",200.0
+Incorta,"Data, SaaS","SAP Analytics Cloud, Oracle Analytics, Qlik, Board International",195.0
+Labelbox,"AI model, Data","Scale AI, Encord, SuperAnnotate, Snorkel AI",189.0
+Seesaw,"Education, Media & Entertainment, Generative Media, Workflow & Productivity, SaaS","ClassDojo, Google Classroom, Brightwheel, Toddle, Remind",188.0
+BigCommerce,"Professional Services, Retail & E-commerce","Lightspeed, Shopify",184.0
+Inbrain Neuroelectronics,"MedTech, Hardware","Precision Neuroscience, Blackrock Neurotech, Neuralink",180.0
+Eleos Health,"HealthTech, Natural Language Processing, SaaS","Limbic, Wysa, Talkspace",180.0
+Hex,"Data, SaaS","Mode Analytics, Deepnote, Sigma Computing, Observable",177.0
+Delair,"Drone & UAV, Defence","Harmattan AI, Quantum Systems, Drone Volt, Parrot, Anduril, AeroVironment, DJI Enterprise, Wingtra",175.0
+Jellysmack,"Communication, Advertising, Marketing, Generative Media, AI Optimization","VidMob, Lumen5, Reface",175.0
+Domo,"Data, SaaS","Tableau, Power BI, Qlik, Sisense, Grow.com",167.0
+Shutterstock,"Media & Entertainment, Data","Getty Images, Adobe Stock",156.3
+Profound,Marketing,"AthenaHQ, Peec AI, Scrunch AI, Evertune, Brandlight",155.0
+Fetcherr,"Aerospace, AI model, Sales, SaaS","FLYR, PROS, Sabre, Amadeus",152.7
+CYANITE,Media & Entertainment,"AudioShake, Audioburst, Harmix, Soundcharts",151.0
+Almawave,"AI model, Sovereign","Nuance Communications (Microsoft), Alvaria, LumenVox, ChapsVision, Mistral AI, Bip, Sistemi Informativi (I",150.0
+4.screen,"Media & Entertainment, Mobility & Transport","Telenav, Cerence, Connected Travel, Here technologies, Google( Android Auto), Apple(carply)",150.0
+Linus Health,"HealthTech, SaaS","Cognetivity Neurosciences, ViewMind, Cumulus Neuroscience",150.0
+Janome,"Robotics, Industrial & Manufacturing","IAI, Epson, Yamaha, DENSO WAVE",146.9
+Preset,"Data, SaaS, Developer Tools","Metabase, Redash, Looker Studio, Hex",144.0
+Skillshare,"Education, Generative Media, SaaS, Workflow & Productivity, Media & Entertainment","MasterClass, Udemy, Coursera, CreativeLive, Domestika, LinkedIn Learning",143.0
+Better Stack,"AI model, Operations","Dash0, Datadog, New Relic, Dynatrace, Splunk, Axiom, Graylog, grafana Labs, Coralogix",140.0
+Rune Labs,"HealthTech, SaaS","Beacon Biosignals, Alto Neuroscience, Medtronic",140.0
+VidMob,"Advertising, Marketing, Data, Communication, AI Analytics","CreativeX, Smartly.io, Anyword",133.0
+Prophesee,"AI model, Computer Vision, Robotics","Samsung Electronics, OmniVision Technologies, Sony, iniVation(Suisse), Oculi, Insightness, Cognex, Keyence, SICK AG",130.0
+QEVLAR AI,"Aerospace, IT & Security, Public Sector","Torq, Tines, Swimlane, Hadian.io, Cyware, 7AI",130.0
+Comand AI,"AI model, Aerospace, Defence","Anduril Industries, Palantir, Thales, Airbus (Defence and Space)",124.0
+Explosion,"Natural Language Processing, AI model","Hugging Face, Replicate, Labelbox, Scale AI, Snorkel AI",120.0
+Yseop,"AI model, HealthTech","Wisedocs, Pryon, LightOn, grandes CRO (Clinical Research Organizations), Cognizant",120.0
+Nabla,"HealthTech, AI model","Abridge, Ambience Healthcare, Microsoft, Suki AI, Heidi Health",120.0
+Doctrine,LegalTech,"LexisNexis, Dalloz (Lefebvre Sarrut), Lamy Liaisons, Lextenso, Sinequa (Chapsvision)",120.0
+Alto Neuroscience,"Biotech, HealthTech, AI model","BioXcel Therapeutics, Cumulus Neuroscience, Beacon Biosignals",120.0
+Wysa,"HealthTech, Natural Language Processing, SaaS","Woebot Health, Limbic, Big Health, Spring Health",120.0
+Protege,"Data, SaaS","Defined.ai, Troveo, Wirestock, Scale AI",120.0
+Kyligence,"Data, SaaS","Apache Kylin, Kyvos Insights, AtScale",118.0
+GumGum,"Advertising, Marketing, Communication, Computer Vision, AI Contextual","Quantcast, Adthena",117.0
+GoodData,"Data, SaaS","Sisense, Yellowfin, Logi Analytics, Cumul.io",117.0
+Blaize,"Hardware, Semiconductors, Computer Vision, Mobility & Transport",Teraki,112.0
+AMC Robotics Corporation,"Robotics, Automation","Boston Dynamics, Unitree Robotics, Symbotic",110.0
+XXII,"Computer Vision, IT & Security","Veesion, Wintics, BriefCam, ChapsVision",110.0
+Kintsugi,"HealthTech, Voice & Audio AI, SaaS","Sonde Health, Ellipsis Health, Canary Speech",110.0
+Quantum Diamonds,R&D,"KLA Corporation, Applied Materials, ASML, Quantum Design, NVision Imaging",104.0
+Multiverse Computing,R&D,"SandboxAQ, Zapata Computing, QC Ware, Neural Magic, Deci AI, Pasqal, IQM",100.0
+NABOO,"Media & Entertainment, Retail & E-commerce","Cvent, NextRetreat, Brex, Ramp, Zaggle",100.0
+ALTA ARES,"Aerospace, Defence","Anduril Industries, Elsing",100.0
+Centaur Labs,Data,"Appen, Scale AI, Labelbox, iMerit",100.0
+Devolver Digital,Gaming,"Annapurna Interactive, Everplay/Team17, Raw Fury, Humble Games",100.0
+AtScale,"Data, SaaS","dbt Semantic Layer, Cube.dev, Looker",95.0
+Volta medical,"AI model, HealthTech","Biosense Webster, Johnson & Johnson, Medtronic, Abbott",90.0
+Ellipsis Health,"HealthTech, Voice & Audio AI","Kintsugi, Sonde Health, Canary Speech",90.0
+Brainomix,"HealthTech, Computer Vision, SaaS","RapidAI, Viz.ai, Aidoc",90.0
+Flitto,"Data, Professional Services","Appen, Defined.ai, LXT, Crowdworks",90.0
+Brightwheel,"Education, SaaS, Workflow & Productivity","Procare Solutions, ClassDojo, Seesaw, HiMama, Tadpoles, SmartCare",88.8
+Qdrant,"Data, RAG","Pinecone, Weaviate, Milvus, Chroma, PostgreSQL, Redis, OpenSearch, Elasticsearch",88.0
+Pyka,"Aerospace, Automation, Agriculture & Forestry, Drone & UAV","Near Earth Autonomy, Elroy Air, Hylio",88.0
+Sama,"AI model, Data","Scale AI, iMerit, CloudFactory, Appen, TELUS Digital",84.8
+Botify,"Marketing, SaaS","BrightEdge, Conductor, seoClarity, Semrush",83.0
+Paige AI,"Biotech, HealthTech","PathAI, Ibex Medical Analytics, Proscia",81.0
+edX,"Education, Workflow & Productivity, SaaS, Professional Services","Coursera, Udemy, Pluralsight, Skillshare, LinkedIn Learning, FutureLearn",80.0
+Memora Health,HealthTech,"Luma Health, Wellframe, Twistle, Commure",80.0
+Emotiv,"MedTech, Hardware, SaaS","Bitbrain, Neurable, Kernel",80.0
+Cumulus Neuroscience,"HealthTech, MedTech","Beacon Biosignals, Linus Health, Cognetivity Neurosciences",80.0
+Canary Speech,"HealthTech, Voice & Audio AI, SaaS","Kintsugi, Sonde Health, Ellipsis Health",80.0
+Odysight.ai,"AI model, Industrial & Manufacturing, Operations, Aerospace","GPMS International, Safran, GE Aerospace",78.85
+Defined.ai,"Data, SaaS","Appen, Protege, LXT, Toloka, Scale AI",78.6
+CloudFactory,"AI model, Data","Sama, iMerit, Scale AI, Appen, Labelbox",78.0
+Neurable,"Hardware, HealthTech","Emotiv, Bitbrain, Kernel",75.0
+Pullup Entertainment,Gaming,"Nacon, Paradox Interactive, Embracer Group, Everplay/Team17",73.0
+Toloka,"Data, Professional Services","Scale AI, Surge AI, Mercor, Appen, Prolific",72.0
+Arago,Hardware,"Lightmatter, Luminous Computing, Rain AI, Groq, Nvidia, AMD",70.0
+Limbic,"HealthTech, Natural Language Processing, SaaS","Woebot Health, Wysa, Eleos Health",70.0
+SuperAnnotate,"AI model, Data","Labelbox, Encord, V7, Kili Technology, Scale AI",67.0
+Deepen AI,"Mobility & Transport, Spatial Computing",Teraki,66.0
+Persado,"Marketing, Advertising, Natural Language Processing, Communication, AI Optimization","Anyword, Jasper",66.0
+ViewMind,"HealthTech, Computer Vision, SaaS","Cognetivity Neurosciences, Linus Health, Beacon Biosignals",65.0
+Bluefish AI,"Marketing, SaaS","Peec AI, Profound, Scrunch AI",65.0
+Unstructured,"Data, SaaS","LLAMAIndex, Reducto, cloud document-AI services",65.0
+AutogenAI,"LegalTech, Professional Services","Brainial, Loopio, Responsive, PandaDoc, Skyselect",63.0
+MagicSchool AI,"Education, Generative Media, Natural Language Processing, SaaS, Workflow & Productivity","Brisk Teaching, Diffit, Playlab, Eduaide.ai, Khanmigo",63.0
+BrightEdge,"Marketing, SaaS","Conductor, seoClarity, Semrush",62.0
+Remind,"Education, SaaS, Workflow & Productivity, Developer Tools","ClassDojo, Seesaw, TalkingPoints, Sdui, Brightwheel",60.498
+Cognixion,"MedTech, Hardware, Spatial Computing","Synchron, Neuralink, Neurable",60.0
+Sonde Health,"HealthTech, Voice & Audio AI, SaaS","Kintsugi, Ellipsis Health, Canary Speech",60.0
+Centific,"Data, Professional Services","Scale AI, TELUS Digital, Appen, Innodata, Turing",60.0
+DatologyAI,"Data, SaaS","Voxel51, Scale AI, Snorkel AI, in-house curation at AI labs",57.5
+Bodyguard.ai,IT & Security,"Tisane Labs, Besedo, Two Hat (Microsoft), OpenAI Moderation API",55.0
+OpenAirlines,"Aerospace, Sustainability, Data, SaaS","Air Space Intelligence, StorkJet, Jeppesen ForeFlight, SITA",53.0
+Art Recognition,"IT & Security, AI model","Startbahn, Verisart, InsightART., Hephaestus Analytical",50.0
+Baobab,Financial Services,"Eye Security, Stoïk, Envelop Risk, Coalition",50.0
+Flank,LegalTech,"Harvey AI, Luminence, HAIKU, Robin AI",50.0
+DarwinAI,"Industrial & Manufacturing, Operations","Landing AI, Edge Impulse, Instrumental, Neural Magic, Deci AI",50.0
+Lecturio,"Education, HealthTech, MedTech","Amboss, Osmosis, Sketchy, Picmonic, OnlineMedEd, UWorld, ATI Testing",45.0
+Phocas Software,"Data, SaaS","Domo, Board International, Yellowfin, Sage Intacct Analytics",45.0
+Akili Interactive,"HealthTech, Gaming","Click Therapeutics, Big Health, Woebot Health",45.0
+Cambridge Cognition,"HealthTech, SaaS","Cognetivity Neurosciences, Linus Health, Cumulus Neuroscience",45.0
+Voxel51,"Data, SaaS","Encord, Labelbox, DatologyAI, Superb AI",45.0
+Superb AI,"Data, SaaS","Encord, V7, SuperAnnotate, Labelbox, Crowdworks",43.0
+Metabase,"Data, SaaS, Developer Tools","Preset, Redash, Looker Studio",42.5
+LINKUP,"AI model, Data, Search","Tavily, Exa, Brave Search API, Firecrawl (par Mendable), Jina AI (Reader API), Crawl4AI, OpenAI (SearchGPT) & Google (AI Overviews), Perplexity AI",42.0
+V7,AI model,"Encord, Labelbox, SuperAnnotate, Superb AI, Kili Technology",40.0
+Ubble,AI model,"Yoti, Onfido, Veriff, IDnow",40.0
+Bitbrain,"MedTech, Hardware","Emotiv, Neurable, Kernel",40.0
+Oriole Networks,Hardware,"Cisco, Nvidia, Ciena",35.0
+Cognetivity Neurosciences,"HealthTech, SaaS","Linus Health, ViewMind, Cumulus Neuroscience",35.0
+Brandlight,"Marketing, SaaS","Bera AI, Profound, Evertune",35.0
+Prolific,"Data, Professional Services","Surge AI, Toloka, Mercor, Amazon Mechanical Turk, Rapidata",33.3
+QC Ware,Quantic,Multiverse Computing,33.0
+Kili Technology,AI model,"Labelbox, SuperAnnotate, V7, Encord, HumanSignal",32.0
+Hedra,"Communication, Advertising, Marketing, Computer Vision, Generative Media","RunwayML, Synthesia, Pika Labs, Reface, Tavus",32.0
+Anyword,"Communication, Advertising, Marketing, Natural Language Processing, AI Optimization","Persado, Jasper, Copy.ai",32.0
 Colossyan,,"Synthesia, HeyGen, DeepBrain AI, Runway",30.0
-Doubleword,"AI model, Inference","Baseten Technologies, Fireworks AI, Liquid AI, Scale AI, Comet",27.0
+Human signal,Data,"Labelbox, SuperAnnotate, Kili Technology, Datasaur, Encord",30.0
+Siege Media,"Marketing, Professional Services","iPullRank, Animalz, Grow and Convert, MADX Digital",30.0
+Doubleword,"AI model, Inference & Model Serving","Baseten Technologies, Fireworks AI, Liquid AI, Scale AI, Comet",27.0
+Assaia,"Aerospace, Computer Vision, SaaS, Operations","SITA, ADB SAFEGATE, Searidge Technologies",26.6
+Grow.com,"Data, SaaS","Databox, Klipfolio, Domo, Zoho Analytics",26.0
+Wirestock,"Data, SaaS","Troveo, Protege, Shutterstock, Defined.ai",26.0
+Qblox,Quantic,"Quantum Machines, Zurich Instruments, Keysight Technologies",26.0
+OnlineMedEd,"Education, HealthTech, MedTech, Workflow & Productivity, SaaS","Amboss, Osmosis, Sketchy, Picmonic, UWorld",25.6
+Gizmo,"Education, Generative Media, Natural Language Processing, SaaS, Workflow & Productivity","Quizlet, Anki, StudySmarter, RemNote, Voovo",25.5
+CreativeX,"Advertising, Marketing, Data, AI Analytics, Communication","VidMob, Smartly.io",25.0
+Deccan AI,"Data, SaaS","Mercor, Turing, Surge AI, micro1, Datacurve",25.0
+iMerit,Data,Scale AI,23.5
+Acorai,"HealthTech, R&D","Endotronix, Vectorious Medical Technologies, HemoTag, Implicity, Cardiosense",23.0
+ZAION,"Customer Experience, Sales","Eloquant (Harris), Calldesk, Leeto, Odigo, Diabolocom, Zendesk",23.0
+Scrunch AI,"Marketing, SaaS","AthenaHQ, Profound, Brandwatch",22.0
+Brisk Teaching,"Education, SaaS, Natural Language Processing, Generative Media, Workflow & Productivity","MagicSchool AI, Diffit, Eduaide.ai, Khanmigo, Playlab",21.9
+Motor Ai,Mobility & Transport,"Wayve, Mobileye, Cruise, Zoox",21.0
+Near Earth Autonomy,"Aerospace, Robotics, Automation, Defence","Shield AI, Merlin, Reliable Robotics",20.5
+Astrid Education,"Education, Voice & Audio AI, SaaS, Natural Language Processing, Workflow & Productivity","Duolingo, Buddy.ai, ELSA Speak, Busuu, and Novakid.",20.0
+Fabfilter,Voice & Audio AI,"Waves Audio, iZotope",20.0
+Copy.ai,"Natural Language Processing, Marketing, Advertising, Communication, AI Automation","Jasper, Anyword, Writer",20.0
+Beacon AI,"Aerospace, AI model, Defence, Agentic","Merlin, Daedalean, Honeywell Aerospace",20.0
+Evertune,"Marketing, SaaS","Profound, Peec AI, AthenaHQ",20.0
+Klipfolio,"Data, SaaS","Databox, Grow.com, Geckoboard, Google Looker Studio",19.4
 Zapia AI,AI model,"Luzia, Memorae AI, Notis, Poke, The Librarian",19.0
-Teraki,"Transport & Mobility, AV","Hailo, Blaize, Ambarella, Deepen AI, Scale AI, Numurus, Oxa, Applied Intuition",16.0
-BenevolentAI,"AI model, R&D, Biotech",Exscientia,13.0
-EbenBuild,Health & Social Care,"Dassault Systèmes(Projet Living Heart / Living Lung), InSilicoTrials, Virtonomy",12.0
-Alpine Eagle,"Manufacturing & Operations, Defence, Drone","Anduril Industries, Helsing AI, Epirus, D-Fend Solutions, Dedrone",11.0
-Altavo GmbH,"AI model, Computer Vision, Health & Social Care","Atos Medical, Lip Reading systems",10.0
+Donecle,"Mobility & Transport, Aerospace, Computer Vision, Robotics, Operations","Mainblades, Airbus, Voliro",18.7
+Crowdworks,"Data, Professional Services","Flitto, Superb AI, Selectstar, Appen",18.3
+Ambiance,"Advertising, Marketing, Generative Media, Computer Vision, Communication","VidMob, TVision, EDO, Innovid",18.0
+Datacurve,"Data, SaaS","Mercor, Turing, Surge AI, Scale AI, Deccan AI",17.7
+ePlane AI,"Aerospace, Logistics & Supply Chain, Natural Language Processing, SaaS","Skyselect, PartsBase",16.5
+Teraki,"Mobility & Transport, Spatial Computing","Hailo, Blaize, Ambarella, Deepen AI, Scale AI, Numurus, Oxa, Applied Intuition",16.0
+HAIKU,"LegalTech, AI model","Doctrine, Lefevbre Dalloz, LexisNexis, Lexbase, Ordalie, LegalProd IA, Jimini AI, Pappers Justice",16.0
+Augmentus,"Industrial & Manufacturing, Robotics",RobCo GmbH,16.0
+AdsGency,"Generative Media, Natural Language Processing, Advertising, Marketing, Communication","Jellysmack, Smartly.io, VidMob, CreativeX, Media.Monks, LTV.ai, Paramark, CreatorDB",14.996
+Toucan Toco,"Data, SaaS","Power BI, Qlik, Dataiku",13.6
+BenevolentAI,"AI model, Biotech, R&D",Exscientia,13.0
+Databox,"Data, SaaS, Marketing","Grow.com, Klipfolio, Geckoboard, AgencyAnalytics",13.0
+Diffbot,"Data, SaaS","Bright Data, Zyte, Firecrawl, Apify",13.0
+EbenBuild,HealthTech,"Dassault Systèmes(Projet Living Heart / Living Lung), InSilicoTrials, Virtonomy",12.0
+Alpine Eagle,"Aerospace, Drone & UAV, Industrial & Manufacturing, Operations, Public Sector","Anduril Industries, Helsing AI, Epirus, D-Fend Solutions, Dedrone",11.0
+Replika,"Media & Entertainment, Customer Experience","Nomi AI, Kindroid, Character.ai, Botify AI, Chai AI, Wysa / Woebot",11.0
+BrandRank.AI,"Marketing, SaaS",Profound,10.1
+Altavo GmbH,"AI model, Computer Vision, HealthTech, Voice & Audio AI","Atos Medical, Lip Reading systems",10.0
 Amberscript,AI model,"Happy Scribe, Sonix, Trint, tl;dv, Otter.ai, Transkriptor, GoTranscript",10.0
-Brainial,"Professional Services, Legal tech, tender","DeepJudge ,  Harvey, AutogenAI, Responsive , Loopio",10.0
-Quantistry,"R&D, AI model, Chemistry","PhaseCraft, SandboxAQ, Pasqal",10.0
-Ameba,Logistics,"Decagon AI & Sierra AI, Blue Yonder, Manhattan Associates, Sourceful, Zencargo",9.0
-20face,"Health & Social Care, IT & Security","brighter AI(Allemagne), BioID(Allemagne), iProov(Royaume-Uni), PrivateID(États-Unis), Oosto(anciennement AnyVision - Israël/USA), Incode Technologies(États-Unis), Thales Group(France), Cognitec Systems(Allemagne)",8.0
-Lawx,"Manufacturing & Operations, Professional Services, LawTech","Harvey AI, Noxtua, Datev, LexisNexis, Wolters Kluwer, Septeo, Luminance, Definely",7.5
-3ive AI,"ICT, Manufacturing & Operations, Transport & Mobility","Dassault Systèmes, Siemens Digital Industries Software, PTC, Simus Systems(Classmate CAD), CADENAS(PARTsolutions)",5.0
-Dexter,"Financial Services, AI model, Professional Services","Workato, Automation Anywhere, Coupa Software",5.0
-PharmAI,"Biotech, AI model","Isomorphic Labs(Royaume-Uni), Chai Discovery(États-Unis), Xaira Therapeutics(États-Unis)",5.0
-Accentize GmbH,"Manufacturing & Operations, R&D, ICT","iZotope, Goyo AI, Waves Audio, Adobe (Enhance Speech)",1.0
-AI Medical Technology,"AI model, Biotech, Oncology","Skin Analytics, DermaSensor, MetaOptima / DermEngine, Miiskin, SkinIO",1.0
-Captain AI,"Transport & Mobility, Marine","Orca AI , Captain's Eye, MindChip, Sea Machines Robotics",1.0
-HughGrants,"AI model, ICT","Grantify, Egrants, OpenGrants",1.0
+Brainial,"LegalTech, Professional Services","DeepJudge, Harvey, AutogenAI, Responsive, Loopio",10.0
+Quantistry,"AI model, R&D","PhaseCraft, SandboxAQ, Pasqal",10.0
+Yaak Technologies,"Mobility & Transport, R&D","Wayve, Oxa, Outrider, Waabi, Bruno, Insomnia, Hoppscotch",10.0
+ARMIS.tech,"Marketing, Retail & E-commerce, Sales","Bonial, Shopmium, Aristid, Google, Meta",10.0
+Craft AI,AI model,"Dataiku, LangChain, LLAMAIndex",10.0
+Ameba,"Logistics & Supply Chain, Workflow & Productivity","Decagon AI & Sierra AI, Blue Yonder, Manhattan Associates, Sourceful, Zencargo",9.0
+Nacon,"Gaming, Hardware","Pullup Entertainment, Embracer Group, Turtle Beach, PowerA/Logitech",9.0
+Rapidata,"Data, Professional Services","Prolific, Toloka, Surge AI, Scale AI",8.5
+Human Archive,"Data, SaaS","Build AI, Objectways, Encord, Scale AI",8.2
+20face,"HealthTech, IT & Security","brighter AI(Allemagne), BioID(Allemagne), iProov(Royaume-Uni), PrivateID(États-Unis), Oosto(anciennement AnyVision - Israël/USA), Incode Technologies(États-Unis), Thales Group(France), Cognitec Systems(Allemagne)",8.0
+Datasaur,"Data, SaaS","HumanSignal, Kili Technology, Labelbox, SuperAnnotate",7.9
+Lawx,"Industrial & Manufacturing, LegalTech, Operations, Professional Services, Document AI","Harvey AI, Noxtua, Datev, LexisNexis, Wolters Kluwer, Septeo, Luminance, Definely",7.5
+GPMS International,"Aerospace, Operations, AI model","Safran, GE Aerospace, Odysight.ai",7.3
+Picmonic,"Education, MedTech, HealthTech, SaaS, Workflow & Productivity","Osmosis, Amboss, Sketchy, Lecturio, UWorld, Anki",7.1
+Acaris,"HealthTech, AI model","Piavita, EquiTex, Nightwatch",7.0
+Osmosis,Education,"Amboss, Lecturio, Sketchy Medical, Picmonic, OnlineMedEd, BoardVitals",6.55
+3ive AI,"Industrial & Manufacturing, Mobility & Transport, Operations, AI model","Dassault Systèmes, Siemens Digital Industries Software, PTC, Simus Systems(Classmate CAD), CADENAS(PARTsolutions)",5.0
+abaut GmbH,"Construction, Industrial & Manufacturing, Operations, Real Estate & PropTech","OpenSpace.ai, CompanyCam, StructionSite, Caterpillar (Cat Minestar), Komatsu.",5.0
+Dexter,"AI model, Financial Services, Professional Services","Workato, Automation Anywhere, Coupa Software",5.0
+PharmAI,"AI model, Biotech","Isomorphic Labs(Royaume-Uni), Chai Discovery(États-Unis), Xaira Therapeutics(États-Unis)",5.0
+Beatoven.ai,"Media & Entertainment, Voice & Audio AI","Suno AI, Udio, Soundraw",5.0
+Besedo,"IT & Security, Content moderation",Bodyguard.ai,5.0
+GetMint,"Marketing, SaaS","Peec AI, Whiteship, AthenaHQ",5.0
+Troveo,"Data, SaaS","Protege, Wirestock, Defined.ai",4.5
+AICURA medical,"HealthTech, Biotech","Neko Health, numares AG, Incepto Medica",4.0
+AVES Reality,"Mobility & Transport, Digital Twins","Cognata, rFpro, Foretellix, Applied Intuition",4.0
+bao AI,"Marketing, Sales","Gong, Chorus.AI, Cognism, Refract, UiPath, Celonis",4.0
+ContractHero GmbH,LegalTech,Inhubber,4.0
+Tasq.ai,"Data, Professional Services","Toloka, Scale AI, Rapidata, Prolific",4.0
+Apify,"Data, SaaS","Bright Data, Zyte",3.5
+Ask Mona,"Media & Entertainment, Natural Language Processing","Histovery, Excurio",3.0
+BetterBot,"HealthTech, Natural Language Processing, Real Estate & PropTech",EliseAI,3.0
+Zyte,"Data, SaaS, Scrapping","Bright Data, Apify",3.0
+Writesonic,"AI model, Marketing, Natural Language Processing","Profound, AthenaHQ, Peec AI, Scrunch AI",2.9
+FruitPunch AI,"Education, Sustainability, Computer Vision, SaaS, Data","Kaggle, Omdena, Topcoder, and HackerEarth.",2.5
+AthenaHQ,"Marketing, SaaS","Peec AI, BrandRank.AI, Profound",2.5
+Linagora,ICT,"Nextcloud, Jamespot",2.0
+aiomics,"Education, HealthTech, SaaS, Workflow & Productivity, Natural Language Processing","Nabla, Corti, Glass Health, Nuance DAX, and DeepScribe.",2.0
+HexaFarms,"Industrial & Manufacturing, Operations","CropX, xFarm",2.0
+Isahit,Data,Appen,1.8
+Twine AI,"Data, Professional Services","Defined.ai, Appen, LXT",1.6
+Accentize GmbH,"Industrial & Manufacturing, Operations, R&D","iZotope, Goyo AI, Waves Audio, Adobe (Enhance Speech)",1.0
+AI Medical Technology,"AI model, Biotech, HealthTech","Skin Analytics, DermaSensor, MetaOptima / DermEngine, Miiskin, SkinIO",1.0
+Captain AI,"Energy & ClimateTech, Mobility & Transport","Orca AI, Captain's Eye, MindChip, Sea Machines Robotics",1.0
+HughGrants,AI model,"Grantify, Egrants, OpenGrants",1.0
 Skylab,ICT,"Picterra, Orbify",1.0
+MindChip,"Energy & ClimateTech, Defence, Naval",Captain AI,1.0
+Blended,"R&D, Education, SaaS","ClassDojo, Remind, Seesaw, Brightwheel",0.75
+Terakeet,"Marketing, Professional Services",Prophet,0.55
+yoona.ai,"Industrial & Manufacturing, Operations, Retail & E-commerce, AI model, Fashion","Cala, NewBlack, Vue.ai",0.5
 Prognostix AB,R&D,"SKF Ensemble, Ambyint, SparkCognition, Uptake",0.1

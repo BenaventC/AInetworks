@@ -1,192 +1,609 @@
 actor,status,is_investor,is_isolated_no_shared_competitor,kept_in_matrix
-SoftBank Group,excluded_investor,True,False,False
 20face,excluded_no_shared_competitor,False,True,False
 AI Medical Technology,excluded_no_shared_competitor,False,True,False
+AICURA medical,excluded_no_shared_competitor,False,True,False
 ASML,excluded_no_shared_competitor,False,True,False
+Acaris,excluded_no_shared_competitor,False,True,False
+Acorai,excluded_no_shared_competitor,False,True,False
+Akur8,excluded_no_shared_competitor,False,True,False
 Altavo GmbH,excluded_no_shared_competitor,False,True,False
 Amberscript,excluded_no_shared_competitor,False,True,False
 Ameba,excluded_no_shared_competitor,False,True,False
+Annalise.ai,excluded_no_shared_competitor,False,True,False
+Applied Intuition,excluded_no_shared_competitor,False,True,False
 Art Recognition,excluded_no_shared_competitor,False,True,False
-BlackRock,excluded_no_shared_competitor,False,True,False
+Ask Mona,excluded_no_shared_competitor,False,True,False
+Astera Labs,excluded_no_shared_competitor,False,True,False
+Augmentus,excluded_no_shared_competitor,False,True,False
+AutoStore,excluded_no_shared_competitor,False,True,False
+BE Semiconductor Industries,excluded_no_shared_competitor,False,True,False
+Baobab,excluded_no_shared_competitor,False,True,False
+Besedo,excluded_no_shared_competitor,False,True,False
+BetterBot,excluded_no_shared_competitor,False,True,False
+BigHat Biosciences,excluded_no_shared_competitor,False,True,False
 Bodyguard.ai,excluded_no_shared_competitor,False,True,False
-Brainial,excluded_no_shared_competitor,False,True,False
+"Butterfly Network, Inc.",excluded_no_shared_competitor,False,True,False
+CYANITE,excluded_no_shared_competitor,False,True,False
 Captain AI,excluded_no_shared_competitor,False,True,False
+Cera Care,excluded_no_shared_competitor,False,True,False
+Ciena,excluded_no_shared_competitor,False,True,False
+CommerceIQ,excluded_no_shared_competitor,False,True,False
+ContractHero GmbH,excluded_no_shared_competitor,False,True,False
+Cyera,excluded_no_shared_competitor,False,True,False
+DeNA,excluded_no_shared_competitor,False,True,False
+Dedrone,excluded_no_shared_competitor,False,True,False
 DentalMonitoring,excluded_no_shared_competitor,False,True,False
-Dust,excluded_no_shared_competitor,False,True,False
+Donecle,excluded_no_shared_competitor,False,True,False
+EbenBuild,excluded_no_shared_competitor,False,True,False
 EliseAI,excluded_no_shared_competitor,False,True,False
-Gleamer,excluded_no_shared_competitor,False,True,False
+Fabrinet,excluded_no_shared_competitor,False,True,False
+Fanatics,excluded_no_shared_competitor,False,True,False
+GumGum,excluded_no_shared_competitor,False,True,False
+Hewlett Packard Enterprise (HPE),excluded_no_shared_competitor,False,True,False
+HexaFarms,excluded_no_shared_competitor,False,True,False
+Heyjobs,excluded_no_shared_competitor,False,True,False
 HughGrants,excluded_no_shared_competitor,False,True,False
 Job&Talent,excluded_no_shared_competitor,False,True,False
+Kaola,excluded_no_shared_competitor,False,True,False
+Kyligence,excluded_no_shared_competitor,False,True,False
 Kyutai,excluded_no_shared_competitor,False,True,False
 Langfuse,excluded_no_shared_competitor,False,True,False
+Linagora,excluded_no_shared_competitor,False,True,False
+Lumen Technologies,excluded_no_shared_competitor,False,True,False
 ManoMano,excluded_no_shared_competitor,False,True,False
-Microchip Technology Inc,excluded_no_shared_competitor,False,True,False
-OLLAMA,excluded_no_shared_competitor,False,True,False
+Memora Health,excluded_no_shared_competitor,False,True,False
+MindChip,excluded_no_shared_competitor,False,True,False
+Musixmatch,excluded_no_shared_competitor,False,True,False
+NABOO,excluded_no_shared_competitor,False,True,False
+News Corp,excluded_no_shared_competitor,False,True,False
+ODDITY Tech,excluded_no_shared_competitor,False,True,False
+OakNorth Credit Intelligence,excluded_no_shared_competitor,False,True,False
+Oxford Instruments,excluded_no_shared_competitor,False,True,False
 Oxford Nanopore Technologies,excluded_no_shared_competitor,False,True,False
-Paige AI,excluded_no_shared_competitor,False,True,False
+PharmAI,excluded_no_shared_competitor,False,True,False
 Prognostix AB,excluded_no_shared_competitor,False,True,False
-Quantum Diamonds,excluded_no_shared_competitor,False,True,False
+QEVLAR AI,excluded_no_shared_competitor,False,True,False
+Qblox,excluded_no_shared_competitor,False,True,False
 Run:ai,excluded_no_shared_competitor,False,True,False
+STMicroelectronics,excluded_no_shared_competitor,False,True,False
 Semrush,excluded_no_shared_competitor,False,True,False
+SentinelOne,excluded_no_shared_competitor,False,True,False
+Serve Robotics,excluded_no_shared_competitor,False,True,False
 Shift Technology,excluded_no_shared_competitor,False,True,False
+Shutterstock,excluded_no_shared_competitor,False,True,False
+Siege Media,excluded_no_shared_competitor,False,True,False
+Simile AI,excluded_no_shared_competitor,False,True,False
 Skylab,excluded_no_shared_competitor,False,True,False
-Tempus AI,excluded_no_shared_competitor,False,True,False
+Slack,excluded_no_shared_competitor,False,True,False
+Soitec,excluded_no_shared_competitor,False,True,False
+Stripe,excluded_no_shared_competitor,False,True,False
+Terakeet,excluded_no_shared_competitor,False,True,False
+Twilio,excluded_no_shared_competitor,False,True,False
 Ubble,excluded_no_shared_competitor,False,True,False
 Upstart,excluded_no_shared_competitor,False,True,False
-Volta medical,excluded_no_shared_competitor,False,True,False
-Y combinator,excluded_no_shared_competitor,False,True,False
+ZTO Express,excluded_no_shared_competitor,False,True,False
 Zapia AI,excluded_no_shared_competitor,False,True,False
+ZeroNorth,excluded_no_shared_competitor,False,True,False
+abaut GmbH,excluded_no_shared_competitor,False,True,False
+yoona.ai,excluded_no_shared_competitor,False,True,False
 01.AI,kept,False,False,True
 1X Technologies,kept,False,False,True
+37 Interactive Entertainment,kept,False,False,True
 3ive AI,kept,False,False,True
 4.screen,kept,False,False,True
 4Paradigm,kept,False,False,True
+5C,kept,False,False,True
 5C Group,kept,False,False,True
+AISpeech,kept,False,False,True
+AIXTRON,kept,False,False,True
+ALTA ARES,kept,False,False,True
 AMC Robotics Corporation,kept,False,False,True
 AMD,kept,False,False,True
-AMI,kept,False,False,True
+AMI Labs,kept,False,False,True
 ARM Holdings,kept,False,False,True
+ARMIS.tech,kept,False,False,True
+AST SpaceMobile,kept,False,False,True
+AVES Reality,kept,False,False,True
 AWS,kept,False,False,True
+AXT,kept,False,False,True
 Abridge,kept,False,False,True
+Accelink Technologies,kept,False,False,True
 Accentize GmbH,kept,False,False,True
+Ada Support,kept,False,False,True
 Adobe,kept,False,False,True
+AdsGency,kept,False,False,True
+Aehr Test Systems,kept,False,False,True
+AgiBot,kept,False,False,True
+Agile Robots,kept,False,False,True
+Agility Robotics,kept,False,False,True
+Ahrefs,kept,False,False,True
+Aidoc,kept,False,False,True
+Air Space Intelligence,kept,False,False,True
+AirOps,kept,False,False,True
+Aitia,kept,False,False,True
+Akamai,kept,False,False,True
+Akili Interactive,kept,False,False,True
+Alation,kept,False,False,True
 Aleph Alpha,kept,False,False,True
 Alibaba,kept,False,False,True
-Alphabet,kept,False,False,True
+Almawave,kept,False,False,True
 Alpine Eagle,kept,False,False,True
+Alteryx,kept,False,False,True
+Alto Neuroscience,kept,False,False,True
 Amazon,kept,False,False,True
+Ambarella,kept,False,False,True
+Ambiance,kept,False,False,True
 Ambiance Healthcare,kept,False,False,True
-Anduril Industries,kept,False,False,True
-Ant Group,kept,False,False,True
+Ambience Healthcare,kept,False,False,True
+Amboss,kept,False,False,True
+Amdocs Limited,kept,False,False,True
+Amkor Technology,kept,False,False,True
+Amplitude,kept,False,False,True
+Anduril,kept,False,False,True
 Anthropic,kept,False,False,True
 Anysphere,kept,False,False,True
+Anyword,kept,False,False,True
+Apify,kept,False,False,True
 Appen,kept,False,False,True
 Apple,kept,False,False,True
+Applied Optoelectronics,kept,False,False,True
+Apptronik,kept,False,False,True
 Arago,kept,False,False,True
+Assaia,kept,False,False,True
+Astrid Education,kept,False,False,True
+AtScale,kept,False,False,True
+AthenaHQ,kept,False,False,True
+Aubo Robotics,kept,False,False,True
 Aurora Innovation,kept,False,False,True
+AutoDesk,kept,False,False,True
+AutogenAI,kept,False,False,True
+Baichuan Intelligence,kept,False,False,True
+Bandai Namco,kept,False,False,True
+Basecamp Research,kept,False,False,True
+Baseten,kept,False,False,True
+Basler,kept,False,False,True
+Beacon AI,kept,False,False,True
+Beacon Biosignals,kept,False,False,True
+Beatoven.ai,kept,False,False,True
 BenevolentAI,kept,False,False,True
+Better Stack,kept,False,False,True
+Big Health,kept,False,False,True
 BigBear.ai,kept,False,False,True
+BigCommerce,kept,False,False,True
+Bilibili,kept,False,False,True
+Biren Technology,kept,False,False,True
+Bitbrain,kept,False,False,True
 Black Forest Labs,kept,False,False,True
+Blackrock Neurotech,kept,False,False,True
+Blaize,kept,False,False,True
+Blended,kept,False,False,True
+Bluefish AI,kept,False,False,True
 Boston Dynamics,kept,False,False,True
+Botify,kept,False,False,True
+Brainial,kept,False,False,True
+Brainomix,kept,False,False,True
+BrandRank.AI,kept,False,False,True
+Brandlight,kept,False,False,True
+BrightEdge,kept,False,False,True
+Brightwheel,kept,False,False,True
+Brisk Teaching,kept,False,False,True
 Broadcom,kept,False,False,True
 ByteDance,kept,False,False,True
 C3 AI,kept,False,False,True
+CD Projekt,kept,False,False,True
 Cambricon Technologies,kept,False,False,True
+Cambridge Cognition,kept,False,False,True
+Canary Speech,kept,False,False,True
+Cap Gemini,kept,False,False,True
+Capcom,kept,False,False,True
 Celonis,kept,False,False,True
+Centaur Labs,kept,False,False,True
+Centific,kept,False,False,True
+Century Huatong,kept,False,False,True
 Cerebras,kept,False,False,True
+ChapsVision,kept,False,False,True
+Character.ai,kept,False,False,True
 Cisco,kept,False,False,True
+Cisco Systems,kept,False,False,True
+ClassDojo,kept,False,False,True
+Cleerly,kept,False,False,True
+Click Therapeutics,kept,False,False,True
+CloudFactory,kept,False,False,True
 Cloudflare,kept,False,False,True
+Cognetivity Neurosciences,kept,False,False,True
 Cognex,kept,False,False,True
 Cognition,kept,False,False,True
 Cognition AI,kept,False,False,True
+Cognixion,kept,False,False,True
 Cohere,kept,False,False,True
+Coherent,kept,False,False,True
+Color Health,kept,False,False,True
 Colossyan,kept,False,False,True
 Comand AI,kept,False,False,True
+Conductor,kept,False,False,True
 ContentSquare,kept,False,False,True
+Copy.ai,kept,False,False,True
+CoreWeave,kept,False,False,True
 Corti,kept,False,False,True
 Cradle,kept,False,False,True
+Craft AI,kept,False,False,True
+CreativeX,kept,False,False,True
+Credo Technology Group,kept,False,False,True
+Crowdworks,kept,False,False,True
 Crusoe,kept,False,False,True
+Cumulus Neuroscience,kept,False,False,True
+DAIHEN,kept,False,False,True
+Daedalean,kept,False,False,True
 DarwinAI,kept,False,False,True
 Dash0,kept,False,False,True
+Databox,kept,False,False,True
 Databricks,kept,False,False,True
+Datacurve,kept,False,False,True
+Datadog,kept,False,False,True
 Dataiku,kept,False,False,True
+Datasaur,kept,False,False,True
+DatologyAI,kept,False,False,True
 Decagon,kept,False,False,True
+Deccan AI,kept,False,False,True
 DeepL,kept,False,False,True
 DeepSeek,kept,False,False,True
+Deepen AI,kept,False,False,True
+Defined.ai,kept,False,False,True
+Delair,kept,False,False,True
+Delta Electronics,kept,False,False,True
+Devolver Digital,kept,False,False,True
 Dexter,kept,False,False,True
+Diabeloop,kept,False,False,True
+Diffbot,kept,False,False,True
+Dobot,kept,False,False,True
 Doctolib,kept,False,False,True
+Doctrine,kept,False,False,True
+Domo,kept,False,False,True
 Domyn,kept,False,False,True
+Doosan Robotics,kept,False,False,True
 Doubleword,kept,False,False,True
+"Doximity, Inc.",kept,False,False,True
+Duolingo,kept,False,False,True
+Dust,kept,False,False,True
 Dynatrace,kept,False,False,True
-EbenBuild,kept,False,False,True
 Einride,kept,False,False,True
+Elastic,kept,False,False,True
+Electronic Arts,kept,False,False,True
+Eleos Health,kept,False,False,True
+Ellipsis Health,kept,False,False,True
+Embracer Group,kept,False,False,True
+Emotiv,kept,False,False,True
+Encord,kept,False,False,True
+Eoptolink,kept,False,False,True
+Epic Systems,kept,False,False,True
+Everplay Group,kept,False,False,True
+Evertune,kept,False,False,True
+Explosion,kept,False,False,True
+FANUC,kept,False,False,True
+FLYR,kept,False,False,True
+Fabfilter,kept,False,False,True
 Fermi Inc.,kept,False,False,True
+Fetcherr,kept,False,False,True
 Figure AI,kept,False,False,True
+Five9,kept,False,False,True
+Flank,kept,False,False,True
+Flitto,kept,False,False,True
+FormFactor,kept,False,False,True
+Forward,kept,False,False,True
+Fractal Analytics,kept,False,False,True
 Franka Emika,kept,False,False,True
+"Freenome, Inc.",kept,False,False,True
+FruitPunch AI,kept,False,False,True
+Fujikura,kept,False,False,True
+Furukawa Electric,kept,False,False,True
+GPMS International,kept,False,False,True
+General Counsel AI,kept,False,False,True
+Genki Robotics,kept,False,False,True
+Genspark.ai,kept,False,False,True
+GetMint,kept,False,False,True
 GitHub,kept,False,False,True
+Gizmo,kept,False,False,True
+Gleamer,kept,False,False,True
 Glean,kept,False,False,True
 Glean Technologies,kept,False,False,True
+GlobalFoundries,kept,False,False,True
+GoodData,kept,False,False,True
 Google,kept,False,False,True
 Graphcore,kept,False,False,True
 Groq,kept,False,False,True
+Grow.com,kept,False,False,True
 H Company,kept,False,False,True
+H2O.AI,kept,False,False,True
+HAIKU,kept,False,False,True
+HIWIN Technologies,kept,False,False,True
+Hailo,kept,False,False,True
+Handshake AI,kept,False,False,True
 Harmattan AI,kept,False,False,True
+Harrison.ai,kept,False,False,True
 Harvey,kept,False,False,True
 Harvey AI,kept,False,False,True
-Helsing,kept,False,False,True
+Headspace,kept,False,False,True
+Hedra,kept,False,False,True
+Heidi Health,kept,False,False,True
+Helsing AI,kept,False,False,True
+Hex,kept,False,False,True
+"Hinge Health, Inc.",kept,False,False,True
+Hippocratic AI,kept,False,False,True
+Holmusk,kept,False,False,True
+Horizon Robotics,kept,False,False,True
+Huawei,kept,False,False,True
 Hugging Face,kept,False,False,True
+Huma,kept,False,False,True
+Human Archive,kept,False,False,True
+Human signal,kept,False,False,True
 IBM,kept,False,False,True
+IQE,kept,False,False,True
+IQM,kept,False,False,True
 IQM Quantum Computers,kept,False,False,True
+Inbrain Neuroelectronics,kept,False,False,True
+Incorta,kept,False,False,True
 Indium,kept,False,False,True
 Ineffable Intelligence,kept,False,False,True
 Innodata,kept,False,False,True
+Innovaccer,kept,False,False,True
+Inovance Technology,kept,False,False,True
 Intel,kept,False,False,True
+Invisible Technologies,kept,False,False,True
+Isahit,kept,False,False,True
+JAKA Robotics,kept,False,False,True
+Janome,kept,False,False,True
+Jasper,kept,False,False,True
+Jellysmack,kept,False,False,True
+K Health,kept,False,False,True
+Kadokawa,kept,False,False,True
+Kakao Games,kept,False,False,True
+Kandou,kept,False,False,True
 Kandou AI,kept,False,False,True
-Kaola,kept,False,False,True
+Kernel,kept,False,False,True
+Keysight Technologies,kept,False,False,True
+Kili Technology,kept,False,False,True
+Kintsugi,kept,False,False,True
 Kling AI,kept,False,False,True
+Klipfolio,kept,False,False,True
+Koei Tecmo,kept,False,False,True
+Komodo Health,kept,False,False,True
+Konami,kept,False,False,True
+Krafton,kept,False,False,True
 Kraken Technologies,kept,False,False,True
 Kuaishou,kept,False,False,True
+LG CNS,kept,False,False,True
+LINKUP,kept,False,False,True
+Labelbox,kept,False,False,True
 Lawx,kept,False,False,True
+Lecturio,kept,False,False,True
 LightOn,kept,False,False,True
 Lightspeed,kept,False,False,True
+Limbic,kept,False,False,True
+LinkedIn Learning,kept,False,False,True
+Linus Health,kept,False,False,True
+Lovable,kept,False,False,True
 Luma AI,kept,False,False,True
+Lumentum,kept,False,False,True
 Luminance,kept,False,False,True
+Lunit,kept,False,False,True
+Lyra Health,kept,False,False,True
+MACOM Technology Solutions,kept,False,False,True
+MagicSchool AI,kept,False,False,True
+Marvell Technology,kept,False,False,True
+MaxLinear,kept,False,False,True
+Megvii,kept,False,False,True
+Mercor,kept,False,False,True
+Merlin Labs,kept,False,False,True
 Meta,kept,False,False,True
+Metabase,kept,False,False,True
+Microchip Technology,kept,False,False,True
 Microsoft,kept,False,False,True
 "Midjourney, Inc.",kept,False,False,True
+Milvus,kept,False,False,True
 MiniMax,kept,False,False,True
 Mistral AI,kept,False,False,True
+Mixpanel,kept,False,False,True
 Mobileye,kept,False,False,True
 Moonshot AI,kept,False,False,True
+Motor Ai,kept,False,False,True
 Multiverse Computing,kept,False,False,True
+NCSoft,kept,False,False,True
 Nabla,kept,False,False,True
+Nachi-Fujikoshi,kept,False,False,True
+Nacon,kept,False,False,True
+Near Earth Autonomy,kept,False,False,True
+Nebius Group,kept,False,False,True
+NetEase,kept,False,False,True
+Netmarble,kept,False,False,True
+Neura Robotics,kept,False,False,True
+Neurable,kept,False,False,True
+Neuralink,kept,False,False,True
+NeuroPace,kept,False,False,True
+Nexon,kept,False,False,True
+Nintendo,kept,False,False,True
 Nscale,kept,False,False,True
 Nvidia,kept,False,False,True
+OLLAMA,kept,False,False,True
+Odysight.ai,kept,False,False,True
+OnlineMedEd,kept,False,False,True
 OpenAI,kept,False,False,True
+OpenAirlines,kept,False,False,True
+OpenEvidence,kept,False,False,True
+OpenRouter,kept,False,False,True
 Oracle,kept,False,False,True
 Oriole Networks,kept,False,False,True
+Osmosis,kept,False,False,True
 Owkin,kept,False,False,True
+POET Technologies,kept,False,False,True
+Paige AI,kept,False,False,True
 Palantir,kept,False,False,True
+Paradox Interactive,kept,False,False,True
+Paradromics,kept,False,False,True
 Pasqal,kept,False,False,True
+PathAI,kept,False,False,True
+Pearl Abyss,kept,False,False,True
+Peec AI,kept,False,False,True
+Perfect World,kept,False,False,True
 Perplexity,kept,False,False,True
-PharmAI,kept,False,False,True
+Persado,kept,False,False,True
+Phocas Software,kept,False,False,True
 PhotoRoom,kept,False,False,True
 Physical Intelligence,kept,False,False,True
+Picmonic,kept,False,False,True
+Pinecone,kept,False,False,True
+Playtika,kept,False,False,True
+Pluralsight,kept,False,False,True
 PolyAI,kept,False,False,True
 Pony AI,kept,False,False,True
+Praktika,kept,False,False,True
+Precision Neuroscience,kept,False,False,True
+Preset,kept,False,False,True
 Presight AI,kept,False,False,True
+Profound,kept,False,False,True
+Prolific,kept,False,False,True
 Prophesee,kept,False,False,True
+Protege,kept,False,False,True
+Pullup Entertainment,kept,False,False,True
+Pyka,kept,False,False,True
+Pyramid Analytics,kept,False,False,True
+QC Ware,kept,False,False,True
+Qdrant,kept,False,False,True
+Qlik,kept,False,False,True
 Qualcomm,kept,False,False,True
+Quantexa,kept,False,False,True
 Quantistry,kept,False,False,True
+Quantum Diamonds,kept,False,False,True
+Quantum Systems,kept,False,False,True
+"QumulusAI, Inc.",kept,False,False,True
+RELX,kept,False,False,True
+Rapidata,kept,False,False,True
 Recursion Pharmaceuticals,kept,False,False,True
 Recursive Superintelligence,kept,False,False,True
+Reddit,kept,False,False,True
+Reflection,kept,False,False,True
+Regard,kept,False,False,True
+Reliable Robotics,kept,False,False,True
+Remind,kept,False,False,True
+Replika,kept,False,False,True
+Replit,kept,False,False,True
+Riber,kept,False,False,True
+Riiid,kept,False,False,True
 RobCo GmbH,kept,False,False,True
+Roblox,kept,False,False,True
+Robostar,kept,False,False,True
+Rokid,kept,False,False,True
+Rune Labs,kept,False,False,True
 Runway,kept,False,False,True
+SAP,kept,False,False,True
 SPACE42,kept,False,False,True
+Safe Superintelligence,kept,False,False,True
 Sakana AI,kept,False,False,True
 Salesforce,kept,False,False,True
-Samsung Electronics,kept,False,False,True
+Sama,kept,False,False,True
+SambaNova,kept,False,False,True
+Sana,kept,False,False,True
 Scale AI,kept,False,False,True
-SentinelOne,kept,False,False,True
+Science Corporation,kept,False,False,True
+Scrunch AI,kept,False,False,True
+Seesaw,kept,False,False,True
+Sega Sammy,kept,False,False,True
+SenseTime,kept,False,False,True
+Shibaura Machine,kept,False,False,True
+Shift Up,kept,False,False,True
 Shopify,kept,False,False,True
-Sierra,kept,False,False,True
+Siasun Robot & Automation,kept,False,False,True
+Sierra AI,kept,False,False,True
+Sigma Computing,kept,False,False,True
+Similarweb,kept,False,False,True
+Sisense,kept,False,False,True
+Sivers Semiconductors,kept,False,False,True
+Skild AI,kept,False,False,True
+Skillshare,kept,False,False,True
+Skyryse,kept,False,False,True
+Smartly.io,kept,False,False,True
+Snorkel AI,kept,False,False,True
 Snowflake,kept,False,False,True
+Sonde Health,kept,False,False,True
 SoundHound AI,kept,False,False,True
 SpaceX,kept,False,False,True
+Spring Health,kept,False,False,True
+Square Enix,kept,False,False,True
 Stability AI,kept,False,False,True
+StepFun,kept,False,False,True
+Stillfront Group,kept,False,False,True
+Strategy (ex-MicroStrategy),kept,False,False,True
+Suki AI,kept,False,False,True
+Sumitomo Electric,kept,False,False,True
 Suno AI,kept,False,False,True
+SuperAnnotate,kept,False,False,True
+Superb AI,kept,False,False,True
+Supercell,kept,False,False,True
+Sword Health,kept,False,False,True
+Synchron,kept,False,False,True
 Synthesia,kept,False,False,True
 TSMC,kept,False,False,True
+Take-Two Interactive,kept,False,False,True
+Talkspace,kept,False,False,True
+Tasq.ai,kept,False,False,True
+"Teladoc Health, Inc.",kept,False,False,True
+Tempus AI,kept,False,False,True
+Teradyne,kept,False,False,True
 Teraki,kept,False,False,True
 Tesla,kept,False,False,True
 Thomson Reuters,kept,False,False,True
+ThoughtSpot,kept,False,False,True
+Toloka,kept,False,False,True
+Toucan Toco,kept,False,False,True
+Tower Semiconductor,kept,False,False,True
+Troveo,kept,False,False,True
+Turing,kept,False,False,True
+Twine AI,kept,False,False,True
+UMC,kept,False,False,True
+Ubisoft,kept,False,False,True
+Udemy,kept,False,False,True
 UiPath,kept,False,False,True
+Uniphore,kept,False,False,True
+Unisound,kept,False,False,True
+Unstructured,kept,False,False,True
+V7,kept,False,False,True
+Veeco Instruments,kept,False,False,True
+Verint,kept,False,False,True
+Viasat,kept,False,False,True
+VidMob,kept,False,False,True
+ViewMind,kept,False,False,True
+Viz.ai,kept,False,False,True
+Volta medical,kept,False,False,True
+Voxel51,kept,False,False,True
 Waymo,kept,False,False,True
 Wayve,kept,False,False,True
 WeRide,kept,False,False,True
 Weibo,kept,False,False,True
 WhiteFiber,kept,False,False,True
+Wiley,kept,False,False,True
+Wirestock,kept,False,False,True
+Woebot Health,kept,False,False,True
 World Labs,kept,False,False,True
+Writesonic,kept,False,False,True
+Wysa,kept,False,False,True
+X-FAB,kept,False,False,True
+XD Inc,kept,False,False,True
+XXII,kept,False,False,True
+Xpeng,kept,False,False,True
+Yaak Technologies,kept,False,False,True
+Yitu Technology,kept,False,False,True
 YouTube,kept,False,False,True
 Yseop,kept,False,False,True
-Zhipu AI,kept,False,False,True
+Z.AI,kept,False,False,True
+ZAION,kept,False,False,True
+Zapier,kept,False,False,True
+Zhongji Innolight,kept,False,False,True
+Zoom Video Communications,kept,False,False,True
+Zyte,kept,False,False,True
+aiomics,kept,False,False,True
+bao AI,kept,False,False,True
+ePlane AI,kept,False,False,True
+edX,kept,False,False,True
+iMerit,kept,False,False,True
+insightsoftware,kept,False,False,True
+insitro,kept,False,False,True
+micro1,kept,False,False,True

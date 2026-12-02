@@ -22,6 +22,25 @@ Format d'une entrée :
 
 ---
 
+## 2026-12-02 — Relance de l'analyse concurrentielle et actualisation de la carte
+
+**Objet** : notebook (`analyses/competition_analysis.ipynb`)
+
+**Opération** :
+- réexécution complète du notebook sur la base actualisée (4 423 entreprises) : matrice
+  dirigée 521 entreprises × 1 589 compétiteurs, 84 communautés Louvain ;
+- deux corrections de robustesse apportées au notebook (cellule d'étiquetage des
+  communautés) : les labels de secours dupliqués sont rendus uniques par suffixe en
+  chiffres romains, et la palette de couleurs boucle si le nombre de communautés dépasse
+  le nombre de couleurs discrètes (84 > 72 désormais) ; cellule markdown explicative mise à jour ;
+- exports régénérés (`competition_map_2d_voronoi.png/html`, cartes k-means, CSV d'audit) ;
+- image d'en-tête du `README.md` actualisée (cache-buster `?v=20261202`).
+
+**Environnement** : plotly 6.9.0, kaleido 1.3.0 et statsmodels installés dans le venv ;
+exécution via nbclient sur le kernel `reseaux-acteurs-venv`.
+
+**Commit** : voir historique du 2026-12-02.
+
 ## 2026-12-02 — Consolidation du projet
 
 **Objet** : base, notebooks, documentation
