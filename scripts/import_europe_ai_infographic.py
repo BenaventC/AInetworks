@@ -31,6 +31,8 @@ import unicodedata
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 DB = os.path.join(ROOT, 'database.db')
 CSV_PATH = os.path.join(ROOT, 'complementIren', 'europe_ai_atouts_infographie.csv')
+if not os.path.exists(CSV_PATH):  # applied sources may be archived
+    CSV_PATH = os.path.join(ROOT, 'complementIren', 'Archives_Iren', 'europe_ai_atouts_infographie.csv')
 SOURCE_TAG = 'scripts/import_europe_ai_infographic.py'
 PROVENANCE = ("Listed in the December 2026 infographic \"L'Europe a tous les atouts pour "
               "réussir en matière d'IA !\" (European AI ecosystem mapping) under the "
