@@ -169,3 +169,30 @@ ses 12 créations sont tracées ici et dans le script).
 
 Note : `Eurazeo` existe à la fois dans `enterprises` et `investors` (#53) — doublon inter-tables
 pré-existant à arbitrer (candidat : `migrate_investors_from_enterprises.js`).
+
+## 12. 2026-12-02 (après-midi) — Modifications manuelles et migration des investisseurs
+
+La table `change_log` a enregistré les modifications manuelles de l'utilisateur (source
+`unattributed`) : **34 suppressions** de fiches parasites (fragments de listes : `Alphabet(13000)`,
+`87 %)`, `Google Cloud(BigQuery)`…) et **135 mises à jour** (validations `is_validated`,
+marquages `organization_type = Investor`).
+
+Migration demandée des fiches marquées `Investor` vers la table `investors`, via
+`scripts/migrate_investors_from_enterprises.js` (sauvegarde
+`database_2026-12-02_before_investor_migration.db`, audit `exports/investor_migration_audit.json`) :
+
+- **8 insertions** : Alumni Ventures, CerraCap Ventures, China Prosperity Capital,
+  Crane Venture Partners, Globant Ventures (Corporate VC, ownership Globant), Lumos Capital Group,
+  Madrona Venture Group, Menlo Ventures — citations `main_investors`/partnerships reportées en
+  `participations`, `investor_type` qualifié ensuite (taxonomie §2.2).
+- **5 fusions** vers des investisseurs existants : les **3 doublons Google Ventures**
+  (`Google Ventures` #3176, `GV` #4313, `GV (Google Ventures)` #4363) → `GV (Google Ventures)` #63
+  (Corporate VC, ownership Alphabet) ; `Fidelity Investments` #2334 → `Fidelity Management &
+  Research (FMR)` #169 (Fonds de pension) ; `Mark Zuckerberg (13.68%)` #3748 → `Mark Zuckerberg`
+  #96 (Investisseur individuel).
+- **26 partnerships** redondantes converties en participations puis supprimées.
+- **Exclusion** : `Groupe Kingfisher` #2358 (stub « concurrent de ManoMano », distributeur
+  opérationnel) — marquage `Investor` antérieur aux triggers, retiré (conventions §1.2).
+
+Résultat : `enterprises` 4744 (dont −13 migrées, −34 suppressions manuelles), `investors` 214 → **222**,
+0 fiche `organization_type = Investor` restante. `PRAGMA integrity_check` ok.

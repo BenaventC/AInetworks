@@ -1,213 +1,104 @@
 {
-  "generated_at": "2026-09-14T05:52:27.352Z",
+  "generated_at": "2026-12-02T15:50:45.281Z",
   "applied": true,
   "candidates": [
     {
-      "enterprise_id": 3962,
-      "name": "Earnix",
+      "enterprise_id": 4060,
+      "name": "Alumni Ventures",
       "action": "insert",
       "investor_id": null,
       "investor_type": null,
-      "participations": "Akur8",
+      "participations": "Centaur Labs, Precision Neuroscience",
       "fields": [
         "company_status",
         "participations"
       ]
     },
     {
-      "enterprise_id": 4124,
-      "name": "Elon Musk",
+      "enterprise_id": 3521,
+      "name": "CerraCap Ventures",
       "action": "insert",
       "investor_id": null,
       "investor_type": null,
-      "participations": "SpaceX, Tesla, Stripe",
+      "participations": "Acorai",
       "fields": [
         "company_status",
         "participations"
       ]
     },
     {
-      "enterprise_id": 4778,
-      "name": "Gaocheng Capital",
+      "enterprise_id": 4813,
+      "name": "China Prosperity Capital",
       "action": "insert",
       "investor_id": null,
       "investor_type": null,
-      "participations": "Yitu Technology",
+      "participations": "RoboSense",
       "fields": [
         "company_status",
         "participations"
       ]
     },
     {
-      "enterprise_id": 4266,
-      "name": "Hanabi Capital",
+      "enterprise_id": 4243,
+      "name": "Crane Venture Partners",
       "action": "insert",
       "investor_id": null,
       "investor_type": null,
-      "participations": "Netic, Generalist AI",
+      "participations": "Encord, Bluefish, Bluefish AI",
       "fields": [
         "company_status",
         "participations"
       ]
     },
     {
-      "enterprise_id": 4333,
-      "name": "M-Fund",
-      "action": "insert",
-      "investor_id": null,
-      "investor_type": null,
-      "participations": "Qbiq",
-      "fields": [
-        "company_status",
-        "participations"
-      ]
-    },
-    {
-      "enterprise_id": 3259,
-      "name": "Magma Venture Partners",
-      "action": "insert",
-      "investor_id": null,
-      "investor_type": null,
-      "participations": "Aidoc",
-      "fields": [
-        "company_status",
-        "participations"
-      ]
-    },
-    {
-      "enterprise_id": 3174,
-      "name": "Merck (MSD)",
+      "enterprise_id": 2334,
+      "name": "Fidelity Management & Research",
       "action": "merge",
-      "investor_id": 98,
+      "investor_id": 169,
       "investor_type": null,
-      "participations": "Owkin",
+      "participations": "Alphabet, Cerebras, Cognex, Meta, Nvidia, Salesforce, CoreWeave, BlackRock",
       "fields": [
-        "company_status"
-      ]
-    },
-    {
-      "enterprise_id": 3163,
-      "name": "Naxicap Partners",
-      "action": "insert",
-      "investor_id": null,
-      "investor_type": null,
-      "participations": "DentalMonitoring",
-      "fields": [
-        "company_status",
-        "participations"
-      ]
-    },
-    {
-      "enterprise_id": 4703,
-      "name": "Novartis",
-      "action": "insert",
-      "investor_id": null,
-      "investor_type": null,
-      "participations": "Cleerly",
-      "fields": [
-        "company_status",
-        "participations"
-      ]
-    },
-    {
-      "enterprise_id": 4156,
-      "name": "Philips Ventures",
-      "action": "insert",
-      "investor_id": null,
-      "investor_type": null,
-      "participations": "Suki AI",
-      "fields": [
-        "company_status",
-        "participations"
-      ]
-    },
-    {
-      "enterprise_id": 3693,
-      "name": "Primavera Capital Group.",
-      "action": "merge",
-      "investor_id": 113,
-      "investor_type": null,
-      "participations": "ByteDance",
-      "fields": [
-        "company_status"
-      ]
-    },
-    {
-      "enterprise_id": 4725,
-      "name": "RA Capital Management",
-      "action": "insert",
-      "investor_id": null,
-      "investor_type": null,
-      "participations": "Freenome, Inc.",
-      "fields": [
-        "company_status",
-        "participations"
-      ]
-    },
-    {
-      "enterprise_id": 3478,
-      "name": "Rabobank",
-      "action": "merge",
-      "investor_id": 117,
-      "investor_type": null,
-      "participations": "Domyn",
-      "fields": [
-        "company_status"
-      ]
-    },
-    {
-      "enterprise_id": 4800,
-      "name": "Robert Bosch Venture Capital",
-      "action": "insert",
-      "investor_id": null,
-      "investor_type": null,
-      "participations": "Black Sesame Technologies, Hesai Technology",
-      "fields": [
-        "company_status",
-        "participations"
-      ]
-    },
-    {
-      "enterprise_id": 3326,
-      "name": "Sequioa Capital",
-      "action": "insert",
-      "investor_id": null,
-      "investor_type": null,
-      "participations": "Reflection",
-      "fields": [
-        "company_status",
-        "participations"
-      ]
-    },
-    {
-      "enterprise_id": 3042,
-      "name": "WPP",
-      "action": "insert",
-      "investor_id": null,
-      "investor_type": null,
-      "participations": "Société cotée, capital réparti entre investisseurs institutionnels Pas de participation majoritaire externe, Vanguard, BlackRock, State Street, Publicis Groupe, Norges Bank, Legal & General, Omnicom Group, Dentsu, Interpublic Group (IPG), Havas Group, Ogilvy Group, Grey Global, AKQA, Wunderman Thompson, GroupM VML, EssenceMediacom, Landor & Fitch, Microsoft (cloud + IA), Google (ads + AI tools), Meta (creative optimization), Adobe (Firefly + Creative Cloud), OpenAI (intégrations GPT)",
-      "fields": [
-        "country",
-        "headquarter_city",
-        "founded_year",
-        "description",
-        "website",
-        "logo_url",
-        "capitalization",
-        "revenue_millions",
-        "employees_count",
         "main_competitors",
-        "key_resources",
-        "strategic_partnerships",
-        "company_status",
-        "sector",
-        "participations",
-        "acquisitions"
+        "participations"
       ]
     },
     {
-      "enterprise_id": 4427,
-      "name": "Yamaha Motor Ventures",
+      "enterprise_id": 4313,
+      "name": "GV",
+      "action": "merge",
+      "investor_id": 63,
+      "investor_type": null,
+      "participations": "Owkin, Recursive Superintelligence, Synthesia, Snorkel AI, Layer Health, StackOne, Blue Water Autonomy, Viz.ai, insitro, Freenome, Inc., Merlin Labs, Incorta, Daydream",
+      "fields": [
+        "participations"
+      ]
+    },
+    {
+      "enterprise_id": 4363,
+      "name": "GV (Google Ventures)",
+      "action": "merge",
+      "investor_id": 63,
+      "investor_type": null,
+      "participations": "Owkin, Recursive Superintelligence, Synthesia, Snorkel AI, Layer Health, StackOne, Blue Water Autonomy, Viz.ai, insitro, Freenome, Inc., Merlin Labs, Incorta, Daydream",
+      "fields": [
+        "participations"
+      ]
+    },
+    {
+      "enterprise_id": 3176,
+      "name": "GV(Google Ventures)",
+      "action": "merge",
+      "investor_id": 63,
+      "investor_type": null,
+      "participations": "Owkin, Recursive Superintelligence, Synthesia, Snorkel AI, Layer Health, StackOne, Blue Water Autonomy, Viz.ai, insitro, Freenome, Inc., Merlin Labs, Incorta, Daydream, OpenEvidence",
+      "fields": [
+        "company_status",
+        "participations"
+      ]
+    },
+    {
+      "enterprise_id": 4425,
+      "name": "Globant Ventures",
       "action": "insert",
       "investor_id": null,
       "investor_type": null,
@@ -218,47 +109,50 @@
       ]
     },
     {
-      "enterprise_id": 4773,
-      "name": "Yunfeng Capital",
+      "enterprise_id": 4561,
+      "name": "Lumos Capital Group",
       "action": "insert",
       "investor_id": null,
       "investor_type": null,
-      "participations": "Horizon Robotics, Yitu Technology, RoboSense",
+      "participations": "OnlineMedEd",
       "fields": [
         "company_status",
         "participations"
       ]
     },
     {
-      "enterprise_id": 3846,
-      "name": "Zhongguancun Science City Fund",
-      "action": "merge",
-      "investor_id": 156,
+      "enterprise_id": 1811,
+      "name": "Madrona Venture Group",
+      "action": "insert",
+      "investor_id": null,
       "investor_type": null,
-      "participations": "Kuaishou",
+      "participations": "Xnor.ai, Turi, CommerceIQ",
+      "fields": [
+        "description",
+        "logo_url",
+        "company_status",
+        "sector",
+        "participations"
+      ]
+    },
+    {
+      "enterprise_id": 3748,
+      "name": "Mark Zuckerberg (13.68%)",
+      "action": "merge",
+      "investor_id": 96,
+      "investor_type": null,
+      "participations": "Meta",
       "fields": [
         "company_status"
       ]
     },
     {
-      "enterprise_id": 4268,
-      "name": "Zhu Ventures",
+      "enterprise_id": 4220,
+      "name": "Menlo Ventures",
       "action": "insert",
       "investor_id": null,
       "investor_type": null,
-      "participations": "Reevo",
-      "fields": [
-        "company_status",
-        "participations"
-      ]
-    },
-    {
-      "enterprise_id": 4155,
-      "name": "Zoom Ventures",
-      "action": "insert",
-      "investor_id": null,
-      "investor_type": null,
-      "participations": "Suki AI",
+      "participations": "Aurascape, Alta, Eleos Health, Unstructured",
       "fields": [
         "company_status",
         "participations"
@@ -267,239 +161,134 @@
   ],
   "deleted_partnerships": [
     {
-      "id": 657,
-      "from": "DentalMonitoring",
-      "to": "Naxicap Partners"
+      "id": 420,
+      "from": "Cerebras",
+      "to": "Fidelity Management & Research"
     },
     {
-      "id": 681,
+      "id": 683,
       "from": "Owkin",
-      "to": "Merck (MSD)"
+      "to": "GV(Google Ventures)"
     },
     {
-      "id": 901,
-      "from": "Aidoc",
-      "to": "Magma Venture Partners"
+      "id": 752,
+      "from": "CoreWeave",
+      "to": "Fidelity Management & Research"
     },
     {
-      "id": 1110,
-      "from": "Reflection",
-      "to": "Sequioa Capital"
+      "id": 825,
+      "from": "OpenEvidence",
+      "to": "GV(Google Ventures)"
     },
     {
-      "id": 1616,
-      "from": "Domyn",
-      "to": "Rabobank"
+      "id": 981,
+      "from": "Synthesia",
+      "to": "GV(Google Ventures)"
     },
     {
-      "id": 2021,
-      "from": "ByteDance",
-      "to": "Primavera Capital Group."
+      "id": 1571,
+      "from": "Recursive Superintelligence",
+      "to": "GV(Google Ventures)"
     },
     {
-      "id": 2442,
-      "from": "Kuaishou",
-      "to": "Zhongguancun Science City Fund"
+      "id": 1681,
+      "from": "Acorai",
+      "to": "CerraCap Ventures"
     },
     {
-      "id": 2706,
-      "from": "Akur8",
-      "to": "Earnix"
+      "id": 2106,
+      "from": "Turi",
+      "to": "Madrona Venture Group"
     },
     {
-      "id": 3469,
-      "from": "Stripe",
-      "to": "Elon Musk"
+      "id": 410,
+      "from": "Xnor.ai",
+      "to": "Madrona Venture Group"
     },
     {
-      "id": 3512,
-      "from": "Suki AI",
-      "to": "Zoom Ventures"
+      "id": 2177,
+      "from": "Meta",
+      "to": "Mark Zuckerberg (13.68%)"
     },
     {
-      "id": 3513,
-      "from": "Suki AI",
-      "to": "Philips Ventures"
+      "id": 2270,
+      "from": "Salesforce",
+      "to": "Fidelity Management & Research"
     },
     {
-      "id": 3777,
-      "from": "Netic",
-      "to": "Hanabi Capital"
+      "id": 2566,
+      "from": "CommerceIQ",
+      "to": "Madrona Venture Group"
     },
     {
-      "id": 3782,
-      "from": "Reevo",
-      "to": "Zhu Ventures"
+      "id": 3018,
+      "from": "Centaur Labs",
+      "to": "Alumni Ventures"
     },
     {
-      "id": 3890,
-      "from": "Qbiq",
-      "to": "M-Fund"
-    },
-    {
-      "id": 4031,
-      "from": "Generalist AI",
-      "to": "Hanabi Capital"
-    },
-    {
-      "id": 4041,
-      "from": "InOrbit",
-      "to": "Yamaha Motor Ventures"
-    },
-    {
-      "id": 4525,
-      "from": "Cleerly",
-      "to": "Novartis"
-    },
-    {
-      "id": 4566,
-      "from": "Freenome, Inc.",
-      "to": "RA Capital Management"
-    },
-    {
-      "id": 4682,
-      "from": "Horizon Robotics",
-      "to": "Yunfeng Capital"
-    },
-    {
-      "id": 4697,
-      "from": "Yitu Technology",
-      "to": "Yunfeng Capital"
-    },
-    {
-      "id": 4699,
-      "from": "Yitu Technology",
-      "to": "Gaocheng Capital"
-    },
-    {
-      "id": 4736,
-      "from": "Black Sesame Technologies",
-      "to": "Robert Bosch Venture Capital"
-    },
-    {
-      "id": 4747,
-      "from": "Hesai Technology",
-      "to": "Robert Bosch Venture Capital"
-    },
-    {
-      "id": 4763,
-      "from": "RoboSense",
-      "to": "Yunfeng Capital"
-    },
-    {
-      "id": 4825,
-      "from": "WPP",
-      "to": "Vanguard"
-    },
-    {
-      "id": 4824,
-      "from": "WPP",
+      "id": 3146,
+      "from": "Fidelity Management & Research",
       "to": "BlackRock"
     },
     {
-      "id": 4826,
-      "from": "WPP",
-      "to": "State Street"
+      "id": 3712,
+      "from": "Aurascape",
+      "to": "Menlo Ventures"
     },
     {
-      "id": 4829,
-      "from": "WPP",
-      "to": "Publicis Groupe"
+      "id": 3741,
+      "from": "Bluefish",
+      "to": "Crane Venture Partners"
     },
     {
-      "id": 4827,
-      "from": "WPP",
-      "to": "Norges Bank"
+      "id": 3795,
+      "from": "Alta",
+      "to": "Menlo Ventures"
     },
     {
-      "id": 4828,
-      "from": "WPP",
-      "to": "Legal & General"
+      "id": 3856,
+      "from": "Layer Health",
+      "to": "GV"
     },
     {
-      "id": 4830,
-      "from": "WPP",
-      "to": "Omnicom Group"
+      "id": 3936,
+      "from": "StackOne",
+      "to": "GV (Google Ventures)"
     },
     {
-      "id": 4831,
-      "from": "WPP",
-      "to": "Dentsu"
+      "id": 4039,
+      "from": "InOrbit",
+      "to": "Globant Ventures"
     },
     {
-      "id": 4832,
-      "from": "WPP",
-      "to": "Interpublic Group (IPG)"
+      "id": 4046,
+      "from": "Blue Water Autonomy",
+      "to": "GV (Google Ventures)"
     },
     {
-      "id": 4833,
-      "from": "WPP",
-      "to": "Havas Group"
+      "id": 4276,
+      "from": "OnlineMedEd",
+      "to": "Lumos Capital Group"
     },
     {
-      "id": 4834,
-      "from": "WPP",
-      "to": "Ogilvy Group"
+      "id": 4471,
+      "from": "Viz.ai",
+      "to": "GV"
     },
     {
-      "id": 4835,
-      "from": "WPP",
-      "to": "Grey Global"
+      "id": 4504,
+      "from": "insitro",
+      "to": "GV"
     },
     {
-      "id": 4836,
-      "from": "WPP",
-      "to": "AKQA"
+      "id": 4568,
+      "from": "Freenome, Inc.",
+      "to": "GV"
     },
     {
-      "id": 4837,
-      "from": "WPP",
-      "to": "Wunderman Thompson"
-    },
-    {
-      "id": 4838,
-      "from": "WPP",
-      "to": "GroupM VML"
-    },
-    {
-      "id": 4839,
-      "from": "WPP",
-      "to": "EssenceMediacom"
-    },
-    {
-      "id": 4840,
-      "from": "WPP",
-      "to": "Landor & Fitch"
-    },
-    {
-      "id": 4841,
-      "from": "WPP",
-      "to": null
-    },
-    {
-      "id": 4842,
-      "from": "WPP",
-      "to": "Microsoft (cloud + IA)"
-    },
-    {
-      "id": 4843,
-      "from": "WPP",
-      "to": "Google (ads + AI tools)"
-    },
-    {
-      "id": 4844,
-      "from": "WPP",
-      "to": "Meta (creative optimization)"
-    },
-    {
-      "id": 4845,
-      "from": "WPP",
-      "to": "Adobe (Firefly + Creative Cloud)"
-    },
-    {
-      "id": 4846,
-      "from": "WPP",
-      "to": "OpenAI (intégrations GPT)"
+      "id": 4765,
+      "from": "RoboSense",
+      "to": "China Prosperity Capital"
     }
   ]
 }
