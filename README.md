@@ -175,8 +175,9 @@ changes.
 
 The database is enriched and reviewed with the contribution of the students of:
 
-- [**Master 116 — IREN (Industries de Réseau et Économie Numérique)**](https://www.linkedin.com/company/146203012/), Université Paris Dauphine-PSL
+- **Master 116 — IREN (Industries de Réseau et Économie Numérique)**, Université Paris Dauphine-PSL
 - [**Master 101 — Stratégie & Organisation**](https://www.linkedin.com/company/master-101-strategie-et-organisation-universite-parisdauphine/), Université Paris Dauphine-PSL
+- [**Master MIA — Management de l'Intelligence Artificielle**](https://www.linkedin.com/company/146203012/), Université Paris Dauphine-PSL
 
 ## Acknowledgments
 
