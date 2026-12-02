@@ -216,3 +216,19 @@ Nouvelles modifications manuelles (126 entrées `change_log` `unattributed`), pu
 
 Résultat : `enterprises` **4708**, `investors` **239**, 0 fiche `Investor` restante,
 `PRAGMA integrity_check` ok, `change_log` 1469 lignes.
+
+## 14. 2026-12-02 (soir) — Migration des investisseurs, 3e lot
+
+47 nouvelles modifications manuelles tracées (`change_log`), puis migration des 17 fiches marquées
+`Investor` (sauvegarde `database_2026-12-02_before_investor_migration_3.db`) :
+
+- **8 insertions** qualifiées : IA Ventures, IDG Capital, Index Ventures, Iris Capital,
+  JPMorgan (Banque d'investissement), Joachim Hedenius (Investisseur individuel, nom nettoyé de sa
+  parenthèse descriptive), Kaiser Permanente Ventures (Corporate VC), Kärcher New Ventures (Corporate VC).
+- **9 fusions** : IQ Capital #75, Inovia Capital #182, Intel Capital #79, Invoke Capital #80,
+  JOIN Capital #82, Jack Ma #164, Jeff Bezos #84, Jensen Huang #168, Joseph Tsai #85.
+- **23 partnerships** converties en participations ; Bezos/Ma/Huang qualifiés `Investisseur
+  individuel`, Joseph Tsai `Family Office` (exemple cité par la taxonomie §2.2).
+
+Résultat : `enterprises` **4671**, `investors` **247**, 0 fiche `Investor` restante,
+`PRAGMA integrity_check` ok.
