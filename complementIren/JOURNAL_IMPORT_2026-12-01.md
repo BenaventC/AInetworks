@@ -137,3 +137,35 @@ Quatre nouvelles sources déposées par l'utilisateur et importées après son a
 Résultat : `enterprises` 4527 → **4663** (+136 créations, 44 enrichissements, 7 renommages). Rejeu : 0 opération sur 304 lignes sources (idempotent). `PRAGMA integrity_check` ok, 0 mojibake, 0 label hors ontologie, `sector_domains` régénéré (143 fiches), listes normalisées (15 fiches). `change_log` : 1003 lignes.
 
 À suivre : fiches division vs groupe (`Mitsubishi Electric` #3277 groupe conservé tel quel, division `Mitsubishi Electric FA` créée) ; les re-dépôts dupliqués à la racine de `complementIren/` peuvent être supprimés ou archivés.
+
+## 11. 2026-12-02 — Infographie « L'Europe a tous les atouts pour réussir en matière d'IA ! »
+
+Source : image `complementIren/ai europe macron HYesKdtWsAArMwy.jpg`, transcrite manuellement en
+`complementIren/europe_ai_atouts_infographie.csv` (247 mentions, 216 entités uniques, 12 catégories,
+pays déduits des drapeaux). Noms déformés par la compression corrigés : `Tethris`→`TEHTRIS`,
+`deepest`→`deepset`, `Aurazeo`→`Eurazeo`, `Sopa Steria`→`Sopra Steria`, `Embedi`→`Embedl` ;
+noms anglais canoniques pour `BEI`→`European Investment Bank`, `EIF`→`European Investment Fund`,
+`Commission européenne`→`European Commission`, `Max Planck`→`Max Planck Society`.
+
+Import via `scripts/import_europe_ai_infographic.py` (aperçu → `--apply`), sauvegarde
+`database_2026-12-02_before_europe_infographic.db` :
+
+| Résultat | Nombre |
+|---|---:|
+| Déjà en base (non modifiées) | 76 |
+| Créations `enterprises` (`is_validated = 3`) | **128** |
+| Créations `investors` (conventions §1.2 : les fonds vont dans `investors`, pas `enterprises`) | **12** |
+| `enterprises` | 4663 → **4791** ; `investors` 202 → **214** |
+
+Les créations portent : secteurs ontologie mappés depuis la catégorie de l'image (+ surcharges par
+entité), pays du drapeau, `organization_type = Academic` pour les 20 institutions de recherche,
+description de provenance factuelle. Pas de description métier ni de finances (la source n'en
+fournit pas) — fiches stubs à enrichir.
+
+Validations : rejeu 0 création (216 présents), `PRAGMA integrity_check` ok, 0 mojibake,
+0 label hors ontologie, `sector_domains` régénéré (128 fiches). `change_log` : 1131 lignes
+(créations `enterprises` attribuées ; la table `investors` n'est pas couverte par les triggers,
+ses 12 créations sont tracées ici et dans le script).
+
+Note : `Eurazeo` existe à la fois dans `enterprises` et `investors` (#53) — doublon inter-tables
+pré-existant à arbitrer (candidat : `migrate_investors_from_enterprises.js`).

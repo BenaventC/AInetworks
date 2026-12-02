@@ -34,7 +34,8 @@ Les scripts s'appuient sur quatre modules communs plutôt que de redupliquer leu
 | `normalize_competitor_names.js` | oui | Déduplique et normalise `main_competitors`. |
 | `migrate_investors_from_enterprises.js` | oui | Déplace vers `investors` les fiches dont l'activité principale est de déployer du capital, en reportant les citations dans `participations`. Option `--ids` pour les cas hors `organization_type = 'Investor'`. |
 | `import_af_complements.js` | oui | Importe un ou plusieurs CSV passés avec `--source`, ignore les sources identiques et écrit un audit sous `exports/`. |
-| `import_complement_iren.py` | oui | Importe les trois CSV de `complementIren/` (aéronautique, jeux vidéo, BI) avec données curées, remplissage des champs vides et remplacements justifiés. Audit sous `exports/`. |
+| `import_complement_iren.py` | oui | Importe les CSV/XLSX de `complementIren/` (aéronautique, jeux vidéo, BI, neurosciences, GEO, photonique, robotique, data annotation) avec données curées, remplissage des champs vides et remplacements justifiés. Audit sous `exports/`. |
+| `import_europe_ai_infographic.py` | oui | Importe les entités de l'infographie « L'Europe a tous les atouts pour réussir en matière d'IA » depuis `complementIren/europe_ai_atouts_infographie.csv` (transcription de l'image) : créations uniquement, entreprises → `enterprises`, fonds → `investors`. |
 
 ### Journalisation des modifications
 
