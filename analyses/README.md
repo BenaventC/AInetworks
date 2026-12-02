@@ -9,13 +9,14 @@ analyses/
 ├── competition_analysis.ipynb
 ├── evolution_capitalisation_meta_google_nvidia.ipynb
 ├── investor_network_map.ipynb
-├── investor_network_beamer.tex / .pdf
 ├── procrustes_alignment_analysis.ipynb
 ├── sector_positioning_ca.ipynb
 ├── semantic_similarity_analysis.ipynb
 ├── statistiques_entreprises.ipynb
 ├── value_concentration.ipynb
-├── assets/                 # logos de la présentation
+├── latex/                  # livrables LaTeX/PDF (présentations) + logos
+│   ├── investor_network_beamer.tex / .pdf
+│   └── assets/
 ├── exports/
 │   └── images/
 └── README.md
@@ -40,7 +41,9 @@ Les notebooks sont en anglais pour les titres de graphiques et suivent une struc
 - `statistiques_entreprises.ipynb` : qualité, couverture, pays et secteurs.
 - `evolution_capitalisation_meta_google_nvidia.ipynb` : évolution de capitalisation des grands acteurs technologiques.
 - `value_concentration.ipynb` : concentration cumulative de la capitalisation du Top 200.
-- `investor_network_map.ipynb` : graphe biparti orienté investisseurs → participations/ownership ; cartes PNG (taille = fonds gérés, couleur = zone géopolitique), exports CSV et GEXF. Une présentation Beamer dérivée est maintenue dans `investor_network_beamer.tex` (logos sous `assets/`).
+- `investor_network_map.ipynb` : graphe biparti orienté investisseurs → participations/ownership ; cartes PNG (taille = fonds gérés, couleur = zone géopolitique), exports CSV et GEXF. Une présentation Beamer dérivée est maintenue dans `latex/investor_network_beamer.tex` (logos sous `latex/assets/`).
+
+Les livrables LaTeX/PDF (présentations, rapports) sont regroupés dans le sous-dossier `latex/` ; compiler avec deux passes `pdflatex` depuis ce dossier (les images sont lues dans `../exports/images/`).
 
 ## Notebook principal historique
 

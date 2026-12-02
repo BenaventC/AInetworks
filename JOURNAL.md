@@ -45,6 +45,23 @@ exécution via nbclient sur le kernel `reseaux-acteurs-venv`.
 
 **Commit** : voir historique du 2026-12-02.
 
+## 2026-12-02 — Re-curation des labels de communautés et dossier latex/
+
+**Objet** : notebook (`competition_analysis.ipynb`), organisation du dépôt
+
+**Opération** :
+- re-curation complète des 59 communautés de la carte concurrentielle : nouvelles signatures
+  d'appartenance exactes et labels analytiques anglais uniques (Hyperscalers, AI Hardware
+  Ecosystem, Humanoid and Embodied Robotics, Brain-Computer Interfaces, Japanese/Korean/
+  European Gaming Publishers, Autonomous Driving…) — 59/59 en `curated_exact_membership`,
+  cartes et exports régénérés ;
+- réorganisation : les livrables LaTeX/PDF sont isolés dans `analyses/latex/`
+  (`investor_network_beamer.tex/.pdf` + `assets/`), `\\graphicspath` ajusté vers
+  `../exports/images/`, recompilation vérifiée (2 passes pdflatex, 12 pages) ;
+  `analyses/README.md` mis à jour.
+
+**Commit** : voir historique du 2026-12-02.
+
 ## 2026-12-02 — Consolidation du projet
 
 **Objet** : base, notebooks, documentation
