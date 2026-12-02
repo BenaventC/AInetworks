@@ -2,7 +2,7 @@
 
 <p align="center">
   <a href="analyses/exports/competition_map_2d_voronoi.html">
-    <img src="analyses/images/competition_map_2d_voronoi.png?v=20261202" alt="AI competition map (Voronoi)" width="100%" />
+    <img src="analyses/images/competition_map_2d_voronoi.png?v=20261202b" alt="AI competition map (Voronoi)" width="100%" />
   </a>
 </p>
 
@@ -175,7 +175,7 @@ changes.
 
 The database is enriched and reviewed with the contribution of the students of:
 
-- **Master 116 — IREN (Industries de Réseau et Économie Numérique)**, Université Paris Dauphine-PSL
+- [**Master 116 — IREN (Industries de Réseau et Économie Numérique)**](https://www.linkedin.com/company/masteriren), Université Paris Dauphine-PSL
 - [**Master 101 — Stratégie & Organisation**](https://www.linkedin.com/company/master-101-strategie-et-organisation-universite-parisdauphine/), Université Paris Dauphine-PSL
 - [**Master MIA — Management de l'Intelligence Artificielle**](https://www.linkedin.com/company/146203012/), Université Paris Dauphine-PSL
 

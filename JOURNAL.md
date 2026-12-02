@@ -70,7 +70,7 @@ exécution via nbclient sur le kernel `reseaux-acteurs-venv`.
 - carte Voronoi : seuls les 3 premiers acteurs de chaque communauté (ranking score) sont
   étiquetés (177/521), les autres deviennent des points discrets colorés par zone ;
   labels de communautés renforcés (Arial Black, 14-21 pt, teinte foncée assortie) ;
-  palette de fond éclaircie et saturée dérivée de la palette terrain existante ;
+  palette de fond éclaircie et saturée dérivée de la palette terrain existante ; police des labels de communautés ramenée en graisse normale (Inter) pour une lecture plus légère ;
 - réorganisation : toutes les images générées déménagent de `analyses/exports/images/`
   vers **`analyses/images/`** ; chemins mis à jour dans les 6 notebooks concernés,
   `\\graphicspath` du Beamer (recompilé, OK), README racine (image d'en-tête) et
