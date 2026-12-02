@@ -1,104 +1,10 @@
 {
-  "generated_at": "2026-12-02T15:50:45.281Z",
+  "generated_at": "2026-12-02T16:40:58.612Z",
   "applied": true,
   "candidates": [
     {
-      "enterprise_id": 4060,
-      "name": "Alumni Ventures",
-      "action": "insert",
-      "investor_id": null,
-      "investor_type": null,
-      "participations": "Centaur Labs, Precision Neuroscience",
-      "fields": [
-        "company_status",
-        "participations"
-      ]
-    },
-    {
-      "enterprise_id": 3521,
-      "name": "CerraCap Ventures",
-      "action": "insert",
-      "investor_id": null,
-      "investor_type": null,
-      "participations": "Acorai",
-      "fields": [
-        "company_status",
-        "participations"
-      ]
-    },
-    {
-      "enterprise_id": 4813,
-      "name": "China Prosperity Capital",
-      "action": "insert",
-      "investor_id": null,
-      "investor_type": null,
-      "participations": "RoboSense",
-      "fields": [
-        "company_status",
-        "participations"
-      ]
-    },
-    {
-      "enterprise_id": 4243,
-      "name": "Crane Venture Partners",
-      "action": "insert",
-      "investor_id": null,
-      "investor_type": null,
-      "participations": "Encord, Bluefish, Bluefish AI",
-      "fields": [
-        "company_status",
-        "participations"
-      ]
-    },
-    {
-      "enterprise_id": 2334,
-      "name": "Fidelity Management & Research",
-      "action": "merge",
-      "investor_id": 169,
-      "investor_type": null,
-      "participations": "Alphabet, Cerebras, Cognex, Meta, Nvidia, Salesforce, CoreWeave, BlackRock",
-      "fields": [
-        "main_competitors",
-        "participations"
-      ]
-    },
-    {
-      "enterprise_id": 4313,
-      "name": "GV",
-      "action": "merge",
-      "investor_id": 63,
-      "investor_type": null,
-      "participations": "Owkin, Recursive Superintelligence, Synthesia, Snorkel AI, Layer Health, StackOne, Blue Water Autonomy, Viz.ai, insitro, Freenome, Inc., Merlin Labs, Incorta, Daydream",
-      "fields": [
-        "participations"
-      ]
-    },
-    {
-      "enterprise_id": 4363,
-      "name": "GV (Google Ventures)",
-      "action": "merge",
-      "investor_id": 63,
-      "investor_type": null,
-      "participations": "Owkin, Recursive Superintelligence, Synthesia, Snorkel AI, Layer Health, StackOne, Blue Water Autonomy, Viz.ai, insitro, Freenome, Inc., Merlin Labs, Incorta, Daydream",
-      "fields": [
-        "participations"
-      ]
-    },
-    {
-      "enterprise_id": 3176,
-      "name": "GV(Google Ventures)",
-      "action": "merge",
-      "investor_id": 63,
-      "investor_type": null,
-      "participations": "Owkin, Recursive Superintelligence, Synthesia, Snorkel AI, Layer Health, StackOne, Blue Water Autonomy, Viz.ai, insitro, Freenome, Inc., Merlin Labs, Incorta, Daydream, OpenEvidence",
-      "fields": [
-        "company_status",
-        "participations"
-      ]
-    },
-    {
-      "enterprise_id": 4425,
-      "name": "Globant Ventures",
+      "enterprise_id": 4424,
+      "name": "L'ATTITUDE Ventures",
       "action": "insert",
       "investor_id": null,
       "investor_type": null,
@@ -109,50 +15,262 @@
       ]
     },
     {
-      "enterprise_id": 4561,
-      "name": "Lumos Capital Group",
+      "enterprise_id": 3380,
+      "name": "LG Group",
       "action": "insert",
       "investor_id": null,
       "investor_type": null,
-      "participations": "OnlineMedEd",
+      "participations": "LG CNS",
       "fields": [
         "company_status",
         "participations"
       ]
     },
     {
-      "enterprise_id": 1811,
-      "name": "Madrona Venture Group",
-      "action": "insert",
-      "investor_id": null,
-      "investor_type": null,
-      "participations": "Xnor.ai, Turi, CommerceIQ",
-      "fields": [
-        "description",
-        "logo_url",
-        "company_status",
-        "sector",
-        "participations"
-      ]
-    },
-    {
-      "enterprise_id": 3748,
-      "name": "Mark Zuckerberg (13.68%)",
+      "enterprise_id": 3358,
+      "name": "Larry Ellison(42%)",
       "action": "merge",
-      "investor_id": 96,
+      "investor_id": 92,
       "investor_type": null,
-      "participations": "Meta",
+      "participations": "Oracle",
       "fields": [
         "company_status"
       ]
     },
     {
-      "enterprise_id": 4220,
-      "name": "Menlo Ventures",
+      "enterprise_id": 4404,
+      "name": "Laude Ventures",
       "action": "insert",
       "investor_id": null,
       "investor_type": null,
-      "participations": "Aurascape, Alta, Eleos Health, Unstructured",
+      "participations": "LMArena",
+      "fields": [
+        "company_status",
+        "participations"
+      ]
+    },
+    {
+      "enterprise_id": 4638,
+      "name": "Learn Capital",
+      "action": "insert",
+      "investor_id": null,
+      "investor_type": null,
+      "participations": "Udemy",
+      "fields": [
+        "company_status",
+        "participations"
+      ]
+    },
+    {
+      "enterprise_id": 4772,
+      "name": "Legend Capital",
+      "action": "insert",
+      "investor_id": null,
+      "investor_type": null,
+      "participations": "Horizon Robotics, Black Sesame Technologies, RoboSense",
+      "fields": [
+        "company_status",
+        "participations"
+      ]
+    },
+    {
+      "enterprise_id": 4819,
+      "name": "Lenovo Capital",
+      "action": "insert",
+      "investor_id": null,
+      "investor_type": null,
+      "participations": "AISpeech, Elite Robots",
+      "fields": [
+        "company_status",
+        "participations"
+      ]
+    },
+    {
+      "enterprise_id": 3081,
+      "name": "Lightspeed Venture Partners",
+      "action": "merge",
+      "investor_id": 93,
+      "investor_type": null,
+      "participations": "Ineffable Intelligence, Mistral AI, RobCo GmbH, Cyera, Skild AI, Abridge, NABOO, Casap, Periodic Labs, Unconventional AI, LMArena, Straiker, Virtue AI, AdsGency, Hedra, Reliable Robotics, ThoughtSpot, Science Corporation",
+      "fields": [
+        "company_status",
+        "participations"
+      ]
+    },
+    {
+      "enterprise_id": 4744,
+      "name": "Lince Capital",
+      "action": "insert",
+      "investor_id": null,
+      "investor_type": null,
+      "participations": "Sword Health",
+      "fields": [
+        "company_status",
+        "participations"
+      ]
+    },
+    {
+      "enterprise_id": 3194,
+      "name": "Lux Capital",
+      "action": "merge",
+      "investor_id": 94,
+      "investor_type": null,
+      "participations": "Cognition AI, Sakana AI, Applied Compute, Unconventional AI, Majestic Labs AI",
+      "fields": [
+        "company_status",
+        "participations"
+      ]
+    },
+    {
+      "enterprise_id": 4213,
+      "name": "MVP Ventures",
+      "action": "insert",
+      "investor_id": null,
+      "investor_type": null,
+      "participations": "Strella, Raspberry AI",
+      "fields": [
+        "company_status",
+        "participations"
+      ]
+    },
+    {
+      "enterprise_id": 3161,
+      "name": "Merieux Equity Partners",
+      "action": "insert",
+      "investor_id": null,
+      "investor_type": null,
+      "participations": "DentalMonitoring",
+      "fields": [
+        "company_status",
+        "participations"
+      ]
+    },
+    {
+      "enterprise_id": 4276,
+      "name": "Meritech Capital",
+      "action": "merge",
+      "investor_id": 99,
+      "investor_type": null,
+      "participations": "BuildOps, Clay, Superblocks",
+      "fields": [
+        "company_status",
+        "participations"
+      ]
+    },
+    {
+      "enterprise_id": 4300,
+      "name": "Michael Ovitz",
+      "action": "insert",
+      "investor_id": null,
+      "investor_type": null,
+      "participations": "Salient",
+      "fields": [
+        "company_status",
+        "participations"
+      ]
+    },
+    {
+      "enterprise_id": 3407,
+      "name": "Millennium Management LLC (1.26 %).",
+      "action": "merge",
+      "investor_id": 100,
+      "investor_type": null,
+      "participations": "WhiteFiber",
+      "fields": [
+        "company_status"
+      ]
+    },
+    {
+      "enterprise_id": 4886,
+      "name": "Morgan Stanley",
+      "action": "insert",
+      "investor_id": null,
+      "investor_type": null,
+      "participations": "GumGum, Twilio, AtScale",
+      "fields": [
+        "company_status",
+        "participations"
+      ]
+    },
+    {
+      "enterprise_id": 4314,
+      "name": "MultiCare Capital Partners",
+      "action": "insert",
+      "investor_id": null,
+      "investor_type": null,
+      "participations": "Layer Health",
+      "fields": [
+        "company_status",
+        "participations"
+      ]
+    },
+    {
+      "enterprise_id": 4309,
+      "name": "Mythos Ventures",
+      "action": "insert",
+      "investor_id": null,
+      "investor_type": null,
+      "participations": "Elicit",
+      "fields": [
+        "company_status",
+        "participations"
+      ]
+    },
+    {
+      "enterprise_id": 4624,
+      "name": "Wayfinder Ventures",
+      "action": "insert",
+      "investor_id": null,
+      "investor_type": null,
+      "participations": "Seesaw",
+      "fields": [
+        "company_status",
+        "participations"
+      ]
+    },
+    {
+      "enterprise_id": 4367,
+      "name": "Workday Ventures",
+      "action": "insert",
+      "investor_id": null,
+      "investor_type": null,
+      "participations": "StackOne, Straiker",
+      "fields": [
+        "company_status",
+        "participations"
+      ]
+    },
+    {
+      "enterprise_id": 4825,
+      "name": "Wuyuefeng Capital",
+      "action": "insert",
+      "investor_id": null,
+      "investor_type": null,
+      "participations": "DeepGlint",
+      "fields": [
+        "company_status",
+        "participations"
+      ]
+    },
+    {
+      "enterprise_id": 4820,
+      "name": "Yuanjing Capital",
+      "action": "insert",
+      "investor_id": null,
+      "investor_type": null,
+      "participations": "AISpeech",
+      "fields": [
+        "company_status",
+        "participations"
+      ]
+    },
+    {
+      "enterprise_id": 3452,
+      "name": "l'Association Familiale Mulliez",
+      "action": "merge",
+      "investor_id": 159,
+      "investor_type": null,
+      "participations": "AMI, AMI Labs",
       "fields": [
         "company_status",
         "participations"
@@ -161,134 +279,224 @@
   ],
   "deleted_partnerships": [
     {
-      "id": 420,
-      "from": "Cerebras",
-      "to": "Fidelity Management & Research"
+      "id": 443,
+      "from": "Mistral AI",
+      "to": "Lightspeed Venture Partners"
     },
     {
-      "id": 683,
-      "from": "Owkin",
-      "to": "GV(Google Ventures)"
+      "id": 655,
+      "from": "DentalMonitoring",
+      "to": "Merieux Equity Partners"
     },
     {
-      "id": 752,
-      "from": "CoreWeave",
-      "to": "Fidelity Management & Research"
+      "id": 739,
+      "from": "Cognition AI",
+      "to": "Lux Capital"
     },
     {
-      "id": 825,
-      "from": "OpenEvidence",
-      "to": "GV(Google Ventures)"
+      "id": 915,
+      "from": "Sakana AI",
+      "to": "Lux Capital"
     },
     {
-      "id": 981,
-      "from": "Synthesia",
-      "to": "GV(Google Ventures)"
+      "id": 1039,
+      "from": "Cyera",
+      "to": "Lightspeed Venture Partners"
     },
     {
-      "id": 1571,
-      "from": "Recursive Superintelligence",
-      "to": "GV(Google Ventures)"
+      "id": 1139,
+      "from": "Skild AI",
+      "to": "Lightspeed Venture Partners"
     },
     {
-      "id": 1681,
-      "from": "Acorai",
-      "to": "CerraCap Ventures"
+      "id": 1211,
+      "from": "Oracle",
+      "to": "Larry Ellison(42%)"
     },
     {
-      "id": 2106,
-      "from": "Turi",
-      "to": "Madrona Venture Group"
+      "id": 1310,
+      "from": "LG CNS",
+      "to": "LG Group"
     },
     {
-      "id": 410,
-      "from": "Xnor.ai",
-      "to": "Madrona Venture Group"
+      "id": 1389,
+      "from": "WhiteFiber",
+      "to": "Millennium Management LLC (1.26 %)."
     },
     {
-      "id": 2177,
-      "from": "Meta",
-      "to": "Mark Zuckerberg (13.68%)"
+      "id": 1521,
+      "from": "AMI Labs",
+      "to": "l'Association Familiale Mulliez"
     },
     {
-      "id": 2270,
-      "from": "Salesforce",
-      "to": "Fidelity Management & Research"
+      "id": 2459,
+      "from": "Abridge",
+      "to": "Lightspeed Venture Partners"
     },
     {
-      "id": 2566,
-      "from": "CommerceIQ",
-      "to": "Madrona Venture Group"
+      "id": 2715,
+      "from": "NABOO",
+      "to": "Lightspeed Venture Partners"
     },
     {
-      "id": 3018,
-      "from": "Centaur Labs",
-      "to": "Alumni Ventures"
+      "id": 3705,
+      "from": "Strella",
+      "to": "MVP Ventures"
     },
     {
-      "id": 3146,
-      "from": "Fidelity Management & Research",
-      "to": "BlackRock"
+      "id": 3794,
+      "from": "Superblocks",
+      "to": "Meritech Capital"
     },
     {
-      "id": 3712,
-      "from": "Aurascape",
-      "to": "Menlo Ventures"
+      "id": 3806,
+      "from": "Raspberry AI",
+      "to": "MVP Ventures"
     },
     {
-      "id": 3741,
-      "from": "Bluefish",
-      "to": "Crane Venture Partners"
+      "id": 3819,
+      "from": "Casap",
+      "to": "Lightspeed Venture Partners"
     },
     {
-      "id": 3795,
-      "from": "Alta",
-      "to": "Menlo Ventures"
+      "id": 3839,
+      "from": "Salient",
+      "to": "Michael Ovitz"
     },
     {
-      "id": 3856,
+      "id": 3851,
+      "from": "Elicit",
+      "to": "Mythos Ventures"
+    },
+    {
+      "id": 3857,
       "from": "Layer Health",
-      "to": "GV"
+      "to": "MultiCare Capital Partners"
     },
     {
-      "id": 3936,
+      "id": 3868,
+      "from": "Periodic Labs",
+      "to": "Lightspeed Venture Partners"
+    },
+    {
+      "id": 3920,
+      "from": "Applied Compute",
+      "to": "Lux Capital"
+    },
+    {
+      "id": 3940,
       "from": "StackOne",
-      "to": "GV (Google Ventures)"
+      "to": "Workday Ventures"
     },
     {
-      "id": 4039,
+      "id": 3964,
+      "from": "Unconventional AI",
+      "to": "Lightspeed Venture Partners"
+    },
+    {
+      "id": 3965,
+      "from": "Unconventional AI",
+      "to": "Lux Capital"
+    },
+    {
+      "id": 3969,
+      "from": "Majestic Labs AI",
+      "to": "Lux Capital"
+    },
+    {
+      "id": 4002,
+      "from": "LMArena",
+      "to": "Lightspeed Venture Partners"
+    },
+    {
+      "id": 4006,
+      "from": "LMArena",
+      "to": "Laude Ventures"
+    },
+    {
+      "id": 4021,
+      "from": "Straiker",
+      "to": "Lightspeed Venture Partners"
+    },
+    {
+      "id": 4019,
+      "from": "Straiker",
+      "to": "Workday Ventures"
+    },
+    {
+      "id": 4027,
+      "from": "Virtue AI",
+      "to": "Lightspeed Venture Partners"
+    },
+    {
+      "id": 4038,
       "from": "InOrbit",
-      "to": "Globant Ventures"
+      "to": "L'ATTITUDE Ventures"
     },
     {
-      "id": 4046,
-      "from": "Blue Water Autonomy",
-      "to": "GV (Google Ventures)"
+      "id": 4378,
+      "from": "Seesaw",
+      "to": "Wayfinder Ventures"
     },
     {
-      "id": 4276,
-      "from": "OnlineMedEd",
-      "to": "Lumos Capital Group"
+      "id": 4406,
+      "from": "Udemy",
+      "to": "Learn Capital"
     },
     {
-      "id": 4471,
-      "from": "Viz.ai",
-      "to": "GV"
+      "id": 4613,
+      "from": "Sword Health",
+      "to": "Lince Capital"
     },
     {
-      "id": 4504,
-      "from": "insitro",
-      "to": "GV"
+      "id": 4681,
+      "from": "Horizon Robotics",
+      "to": "Legend Capital"
     },
     {
-      "id": 4568,
-      "from": "Freenome, Inc.",
-      "to": "GV"
+      "id": 4738,
+      "from": "Black Sesame Technologies",
+      "to": "Legend Capital"
     },
     {
-      "id": 4765,
+      "id": 4764,
       "from": "RoboSense",
-      "to": "China Prosperity Capital"
+      "to": "Legend Capital"
+    },
+    {
+      "id": 4785,
+      "from": "AISpeech",
+      "to": "Lenovo Capital"
+    },
+    {
+      "id": 4787,
+      "from": "AISpeech",
+      "to": "Yuanjing Capital"
+    },
+    {
+      "id": 4805,
+      "from": "DeepGlint",
+      "to": "Wuyuefeng Capital"
+    },
+    {
+      "id": 4848,
+      "from": "AdsGency",
+      "to": "Lightspeed Venture Partners"
+    },
+    {
+      "id": 4876,
+      "from": "Hedra",
+      "to": "Lightspeed Venture Partners"
+    },
+    {
+      "id": 4915,
+      "from": "GumGum",
+      "to": "Morgan Stanley"
+    },
+    {
+      "id": 4973,
+      "from": "Twilio",
+      "to": "Morgan Stanley"
     }
   ]
 }

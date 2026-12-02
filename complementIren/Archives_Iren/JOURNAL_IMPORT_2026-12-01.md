@@ -196,3 +196,23 @@ Migration demandée des fiches marquées `Investor` vers la table `investors`, v
 
 Résultat : `enterprises` 4744 (dont −13 migrées, −34 suppressions manuelles), `investors` 214 → **222**,
 0 fiche `organization_type = Investor` restante. `PRAGMA integrity_check` ok.
+
+## 13. 2026-12-02 (fin d'après-midi) — Migration des investisseurs, 2e lot
+
+Nouvelles modifications manuelles (126 entrées `change_log` `unattributed`), puis migration des
+23 fiches marquées `Investor` via `scripts/migrate_investors_from_enterprises.js` (sauvegarde
+`database_2026-12-02_before_investor_migration_2.db`) :
+
+- **17 insertions** qualifiées (taxonomie §2.2) : L'ATTITUDE Ventures, Laude Ventures, Learn Capital,
+  Legend Capital, Lenovo Capital (Corporate VC/Lenovo), Lince Capital, MVP Ventures, Merieux Equity
+  Partners (PE), Michael Ovitz (Investisseur individuel), Morgan Stanley (Banque d'investissement),
+  MultiCare Capital Partners, Mythos Ventures, Wayfinder Ventures, Workday Ventures (Corporate
+  VC/Workday), Wuyuefeng Capital, Yuanjing Capital, LG Group (Holding / Conglomérat).
+- **6 fusions** vers des investisseurs existants : `Larry Ellison(42%)` → #92, `Lightspeed Venture
+  Partners` → #93, `Lux Capital` → #94, `Meritech Capital` → #99, `Millennium Management LLC
+  (1.26 %).` → #100, `l'Association Familiale Mulliez` → #159.
+- **44 partnerships** converties en participations ; Lightspeed #93 (Venture Capital) et
+  Larry Ellison #92 (Investisseur individuel) qualifiés au passage.
+
+Résultat : `enterprises` **4708**, `investors` **239**, 0 fiche `Investor` restante,
+`PRAGMA integrity_check` ok, `change_log` 1469 lignes.
