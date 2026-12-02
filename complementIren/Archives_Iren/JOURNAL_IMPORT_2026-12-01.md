@@ -261,3 +261,30 @@ sans `investor_type` (hors périmètre de la règle), à qualifier au fil de l'e
 (188 modifiées : 6 en statut 1, 8 en statut 2, 174 en statut 3), afin de repartir sur une revue
 manuelle complète de cette table. Nota : `investors` n'étant pas couverte par les triggers
 `change_log`, l'opération est tracée ici.
+
+## 17. 2026-12-02 (soir) — Complétion de la table investors (investor_complete.csv)
+
+Fichier utilisateur `complementIren/investor_complete.csv` : enrichissement des 443 lignes de
+l'export (jointure exacte par `name`). Application via `scripts/complete_investors_from_csv.py`
+(sauvegarde `database_2026-12-02_before_investors_completion.db`, audit
+`exports/investors_completion_audit.json`). Choix validés : descriptions conservées en français
+(dérogation à la convention anglais), AUM parsé en USD M dans `capital_investi`, renommages sobres.
+
+- **7 fusions de doublons** signalés par le fichier : `Sequioa Capital`→`Sequoia Capital`,
+  `JPMorgan Chase`→`JPMorgan`, `Norwest Venture Partners`→`Norwest` (renommé ensuite
+  `Norwest Venture Partners`), `Bosch Ventures` + `Robert Bosch Venture Capital`→`Bosch Venture
+  Capital`, `Baillie Gifford & Co.`→`Baillie Gifford & Co`, `Japan Trustee Services Bank`→
+  `Custody Bank of Japan`. `Morgan Stanley Investment` conservée comme filiale (renommée MSIM).
+- **22 renommages sobres** : fautes (`Y combinator`→`Y Combinator`), rebrandings réels
+  (`btov Partners`→`b2venture`, `Tikehau Ace Capital`→`Ace Capital Partners`,
+  `Wuyuefeng`→`SummitView Capital`, `Yuanjing`→`Vision Plus Capital`, `Hillhouse`→`Hillhouse
+  Investment`, `Saudi Aramco Entrepreneurship Ventures`→`Wa'ed Ventures`…). Les formes juridiques
+  longues proposées (« Alphabet Inc. »…) n'ont pas été adoptées (style de la base + clés de matching).
+- **443 fiches complétées** : pays et `investor_type` remplacés par le fichier (types mappés sur la
+  taxonomie §2.2 : + `Industriel stratégique`, `Gestionnaire d'actifs`, `Fonds souverain`,
+  `Accélérateur / Incubateur`, `Université / Recherche`…), descriptions (fill), capitalisation
+  (uniquement si l'entité est elle-même cotée, jamais la maison mère), AUM→`capital_investi`,
+  participations fusionnées, entités contrôlées→`acquisitions`.
+
+Résultat : `investors` **436** (443 − 7), **0 sans type, 0 sans pays, 0 sans description**,
+`PRAGMA integrity_check` ok. Export `exports/investors_export.csv` régénéré.
