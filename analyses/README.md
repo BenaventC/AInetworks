@@ -8,11 +8,14 @@ Ce dossier contient le notebook d'analyse principal et ses exports.
 analyses/
 ├── competition_analysis.ipynb
 ├── evolution_capitalisation_meta_google_nvidia.ipynb
+├── investor_network_map.ipynb
+├── investor_network_beamer.tex / .pdf
 ├── procrustes_alignment_analysis.ipynb
 ├── sector_positioning_ca.ipynb
 ├── semantic_similarity_analysis.ipynb
 ├── statistiques_entreprises.ipynb
 ├── value_concentration.ipynb
+├── assets/                 # logos de la présentation
 ├── exports/
 │   └── images/
 └── README.md
@@ -28,7 +31,7 @@ pip install pandas numpy matplotlib seaborn plotly umap-learn requests jupyter
 
 ## Notebooks
 
-Les notebooks sont en anglais pour les titres de graphiques et suivent une structure reproductible : chargement, contrôles, analyse, visualisation et exports.
+Les notebooks sont en anglais pour les titres de graphiques et suivent une structure reproductible : chargement, contrôles, analyse, visualisation et exports. Règle de rédaction : cellules courtes (une définition par cellule), chaque cellule de code précédée d'une cellule markdown expliquant ce qu'elle fait.
 
 - `competition_analysis.ipynb` : réseau de concurrence, communautés et cartes 2D.
 - `semantic_similarity_analysis.ipynb` : proximité sémantique des descriptions.
@@ -37,6 +40,7 @@ Les notebooks sont en anglais pour les titres de graphiques et suivent une struc
 - `statistiques_entreprises.ipynb` : qualité, couverture, pays et secteurs.
 - `evolution_capitalisation_meta_google_nvidia.ipynb` : évolution de capitalisation des grands acteurs technologiques.
 - `value_concentration.ipynb` : concentration cumulative de la capitalisation du Top 200.
+- `investor_network_map.ipynb` : graphe biparti orienté investisseurs → participations/ownership ; cartes PNG (taille = fonds gérés, couleur = zone géopolitique), exports CSV et GEXF. Une présentation Beamer dérivée est maintenue dans `investor_network_beamer.tex` (logos sous `assets/`).
 
 ## Notebook principal historique
 

@@ -116,7 +116,15 @@ Each profile was manually reviewed with AI-assisted tools:
 - consistency checks and anomaly detection,
 - preference for `NA` when uncertainty remains.
 
-### 5. Iterative Review of Major Actors
+### 5. Full Change Traceability
+
+Since December 2026, every write to the `enterprises` table is journaled in a `change_log` table
+through SQLite triggers: one row per creation, per modified field, and per deletion, with a
+timestamp, the originating script or source file, and a human-readable justification. Manual
+edits are captured too (source `unattributed`). Database backups are taken before every bulk
+operation, and each import batch is documented in audit files under `exports/`.
+
+### 6. Iterative Review of Major Actors
 
 Top companies (by capitalization or cumulative funding) received deeper iterative review:
 - repeated verification and enrichment passes,
@@ -124,7 +132,7 @@ Top companies (by capitalization or cumulative funding) received deeper iterativ
 - cross-checking of partnerships and competition relationships,
 - documented source arbitration when data conflicts appeared.
 
-### 6. Future Collaborative Maintenance
+### 7. Future Collaborative Maintenance
 
 The dataset is designed to evolve through focused contributions:
 - manual updates by country, market, or technology segment,
@@ -132,7 +140,7 @@ The dataset is designed to evolve through focused contributions:
 - review and validation process for updates,
 - source traceability and change documentation.
 
-### 7. Further developments
+### 8. Further developments
 
 - Automation of the agentic search process with solutions like LinkUp (including a question index)
 - Development of a judge module
@@ -177,9 +185,8 @@ The design goal is to **keep fine-grained labels while offering a coarse reading
 
 ## Latest Updates
 
-- **Recent data enrichment (Sep 2026)**: imported and reviewed new sectoral datasets, including 59 education-related records from the Blagomira Petkova group, while preserving existing records and filling only missing fields.
+- **December 2026 — traceability and investors consolidation**: every write to `enterprises` is now journaled in a `change_log` table (SQLite triggers, with per-script attribution); ~380 companies imported from seven research batches (aviation AI, video games, BI, neurotech, GEO marketing, photonics, robotics, AI data annotation, European AI ecosystem); the `investors` table was consolidated to 436 fully qualified records (type, country, description, AUM) with an investor → participations network map and a Beamer deck under `analyses/`.
 - **CB Insights AI 100 2026 import**: 81 new companies researched from public sources and added with traceable descriptions and source notes.
-- **Three-level sector ontology (Aug 2026)**: introduced labels, groups, and 12 domains, with derived `sector_domains` values and domain-based filtering in the UI.
-- **Investor data model**: added a dedicated `investors` table with investor type, invested capital, participations, and acquisitions.
-- **Exploration and data quality**: added the ranked Data Explorer and standardized financial values in USD millions, alongside systematic coverage improvements for company descriptions and countries.
+- **Three-level sector ontology (Aug 2026)**: labels, groups, and 12 domains, with derived `sector_domains` values and domain-based filtering in the UI.
+- **Investor data model**: dedicated `investors` table with investor type, invested capital, participations, and acquisitions.
 

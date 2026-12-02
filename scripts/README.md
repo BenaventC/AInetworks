@@ -36,6 +36,7 @@ Les scripts s'appuient sur quatre modules communs plutôt que de redupliquer leu
 | `import_af_complements.js` | oui | Importe un ou plusieurs CSV passés avec `--source`, ignore les sources identiques et écrit un audit sous `exports/`. |
 | `import_complement_iren.py` | oui | Importe les CSV/XLSX de `complementIren/` (aéronautique, jeux vidéo, BI, neurosciences, GEO, photonique, robotique, data annotation) avec données curées, remplissage des champs vides et remplacements justifiés. Audit sous `exports/`. |
 | `import_europe_ai_infographic.py` | oui | Importe les entités de l'infographie « L'Europe a tous les atouts pour réussir en matière d'IA » depuis `complementIren/europe_ai_atouts_infographie.csv` (transcription de l'image) : créations uniquement, entreprises → `enterprises`, fonds → `investors`. |
+| `complete_investors_from_csv.py` | oui | Complète la table `investors` depuis `complementIren/investor_complete.csv` (pays, types mappés sur la taxonomie §2.2, descriptions, AUM→`capital_investi`, participations), fusionne les doublons signalés et applique les renommages sobres. Audit sous `exports/`. |
 
 ### Journalisation des modifications
 

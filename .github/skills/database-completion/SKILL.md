@@ -9,13 +9,23 @@ This skill governs durable updates to the project's `enterprises` and `investors
 
 ## Data Rules
 
-- Keep operational entities in `enterprises` and capital-deploying entities in `investors`. Resolve ambiguous cases with `conventions.md` before writing.
+- Keep operational entities in `enterprises` and capital-deploying entities in `investors`. Resolve ambiguous cases with `conventions.md` before writing. An enterprise whose name contains "venture" or "capital" is an investor to migrate (watch for operational false positives).
 - Resolve the canonical entity before importing. Compare normalized names, inspect close variants, and record ambiguous matches instead of merging automatically.
-- Store project data in English: `country`, `headquarter_city`, sector labels, and descriptions. New descriptions should be factual English text of at least 70 characters.
+- Store project data in English: `country`, `headquarter_city`, sector labels, and descriptions. New descriptions should be factual English text of at least 70 characters. Exception: `investors.description` is maintained in French (owner decision, 2026-12).
 - Store unknown values as `NULL` in the database or `NA` in working files. Never infer an unconfirmed fact.
-- Store monetary values as numeric USD millions. Use `enterprise_metrics_history` with indicator `capitalization` and unit `usd_m` for historical values.
+- Store monetary values as numeric USD millions. Use `enterprise_metrics_history` with indicator `capitalization` and unit `usd_m` for historical values. Never store a parent group's market cap on a subsidiary or division record.
 - Keep `is_validated = 3` for automatically imported records until human or higher-confidence validation is available.
 - Preserve existing values by default. Replace a value only when a more reliable and more recent source justifies it.
+
+## Change Log
+
+Every write to `enterprises` is journaled automatically by SQLite triggers into `change_log`
+(one row per creation, per modified business field, per deletion). Scripts must attribute their
+writes by setting `change_log_context` before writing and resetting it afterwards — use
+`set_context` / `reset_context` from `scripts/setup_change_log.py` (works for Node scripts too,
+since the context lives in the database). Unattributed writes are logged as `unattributed`;
+that is the expected signature of direct manual edits. The `investors` table is not covered by
+triggers: trace its bulk changes through audit files under `exports/` and the project journal.
 
 ## Sources and Prioritization
 
@@ -54,6 +64,7 @@ Apply the same workflow to external CSVs, research batches, and relation-derived
 5. For existing records, fill missing fields only unless the source-priority policy explicitly supports replacement. Never erase existing values because the source is blank.
 6. Keep provenance and field-level decisions in an audit file. Preserve research files used to justify the import.
 7. Run the preview again after applying. A replayable import should produce zero new creations and zero new updates.
+8. Applied source files are moved to `complementIren/Archives_Iren/`; import scripts must keep a read fallback to that folder so imports stay replayable after archiving.
 
 The maintained CSV utility is `scripts/import_af_complements.js`; it previews by default and applies with `--apply`. Other utilities are documented in `scripts/README.md` and should not be copied into this skill as a second inventory.
 
@@ -65,7 +76,8 @@ After applying a database update:
 2. Run `PRAGMA integrity_check` and compare the main table counts before and after the operation.
 3. Inspect a sample of created and updated records through SQLite or the API.
 4. Check `git status` and stage only files belonging to the update. Preserve unrelated user changes.
-5. Commit and push the database and durable audit or script changes. Confirm that the local branch is clean and synchronized with the remote.
+5. Record the operation in the root `JOURNAL.md` (date, scope, script, volumes, backup, commit) — mandatory for any change to the database or to the analysis notebooks.
+6. Commit and push the database and durable audit or script changes. Confirm that the local branch is clean and synchronized with the remote.
 
 The local repository and its `database.db` are the source of truth for publication. Do not add one-off patches, temporary filenames, or session-specific observations to this skill.
 

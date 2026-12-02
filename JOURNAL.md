@@ -1,0 +1,65 @@
+# Journal des modifications — base & notebooks
+
+Journal de bord du projet *Réseaux d'acteurs IA*. **Toute modification de la base
+(`database.db`) ou des notebooks d'analyse doit y être consignée** : date, objet,
+script ou méthode, volumes touchés, sauvegarde et commit associés.
+
+Compléments de traçabilité :
+- table `change_log` en base : journal automatique champ par champ des écritures sur `enterprises` ;
+- audits détaillés par lot sous `exports/` ;
+- journal historique des imports complementIren (nov.–déc. 2026) :
+  [`complementIren/Archives_Iren/JOURNAL_IMPORT_2026-12-01.md`](complementIren/Archives_Iren/JOURNAL_IMPORT_2026-12-01.md).
+
+Format d'une entrée :
+
+```markdown
+## AAAA-MM-JJ — Titre court
+**Objet** : base | notebook | les deux
+**Opération** : description concise (script utilisé, volumes, décisions notables)
+**Sauvegarde / audit** : fichier(s)
+**Commit** : hash
+```
+
+---
+
+## 2026-12-02 — Consolidation du projet
+
+**Objet** : base, notebooks, documentation
+
+**Opération** :
+- mise à jour de la documentation : skill `database-completion` (règles `change_log`,
+  venture/capital → investors, archivage `Archives_Iren`, exception descriptions FR des
+  investisseurs), `README.md` (traçabilité, mises à jour déc. 2026), `analyses/README.md`
+  (notebook réseau investisseurs + Beamer, règle de rédaction des notebooks),
+  `scripts/README.md` (nouveaux scripts d'import et de complétion) ;
+- création du présent journal pérenne ;
+- purge des fichiers accessoires (audits obsolètes `google_entity_replacement_audit[_v2].csv`,
+  snapshot `entreprises_sans_description.csv`), archivage de `investor_complete.csv` dans
+  `complementIren/Archives_Iren/`, `.gitignore` enrichi (auxiliaires LaTeX, fichiers temporaires) ;
+- vérification de cohérence scripts ↔ base ↔ notebooks :
+  - 6 scripts Python et 15 scripts Node compilent sans erreur ;
+  - `PRAGMA integrity_check` : ok ; aucun mojibake ; aucun doublon investisseur ;
+  - rejeu des aperçus : `import_complement_iren` 0 création (2 fill résiduels = champs vidés
+    manuellement, non réappliqués), `import_europe_ai_infographic` 0/0,
+    `migrate_investors_from_enterprises` 0 candidat, `backfill_sector_domains` 0 à mettre à jour ;
+  - requêtes SQL des notebooks conformes au schéma (seuls faux positifs : CTE `base`) ;
+- **fusion du doublon `meta` (id 19, stub) → `Meta` (id 1668)** : champ `participation`
+  (Scale AI) reporté, 2 partnerships réaffectés, stub supprimé — tracé dans `change_log`
+  (source `consolidation_meta_merge`), sauvegarde `database_before_meta_merge_2026-12-02.db`.
+
+**Point ouvert** : 27 labels sectoriels hors ontologie (ex. `Communication` ×28, `Sport` ×4,
+`AI Automation` ×7) hérités d'imports antérieurs — à rapprocher de `public/sector_ontology.csv`
+lors d'un prochain chantier éditorial (liste affichée par `backfill_sector_domains.js`).
+
+**État de la base** : 4 423 entreprises · 436 investisseurs · `change_log` ~2 060 lignes.
+
+**Commit** : voir historique du 2026-12-02.
+
+## 2026-12-01 → 2026-12-02 — Rappel des opérations antérieures
+
+Sept lots d'imports (aviation IA, jeux vidéo, BI, neurosciences, GEO, photonique, robotique,
+data annotation, infographie Europe IA, ~+380 entreprises), installation du `change_log`
+(triggers SQLite), migrations des investisseurs vers la table `investors` (443 → 436 après
+fusions), complétion intégrale des investisseurs (types, pays, descriptions, AUM), notebook
+`investor_network_map.ipynb` et présentation Beamer. Détail complet :
+[`complementIren/Archives_Iren/JOURNAL_IMPORT_2026-12-01.md`](complementIren/Archives_Iren/JOURNAL_IMPORT_2026-12-01.md).

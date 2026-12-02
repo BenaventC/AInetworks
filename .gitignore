@@ -22,3 +22,13 @@ archives/HPV-*.jpg
 # Sauvegardes locales de la base et documents de reference non redistribuables
 database_backups/
 archives/*.pdf
+
+# LaTeX auxiliaries
+*.aux
+*.toc
+*.nav
+*.snm
+analyses/*.log
+analyses/_nbconvert*
+analyses/_latex*
+# local database backups
