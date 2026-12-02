@@ -171,6 +171,15 @@ Creative Commons Attribution 4.0 International (CC BY 4.0). You may share and ad
 proper attribution, including a reference to `BenaventC/AInetworks` and an indication of
 changes.
 
+## Contributors
+
+The database is enriched and reviewed with the contribution of the students of:
+
+- **Master 116 — IREN (Industries de Réseau et Économie Numérique)**, Université Paris
+  Dauphine-PSL <!-- LinkedIn: add page URL -->
+- **Master 101 — Stratégie & Organisation**, Université Paris Dauphine-PSL
+  <!-- LinkedIn: add page URL -->
+
 ## Acknowledgments
 
 Thanks to all contributors and public sources that supported data collection,
