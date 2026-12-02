@@ -32,7 +32,11 @@ Format d'une entrée :
 - deux corrections de robustesse apportées au notebook (cellule d'étiquetage des
   communautés) : les labels de secours dupliqués sont rendus uniques par suffixe en
   chiffres romains, et la palette de couleurs boucle si le nombre de communautés dépasse
-  le nombre de couleurs discrètes (84 > 72 désormais) ; cellule markdown explicative mise à jour ;
+  le nombre de couleurs discrètes ; cellule markdown explicative mise à jour ;
+- **fusion douce des micro-communautés** : les communautés de moins de 5 acteurs sont
+  absorbées itérativement par la communauté au centroïde 2D le plus proche
+  (84 → 59 communautés, toutes ≥ 5 acteurs), méthode tracée dans `community_method`
+  (`+soft_merge(min_size=5)`) ;
 - exports régénérés (`competition_map_2d_voronoi.png/html`, cartes k-means, CSV d'audit) ;
 - image d'en-tête du `README.md` actualisée (cache-buster `?v=20261202`).
 
