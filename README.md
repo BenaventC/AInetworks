@@ -6,187 +6,172 @@
   </a>
 </p>
 
-<p align="center"><em>2D competition map of AI actors with Voronoi community regions (click to open the interactive version).</em></p>
+<p align="center"><em>2D competition map of AI actors (click to open the interactive version).</em></p>
 
-This repository contains an AI actor exploration project, including company relationships, partnerships, sectors, and analysis exports.
+An open, documented database of the artificial-intelligence ecosystem - the companies and
+organizations that make it, the investors that fund it, and the relationships that connect
+them - together with ready-to-use analyses and a simple local interface to explore it all.
 
-## Goal
+## What is in the database
 
-Provide an open working base to:
+- **~4,400 companies and organizations**: name, country, sector, description, and financial
+  signals (capitalization, funding, revenue, employees) when available.
+- **~440 investors**: type (VC, sovereign fund, corporate, etc.), country, assets under
+  management, and portfolio companies.
+- **Thousands of relationships**: partnerships, competition links, and investments.
+- A **controlled sector vocabulary** at three levels (56 fine-grained labels, grouped into
+  12 broad domains) so you can read the data at the granularity you need
+  ([`public/sector_ontology.csv`](public/sector_ontology.csv)).
 
-- map AI companies and organizations,
-- document competitive positions, partnership networks, and financial signals,
-- produce local analyses and structured exports,
-- enable simple exploration through a local web interface.
+Everything lives in a single SQLite file, `database.db`, at the root of the repository.
 
-## Repository Content
+### Database structure
 
-- local web application: Express server and web UI,
-- data and exports: companies, partnerships, analysis outputs,
-- scripts for cleaning, normalization, and enrichment,
-- analysis notebooks.
+```mermaid
+erDiagram
+    ENTERPRISES {
+        int     id PK
+        text    name
+        text    country
+        text    sector "controlled labels, max 5"
+        text    description
+        real    capitalization "USD millions"
+        real    funds_raised "USD millions"
+        text    main_investors
+        text    main_competitors
+        text    strategic_partnerships
+    }
+    INVESTORS {
+        int     id PK
+        text    name
+        text    investor_type "VC, sovereign fund, corporate..."
+        text    country
+        real    capital_investi "AUM, USD millions"
+        text    participations "minority stakes"
+        text    acquisitions "majority stakes"
+    }
+    PARTNERSHIPS {
+        int     id PK
+        int     enterprise1_id FK
+        int     enterprise2_id FK
+        text    partnership_type
+        real    value_millions
+    }
+    ENTERPRISE_METRICS_HISTORY {
+        text    enterprise_name
+        text    indicator "e.g. capitalization"
+        int     year
+        real    value
+    }
+    CHANGE_LOG {
+        int     enterprise_id
+        text    field
+        text    old_value
+        text    new_value
+        text    source "originating script or user"
+    }
+    ENTERPRISES ||--o{ PARTNERSHIPS : "linked pairs"
+    ENTERPRISES ||--o{ ENTERPRISE_METRICS_HISTORY : "yearly metrics"
+    ENTERPRISES ||--o{ CHANGE_LOG : "every change journaled"
+    INVESTORS }o--o{ ENTERPRISES : "participations and acquisitions"
+```
 
-## Quick Start
+In short: `enterprises` and `investors` are the two entity tables; `partnerships` connects
+companies to each other; `enterprise_metrics_history` keeps yearly financial values; and
+`change_log` automatically records every change made to a company record.
 
-Requirements:
+## How the database is built
 
-- Node.js 18+
-- npm
-- the project database `database.db` at the repository root
+The dataset is the product of an iterative, documented process rather than a one-shot
+scrape. Five steps, repeated batch after batch:
 
-### Local Installation
+1. **Collect.** Public lists are merged: Forbes AI 50, CB Insights AI 100, Crunchbase,
+   regional and thematic lists, Wikipedia categories, market-capitalization rankings, plus
+   curated research batches on specific segments (robotics, photonics, neurotech, video
+   games, AI data annotation...).
+2. **Clean.** Names, countries, and cities are normalized; duplicates and spelling variants
+   are merged into one canonical record per entity.
+3. **Enrich.** Missing fields are completed through AI-assisted research, company by
+   company, always keeping the sources consulted. A fact that cannot be confirmed stays
+   empty: the project prefers an honest `NA` to a guess.
+4. **Review.** Every profile gets a human pass; the biggest actors get repeated, deeper
+   review, with documented arbitration when sources disagree.
+5. **Trace.** Every change to the database is recorded - a change log inside the database
+   itself, audit files for each import batch, backups before any large operation, and a
+   human-readable [`JOURNAL.md`](JOURNAL.md). The construction of the base is therefore
+   auditable and replayable.
+
+Two rules govern all writes: never overwrite a value without a more reliable and more
+recent source, and keep the provenance of every fact.
+
+## What you can analyse with it
+
+The [`analyses/`](analyses/) folder contains ready-made notebooks; their maps, tables, and
+images are exported to [`analyses/exports/`](analyses/exports/). Among the questions the
+base lets you explore:
+
+- **Who competes with whom?** A competition network of the AI field, with communities and
+  2D maps (`competition_analysis.ipynb`).
+- **Who funds whom?** The investment network linking investors to their participations and
+  acquisitions - a bipartite map where node size reflects funds under management and color
+  the geopolitical zone (`investor_network_map.ipynb`, with a companion slide deck).
+- **How do actors position themselves?** Semantic similarity of company descriptions and
+  sector positioning across the 12 domains (`semantic_similarity_analysis.ipynb`,
+  `sector_positioning_ca.ipynb`).
+- **Where is the value?** Concentration of market capitalization, evolution of the largest
+  actors over time, and descriptive statistics of the whole base
+  (`value_concentration.ipynb`, `evolution_capitalisation_meta_google_nvidia.ipynb`,
+  `statistiques_entreprises.ipynb`).
+
+Notebook conventions are described in [`analyses/README.md`](analyses/README.md).
+
+## Explore it yourself
+
+A small local web application lets you browse companies, investors, and relationships.
 
 ```bash
 git clone https://github.com/BenaventC/AInetworks.git
 cd AInetworks
 npm install
-```
-
-### Run Locally
-
-```bash
 npm start
 ```
 
-The app is available at http://localhost:3000.
+Then open http://localhost:3000 (requires Node.js 18+; `database.db` must be at the
+repository root). Press Ctrl+C to stop the server.
 
-The application expects `database.db` to be present at the repository root. The server applies compatible schema migrations at startup; keep a backup before applying substantial database changes.
-
-### Local Usage
-
-1. Open http://localhost:3000 in your browser.
-2. Explore the local project interface.
-3. Press Ctrl+C in the terminal to stop the server.
-
-## Project Structure
+## Repository map
 
 ```text
 .
-├── server.js
-├── public/
-│   ├── index.html          # main UI (enterprises, investors, relationships)
-│   ├── data-explorer.html  # ranked exploration page (all entities by valuation)
-│   ├── app.js
-│   └── styles.css
-├── analyses/
-├── scripts/
-├── archives/
-└── exports/
+|-- database.db        # the data (SQLite)
+|-- server.js          # local web app
+|-- public/            # web UI + sector ontology
+|-- analyses/          # notebooks, exports, slide deck
+|-- scripts/           # maintenance and import utilities
+|-- exports/           # audits and research files
+|-- JOURNAL.md         # log of changes to the base and notebooks
+|-- conventions.md     # data conventions
 ```
 
-## Analyses
+Data-maintenance utilities are documented in [`scripts/README.md`](scripts/README.md) and
+project conventions in [`conventions.md`](conventions.md).
 
-The [`analyses/`](analyses/) folder contains notebooks for competition mapping, semantic similarity, sector positioning, company statistics, and financial evolution. Their generated tables, maps, and images are available in [`analyses/exports/`](analyses/exports/).
+## Limitations
 
-Detailed notebook conventions are documented in [`analyses/README.md`](analyses/README.md). Data preparation and maintenance utilities are grouped in [`scripts/`](scripts/), with project conventions described in [`conventions.md`](conventions.md).
-
-## Dataset Construction Methodology
-
-The database was built through an iterative six-step process.
-
-### 1. Multi-source Compilation
-
-Initial data was assembled by merging multiple AI company lists:
-- international lists: Forbes AI 50, CB Insights AI 100, Crunchbase AI startups,
-- regional lists: AI Startups Europe, Sifted AI 100, country-level lists,
-- unicorn and high-capitalization sources: CompaniesMarketCap and market data,
-- Wikipedia sources: AI company categories and thematic pages.
-
-### 2. Cleaning and Deduplication
-
-Compiled lists were cleaned with automated scripts:
-- company-name deduplication (spelling variants, case, diacritics),
-- normalization of geographic fields (countries, cities),
-- harmonization of partner, competitor, and investor names,
-- duplicate removal and record consolidation.
-
-### 3. Automated Enrichment
-
-Missing fields were enriched with GitHub Copilot-assisted research, in two separate phases:
-
-- **research**: web sources are read company by company and written to JSON working files under `exports/research/`, each record keeping its `sources` and `confidence_notes`; any field not confirmed by a consulted page stays `null`,
-- **application**: a distinct script writes to the database in a single transaction, filling only missing values and never overwriting an existing one without a more reliable and more recent source.
-
-This separation makes research replayable and auditable, and keeps every arbitration traceable for manual review.
-
-### 4. Systematic Manual Review
-
-Each profile was manually reviewed with AI-assisted tools:
-- additional verification and correction of key fields,
-- consistency checks and anomaly detection,
-- preference for `NA` when uncertainty remains.
-
-### 5. Full Change Traceability
-
-Since December 2026, every write to the `enterprises` table is journaled in a `change_log` table
-through SQLite triggers: one row per creation, per modified field, and per deletion, with a
-timestamp, the originating script or source file, and a human-readable justification. Manual
-edits are captured too (source `unattributed`). Database backups are taken before every bulk
-operation, and each import batch is documented in audit files under `exports/`.
-
-### 6. Iterative Review of Major Actors
-
-Top companies (by capitalization or cumulative funding) received deeper iterative review:
-- repeated verification and enrichment passes,
-- continuous updates based on new information,
-- cross-checking of partnerships and competition relationships,
-- documented source arbitration when data conflicts appeared.
-
-### 7. Future Collaborative Maintenance
-
-The dataset is designed to evolve through focused contributions:
-- manual updates by country, market, or technology segment,
-- student and academic contributions on scoped subsets,
-- review and validation process for updates,
-- source traceability and change documentation.
-
-### 8. Further developments
-
-- Automation of the agentic search process with solutions like LinkUp (including a question index)
-- Development of a judge module
-- Database expansion through systematic processing of Competitors, Investors, and Partners fields
-- Processing of historical data
-- Graphical and statistical visualizations
-
-
-## Disclaimer
-
-At this stage, the data is not yet complete or fully validated; this is an ongoing process focused on the 200 companies with the highest market capitalization and fundraising levels.
-
-This project compiles research data from multiple sources. Information may be incomplete, outdated, partial, or inaccurate.
-
-No guarantee is provided regarding completeness, precision, or validity. For professional, academic, or commercial use, verify critical information against primary sources.
-
-When information is uncertain, the project prefers `NA` over unverified assumptions.
+The data is a work in progress: the effort focuses first on the ~200 companies with the
+highest capitalization and funding. Information compiled from public sources may be
+incomplete, outdated, or inaccurate, and no guarantee is given. For professional, academic,
+or commercial use, verify critical facts against primary sources. When uncertain, the
+project records `NA` rather than an unverified assumption.
 
 ## License
 
-All repository content, including data, exports, analyses, and documents, is released under Creative Commons Attribution 4.0 International (CC BY 4.0).
-
-You may share and adapt the content with proper attribution, including a reference to `BenaventC/AInetworks` and indication of changes.
+All repository content - data, exports, analyses, and documents - is released under
+Creative Commons Attribution 4.0 International (CC BY 4.0). You may share and adapt it with
+proper attribution, including a reference to `BenaventC/AInetworks` and an indication of
+changes.
 
 ## Acknowledgments
 
-Thanks to all contributors and public sources that supported data collection, normalization, and enrichment.
-
-## Sector Ontology
-
-Sectors are described at three levels of granularity, all defined in a single editable file, [`public/sector_ontology.csv`](public/sector_ontology.csv).
-
-| Level | Column | Count | Purpose |
-|-------|--------|-------|---------|
-| Label | `canonical_label` | 56 | The only values allowed in `enterprises.sector` (max 5 per company) |
-| Group | `group` | 6 | Inherited intermediate level |
-| Domain | `domain` | 12 | Meta level used for filtering and aggregation |
-
-The design goal is to **keep fine-grained labels while offering a coarse reading**. Rather than merging labels to simplify a chart, aggregate at the domain level.
-
-`enterprises.sector_domains` is a derived field maintained from the controlled sector vocabulary. The ontology and its aliases are defined in [`public/sector_ontology.csv`](public/sector_ontology.csv); the server keeps derived values aligned when data changes.
-
-## Latest Updates
-
-- **December 2026 — traceability and investors consolidation**: every write to `enterprises` is now journaled in a `change_log` table (SQLite triggers, with per-script attribution); ~380 companies imported from seven research batches (aviation AI, video games, BI, neurotech, GEO marketing, photonics, robotics, AI data annotation, European AI ecosystem); the `investors` table was consolidated to 436 fully qualified records (type, country, description, AUM) with an investor → participations network map and a Beamer deck under `analyses/`.
-- **CB Insights AI 100 2026 import**: 81 new companies researched from public sources and added with traceable descriptions and source notes.
-- **Three-level sector ontology (Aug 2026)**: labels, groups, and 12 domains, with derived `sector_domains` values and domain-based filtering in the UI.
-- **Investor data model**: dedicated `investors` table with investor type, invested capital, participations, and acquisitions.
-
+Thanks to all contributors and public sources that supported data collection,
+normalization, and enrichment.
