@@ -8,7 +8,7 @@
 \usepackage{lmodern}
 \usepackage{booktabs}
 \usepackage{graphicx}
-\graphicspath{{exports/images/}}
+\graphicspath{{exports/images/}{assets/}}
 
 \usetheme{Madrid}
 \usecolortheme{seahorse}
@@ -24,6 +24,10 @@
 \author[C. Benavent]{Christophe Benavent}
 \institute[Dauphine--PSL]{Université Paris Dauphine -- PSL}
 \date{Décembre 2026}
+\titlegraphic{%
+  \includegraphics[height=0.75cm]{logo_dauphine_psl.png}\hspace{2em}%
+  \raisebox{0.05cm}{\includegraphics[height=0.65cm]{logo_acss_psl.pdf}}%
+}
 
 \begin{document}
 
@@ -65,6 +69,39 @@
 \end{frame}
 
 % ---------------------------------------------------------------- 3
+\begin{frame}{La base \emph{Réseaux d'acteurs IA} : méthodologie}
+  \begin{columns}[T]
+    \begin{column}{0.52\textwidth}
+      \textbf{Construction incrémentale}
+      \begin{itemize}
+        \item imports par lots : CSV de recherche documentaire, fichiers
+          étudiants, infographies transcrites — toujours en
+          \emph{aperçu~$\rightarrow$~application} ;
+        \item conventions strictes : séparation opérateurs / investisseurs
+          (activité principale), ontologie sectorielle contrôlée (56 labels),
+          montants en M\$, textes en anglais ;
+        \item noms canoniques : fusion systématique des doublons et variantes.
+      \end{itemize}
+    \end{column}
+    \begin{column}{0.44\textwidth}
+      \textbf{Qualité et traçabilité}
+      \begin{itemize}
+        \item journal \texttt{change\_log} en base (triggers SQLite) : chaque
+          création, modification ou suppression est horodatée, attribuée et
+          justifiée ;
+        \item sauvegardes avant chaque lot ; contrôles d'intégrité et
+          d'encodage ;
+        \item statut de validation par fiche (\texttt{is\_validated}), revue
+          humaine en continu.
+      \end{itemize}
+      \begin{block}{Volumes (déc. 2026)}
+        \small 4~424 entreprises · 436 investisseurs · $\sim$2~000 partenariats
+      \end{block}
+    \end{column}
+  \end{columns}
+\end{frame}
+
+% ---------------------------------------------------------------- 4
 \begin{frame}{Méthode et encodage visuel}
   \begin{columns}[T]
     \begin{column}{0.5\textwidth}
