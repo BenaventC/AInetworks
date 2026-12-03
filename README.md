@@ -12,6 +12,11 @@ An open, documented database of the artificial-intelligence ecosystem - the comp
 organizations that make it, the investors that fund it, and the relationships that connect
 them - together with ready-to-use analyses and a simple local interface to explore it all.
 
+> [!WARNING]
+> ⚠️ **Database under construction.** The content is being built and reviewed iteratively:
+> coverage is uneven, many records are incomplete or awaiting validation, and errors may
+> remain. Verify any critical fact against primary sources before reusing it.
+
 ## What is in the database
 
 - **~4,400 companies and organizations**: name, country, sector, description, and financial

@@ -4,6 +4,27 @@ Journal de bord du projet *Réseaux d'acteurs IA*. **Toute modification de la ba
 (`database.db`) ou des notebooks d'analyse doit y être consignée** : date, objet,
 script ou méthode, volumes touchés, sauvegarde et commit associés.
 
+## 2026-12-03 — Qualification des 77 nouveaux investisseurs
+
+**Objet** : base
+
+**Opération** :
+- qualification complète des 77 investisseurs issus du tri du matin : `investor_type`
+  (taxonomie §2.2), pays lorsqu'il est notoire (70/77 ; 7 laissés NULL par prudence),
+  `ownership` pour les bras de groupes (a16z, Blackstone, Burda, OMERS, SoftBank, SEEK,
+  Point72, Northwell, University of California), descriptions factuelles en français
+  (≥ 70 caractères), `is_validated = 0` ;
+- renommages de propreté : `Carma Fund`, `Energy Impact Partners`,
+  `Golden Angels Investors`, `Scott Johnston` ;
+- **fusion** du doublon `Morgan Stanley Investment` (#489) → `Morgan Stanley Investment
+  Management` (#103), participations concaténées ;
+- contrôles : 0 investisseur sans type, 0 mojibake, `integrity_check` ok.
+- README : ajout d'un encart d'avertissement « base en construction » (admonition ⚠️).
+
+**État de la base** : 4 321 entreprises · 512 investisseurs (100 % typés).
+**Audit** : `exports/investors_qualification_audit_2026-12-03.json`.
+**Commit** : voir historique du 2026-12-03.
+
 ## 2026-12-03 — Tri investisseurs de la liste « sans description »
 
 **Objet** : base
