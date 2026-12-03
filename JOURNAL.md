@@ -19,7 +19,12 @@ script ou méthode, volumes touchés, sauvegarde et commit associés.
   `is_validated=3`, secteur laissé vide (à rapprocher de l'ontologie) ;
 - **14 fill-updates** (Palantir, Saab, Boeing, Lockheed Martin, Airbus, Thales, Safran,
   Northrop…) : villes, résultats nets, partenariats, caps manquantes ;
-- rejeu : 0/0 ; `integrity_check` ok ; 0 mojibake.
+- rejeu : 0/0 ; `integrity_check` ok ; 0 mojibake ;
+- **qualification sectorielle** des 29 créations dans la foulée : labels canoniques de
+  l'ontologie (Defence, Aerospace, Naval, Drone & UAV, IT & Security, Industrial &
+  Manufacturing, R&D…), max 5 par fiche, vérifiés contre `sector_ontology.csv` ;
+  `sector_domains` régénéré (29 fiches), tracé dans `change_log`
+  (`ise_defense_sector_qualification`).
 
 **État de la base** : 4 372 entreprises.
 **Audit** : `exports/ise_final_database_import_audit.json`.
