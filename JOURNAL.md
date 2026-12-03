@@ -4,6 +4,26 @@ Journal de bord du projet *Réseaux d'acteurs IA*. **Toute modification de la ba
 (`database.db`) ou des notebooks d'analyse doit y être consignée** : date, objet,
 script ou méthode, volumes touchés, sauvegarde et commit associés.
 
+## 2026-12-03 — Import du lot ISE PharmaTech (30 entreprises)
+
+**Objet** : base
+
+**Opération** :
+- import du lot de recherche ISE PharmaTech (`ISE_bdd_PharmaTech_30_entreprises.csv`,
+  CSV point-virgule FR, montants en Md$ convertis en M$, note PDF jointe) via le nouveau
+  script rejouable `scripts/import_pharmatech_ise.py` ;
+- **22 créations** (Veeva, Danaher, QIAGEN, Sartorius, Lonza, Certara, Clarivate, ICON,
+  Medpace, Evotec, Eurofins…) avec descriptions anglaises curées, secteurs canoniques,
+  cap/CA/résultat, villes, investisseurs/concurrents/partenaires, `is_validated=3` ;
+- **8 fill-updates** sur fiches existantes (Thermo Fisher, Illumina, IQVIA, Phreesia,
+  Doximity, Dassault Systèmes, Schrödinger, Tempus AI) ;
+- `sector_domains` régénéré (22 fiches) ; rejeu : 0/0 ; `integrity_check` ok ;
+  sources (CSV + PDF) archivées dans `Archives_Iren/` avec fallback vérifié.
+
+**État de la base** : 4 343 entreprises.
+**Audit** : `exports/pharmatech_ise_import_audit.json`.
+**Commit** : voir historique du 2026-12-03.
+
 ## 2026-12-03 — Import du complément Gemini, lot 3
 
 **Objet** : base
