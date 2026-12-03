@@ -4,6 +4,28 @@ Journal de bord du projet *Réseaux d'acteurs IA*. **Toute modification de la ba
 (`database.db`) ou des notebooks d'analyse doit y être consignée** : date, objet,
 script ou méthode, volumes touchés, sauvegarde et commit associés.
 
+## 2026-12-03 — Migration des fiches requalifiées Investor (salve 2)
+
+**Objet** : base
+
+**Opération** :
+- migration des 32 fiches marquées `organization_type='Investor'` : **20 insertions**
+  (Bezos Expeditions, Blackstone, BoxGroup, IVP, Jane Street, Janus Henderson, NEA,
+  NFX, NFDG, Norges Bank, UPMC Enterprises, yabeo…) et **12 fusions** (Benchmark,
+  BlackRock, Deutsche Bank, Felicis, Franklin Templeton, Frst, FundersClub,
+  India Quotient, Renaissance Technologies, Xavier Niel, + Fidelity→FMR et
+  Norwest→Norwest Venture Partners fusionnés de force), 45 relations reprises ;
+- Blackstone (groupe) volontairement créé distinct de son véhicule
+  `Blackstone Innovations Investments` ; renommage de propreté `NIBC Bank` ;
+- qualification immédiate des 20 nouveaux : type, pays, `ownership` (JLL, UPMC,
+  Blackstone pour NIBC), descriptions FR, `is_validated=0` ;
+- rejeu : 0 candidat ; `integrity_check` ok ; table 100 % typée.
+
+**État de la base** : 4 257 entreprises · 538 investisseurs.
+**Sauvegarde / audit** : `database_backups/database_before_investor_migration_20261203_1505.db`,
+`exports/investor_migration_audit.json`, `exports/investors_qualification_audit_2026-12-03c.json`.
+**Commit** : voir historique du 2026-12-03.
+
 ## 2026-12-03 — Migration des fiches requalifiées Investor (salve manuelle)
 
 **Objet** : base

@@ -1,42 +1,14 @@
 {
-  "generated_at": "2026-12-03T10:24:20.470Z",
+  "generated_at": "2026-12-03T14:05:58.408Z",
   "applied": true,
   "candidates": [
     {
-      "enterprise_id": 3123,
-      "name": "Berkshire Hathaway",
+      "enterprise_id": 3070,
+      "name": "Benchmark",
       "action": "merge",
-      "investor_id": 19,
+      "investor_id": 18,
       "investor_type": null,
-      "participations": "Apple, IBM, Alphabet, NVIDIA, Bank of America, American Express, Coca-Cola, Chevron, BYD, Snowflake (ex-position), Itochu",
-      "fields": [
-        "founded_year",
-        "main_competitors",
-        "participations"
-      ]
-    },
-    {
-      "enterprise_id": 3453,
-      "name": "GIM Marcel Dassault",
-      "action": "merge",
-      "investor_id": 62,
-      "investor_type": null,
-      "participations": "AMI, Dassault Aviation (~65%), Dassault Systèmes (~40%), Figaro Groupe, Artcurial, BioMérieux, AMI Labs, Dassault Systèmes(Projet Living Heart / Living Lung), Dassault Aviation",
-      "fields": [
-        "founded_year",
-        "revenue_millions",
-        "main_competitors",
-        "company_status",
-        "participations"
-      ]
-    },
-    {
-      "enterprise_id": 3690,
-      "name": "General Atlantic",
-      "action": "merge",
-      "investor_id": 64,
-      "investor_type": null,
-      "participations": "Ant Group, ByteDance, Anthropic, Shein, Airbnb, Adyen, Wiz, Doctolib, PathAI, Incode Technologies(États-Unis), ByteDance(Seedance), Mu Sigma, Biofourmis, Quizlet, Doctor On Demand",
+      "participations": "Cerebras, DeepL, OLLAMA, Sierra (Bret Taylor), Fireworks AI, LangChain, Uber, Twitter, Snap, Discord, Mercor, Amplitude, Elastic, Seesaw, Sierra, Discord( distribution), Anysphere(Cursor), Clickhouse(100%), One Medical, Silver Peak",
       "fields": [
         "founded_year",
         "main_competitors",
@@ -45,43 +17,12 @@
       ]
     },
     {
-      "enterprise_id": 3969,
-      "name": "Generali France",
+      "enterprise_id": 4422,
+      "name": "Bezos Expeditions",
       "action": "insert",
       "investor_id": null,
       "investor_type": null,
-      "participations": "AI6 TECHOLOGIES",
-      "fields": [
-        "country",
-        "founded_year",
-        "description",
-        "revenue_millions",
-        "main_competitors",
-        "company_status",
-        "participations"
-      ]
-    },
-    {
-      "enterprise_id": 3318,
-      "name": "Goldman Sachs",
-      "action": "merge",
-      "investor_id": 67,
-      "investor_type": null,
-      "participations": "4Paradigm, ByteDance, Harvey, Mistral AI, Anthropic (via fonds clients), Stripe, Wiz, Databricks, Pluralsight, Persado, GumGum, CallMiner, Page.AI, Infervision, Zipwhip",
-      "fields": [
-        "founded_year",
-        "revenue_millions",
-        "main_competitors",
-        "participations"
-      ]
-    },
-    {
-      "enterprise_id": 4275,
-      "name": "Greenoaks",
-      "action": "insert",
-      "investor_id": null,
-      "investor_type": null,
-      "participations": "Superblocks, Applied Compute, The Bot Company, Viz.ai, Sierra, Personio, Brex, Commure",
+      "participations": "Generalist AI, Grail, Synchron, Toloka",
       "fields": [
         "country",
         "founded_year",
@@ -93,41 +34,41 @@
       ]
     },
     {
-      "enterprise_id": 4217,
-      "name": "Greylock Partners (dup)",
+      "enterprise_id": 3750,
+      "name": "BlackRock (7.66%)",
       "action": "merge",
-      "investor_id": 476,
+      "investor_id": 24,
       "investor_type": null,
-      "participations": "Netic, Ambiance, Lyra Health, 7AI, Bretton AI, Seesaw, Included Health",
+      "participations": "ARM Holdings, Adobe, Alphabet, Amazon, Apple, Broadcom, Cisco, Cognex, Intel, Meta, Microsoft, Nvidia, Oracle, Palantir, Recursion Pharmaceuticals, Samsung Electronics, Tempus AI, WhiteFiber, Anthropic (via fonds), Databricks, Vimeo, JPMorgan Chase & Co., Microchip Technology, Boeing, Lockheed Martin, Schrödinger, Thales, Booz Allen Hamilton, Elastic, HubSpot, JD.com, Juniper Networks, Phreesia, STMicroelectronics, illumina, RELX, Pluralsight, insitro, Hewlett Packard Enterprise (HPE), Twilio, Lumen Technologies, Amdocs Limited, Zoom Video Communications, Five9, TSMC (foundry), HTC (2017 - 1100), State Street Corporation, Capgemini, CATL, Straumann, AstraZeneca, NeoGenomics, Blackstone, DigitalBridge, Teladoc Health, MUFG, SMBC, Mizuho, Mitsubishi Electric, Varonis, Warner Music Group(catalogue), Xiaomi 2, Lenovo(PC), Netflix(Entertainment), BMW, Alibaba Group (T-Head), Roche (Flatiron Health ), Samsung SDS, C3.ai, Baker Hughes, Dow, e.l.f. Beauty (ELF), Coty (COTY), The Estée Lauder Companies (EL), Uber, Franklin Templeton, SAP(Signavio), Schaeffler, ABB, Adecco, Publicis Groupe, nCino, Sanofi, Bristol Myers Squibb (BMS), Bayer, Merck KGaA, Synopsys, AeroVironment, BNY, Thales Group(France), Nissan, Volkswagen, Caterpillar (Cat Minestar), Komatsu., Stratec, Brenntag Specialties, CrowdStrike (60 à 75 milliards $), Fortinet, Check Point Software (18 à 22 milliards), Paylocity, Thermo Fisher Scientific, Workday, GreyOrange, Nike, Adidas, Under Armour, Microsoft(Teams), Twist, Li Auto, SF Express, YTO Express, Yunda Express, ASE Group, Deutsche Bank., Credo Technology Group, Radnet, Abbott, Dassault Aviation, Saab, Eurazeo, Datadog (Bits AI), CITIC Securities, Eli Lilly, Health Catalyst, Quanta Computer, Terumo, Tandem Diabetes Care, Insulet, Dexcom, Guidewire Software, Verisk Analytics, Ericsson, ZTE, GXO Logistics, Mercedes-Benz, John Deere, Novatek, Merck & Co, Amgen, AbbVie, Allscripts, McKesson, EXL Service, WNS, Accenture (Applied Intelligence), SES, PayPal, Shift4, Thomson Reuters(Westlaw), Springer Nature, John Wiley & Sons., Bentley Systems, Nemetschek (Archicad), NICE, LVMH, SEI, D.R. Horton, SBI, Agilent Technologies, Daiichi Sankyo, Ares Management, Prosus (Naspers), T. Rowe Price, Universal Health Services, Siemens Healthineers, Gilead, Solventum, IQVIA, Clarify Health, Exact Sciences, China Mobile, Foxconn, Hikvision, Dahua, Continental, Trip.com, New Oriental, TAL Education, Luminar, Ouster, Valeo, Advantech, Vuzix, Legal & General, Omnicom Group, Dentsu, Interpublic Group (IPG), Havas Group, Adobe (Firefly integrations), Shopify (e‑commerce ads automation), Roku, Integral Ad Science, Dell Technologies, Supermicro, Cisco Systems, Sinch, AT&T, Verizon Communications, Janus Henderson, CSG Systems, Cisco Systems (Webex), RingCentral, FLYR, Take-Two Interactive, Sega Sammy, Roblox, Domo, Woebot Health, MACOM Technology Solutions, MaxLinear, Applied Optoelectronics, Lumentum, Fabrinet, Keysight Technologies, Aehr Test Systems, UMC, Teradyne, FormFactor, ABB Robotics, Rheinmetall, Safran, Sopra Steria, Veeva Systems, Danaher, QIAGEN, Avantor, Lonza, Certara, Clarivate, Genedata, Charles River Laboratories, ICON, Medpace, Evotec, Fortrea, OptimizeRx, GE Aerospace, RTX Corporation (formerly Raytheon Technologies), Rolls-Royce, General Dynamics, BAE Systems, L3Harris Technologies, Leidos, CACI International, HII (Huntington Ingalls Industries), Kratos Defense & Security Solutions, Babcock International, QinetiQ",
       "fields": [
-        "founded_year",
-        "main_competitors",
-        "company_status",
-        "participations",
-        "capital_investi"
+        "participations"
       ]
     },
     {
-      "enterprise_id": 4774,
-      "name": "HongShan (Sequoia China)",
-      "action": "merge",
-      "investor_id": 74,
+      "enterprise_id": 3197,
+      "name": "Blackstone",
+      "action": "insert",
+      "investor_id": null,
       "investor_type": null,
-      "participations": "01.AI, ByteDance, Alibaba, Meituan, Pinduoduo, Moonshot AI, Zhipu AI, MiniMax, Unitree Robotics, Horizon Robotics, Yitu Technology, DeepGlint, Moonshot AI (Kimi), Hailuo AI, AgiBot (Zhiyuan), Pony.ai, Xiaohongshu (Little Red Book), J&T Express, Kuaishou Technology (69%), Mobvoi, Yitu, Infervision, Deepwise, Xreal, RayNeo (TCL), Innovid, Skai",
+      "participations": "CoreWeave, Cyera, NIBC Bank., Cvent, Carbon Health, Wellframe, TaskUs",
       "fields": [
+        "country",
         "founded_year",
+        "description",
+        "capitalization",
+        "revenue_millions",
         "main_competitors",
         "company_status",
         "participations"
       ]
     },
     {
-      "enterprise_id": 4817,
-      "name": "SIG China",
+      "enterprise_id": 4224,
+      "name": "BoxGroup",
       "action": "insert",
       "investor_id": null,
       "investor_type": null,
-      "participations": "Unisound, ByteDance(Seedance)",
+      "participations": "depthfirst, Serval",
       "fields": [
         "country",
         "founded_year",
@@ -139,12 +80,156 @@
       ]
     },
     {
-      "enterprise_id": 4397,
-      "name": "SVCI",
+      "enterprise_id": 3778,
+      "name": "Deutsche Bank.",
+      "action": "merge",
+      "investor_id": 48,
+      "investor_type": null,
+      "participations": "5C Group, Partenariats et participations fintech/IA (Symphony, Forge Global, etc.)",
+      "fields": [
+        "founded_year",
+        "capitalization",
+        "revenue_millions",
+        "main_competitors",
+        "company_status"
+      ]
+    },
+    {
+      "enterprise_id": 4318,
+      "name": "Felicis",
+      "action": "merge",
+      "investor_id": 314,
+      "investor_type": null,
+      "participations": "Skild AI, Osmosis, Evertune, Anthropic, Runway, Poolside, Shopify, Canva, Adyen, Notion, Guardant Health, Mercor, Periodic Labs, Aaru, LMArena, Komodo Health, Runway(Gen-2 / Gen-3), Tines, ProteinQure, Weights & Biases, DatologyAI, Diffbot",
+      "fields": [
+        "founded_year",
+        "main_competitors",
+        "company_status",
+        "participations"
+      ]
+    },
+    {
+      "enterprise_id": 3871,
+      "name": "Fidelity Management & Research (dup)",
+      "action": "merge",
+      "investor_id": 169,
+      "investor_type": null,
+      "participations": "Alphabet, Cerebras, Cognex, Meta, Nvidia, Salesforce, CoreWeave, BlackRock, Microsoft, OpenAI, Anthropic, xAI, SpaceX, Databricks, Stripe, Cleerly, Freenome, Inc.",
+      "fields": [
+        "participations"
+      ]
+    },
+    {
+      "enterprise_id": 4284,
+      "name": "FinTech Collective",
       "action": "insert",
       "investor_id": null,
       "investor_type": null,
-      "participations": "Knostic",
+      "participations": "AgentSmyth, Numerated",
+      "fields": [
+        "country",
+        "founded_year",
+        "description",
+        "main_competitors",
+        "company_status",
+        "participations",
+        "capital_investi"
+      ]
+    },
+    {
+      "enterprise_id": 4438,
+      "name": "Formation Group",
+      "action": "insert",
+      "investor_id": null,
+      "investor_type": null,
+      "participations": "Riiid",
+      "fields": [
+        "country",
+        "founded_year",
+        "description",
+        "main_competitors",
+        "company_status",
+        "participations",
+        "capital_investi"
+      ]
+    },
+    {
+      "enterprise_id": 3426,
+      "name": "Franklin Templeton",
+      "action": "merge",
+      "investor_id": 58,
+      "investor_type": null,
+      "participations": "Celonis, Nvidia, Microsoft, Anthropic, Databricks, SpaceX, Gong",
+      "fields": [
+        "founded_year",
+        "revenue_millions",
+        "main_competitors",
+        "company_status",
+        "participations"
+      ]
+    },
+    {
+      "enterprise_id": 3553,
+      "name": "Fredrik Jung Abbou",
+      "action": "insert",
+      "investor_id": null,
+      "investor_type": null,
+      "participations": "Astrid Education",
+      "fields": [
+        "company_status",
+        "participations"
+      ]
+    },
+    {
+      "enterprise_id": 3834,
+      "name": "Frst",
+      "action": "merge",
+      "investor_id": 59,
+      "investor_type": null,
+      "participations": "Comand AI, Pigment, Owkin, Pennylane, Electra, Ben",
+      "fields": [
+        "founded_year",
+        "main_competitors",
+        "company_status"
+      ]
+    },
+    {
+      "enterprise_id": 4569,
+      "name": "FundRx",
+      "action": "insert",
+      "investor_id": null,
+      "investor_type": null,
+      "participations": "Osmosis",
+      "fields": [
+        "country",
+        "founded_year",
+        "description",
+        "main_competitors",
+        "company_status",
+        "participations",
+        "capital_investi"
+      ]
+    },
+    {
+      "enterprise_id": 3604,
+      "name": "FundersClub",
+      "action": "merge",
+      "investor_id": 60,
+      "investor_type": null,
+      "participations": "Dexter, Coinbase, Instacart, GitLab, Flexport, Scale AI",
+      "fields": [
+        "founded_year",
+        "main_competitors",
+        "company_status"
+      ]
+    },
+    {
+      "enterprise_id": 3160,
+      "name": "ISALT",
+      "action": "insert",
+      "investor_id": null,
+      "investor_type": null,
+      "participations": "DentalMonitoring",
       "fields": [
         "country",
         "founded_year",
@@ -155,35 +240,253 @@
       ]
     },
     {
-      "enterprise_id": 3362,
-      "name": "State Street Corporation (dup)",
-      "action": "merge",
-      "investor_id": 167,
-      "investor_type": null,
-      "participations": "Amazon, Broadcom, Cisco, IBM, Intel, Meta, Microsoft, Nvidia, Palantir, Salesforce, Tesla, Apple, Alphabet, Broadcom (via fonds indiciels SPDR), JPMorgan Chase & Co., Microchip Technology, Juniper Networks, Berkshire Hathaway, NeoGenomics, Blackstone, DigitalBridge, Teladoc Health, Goldman Sachs, Baker Hughes, Dow, The Estée Lauder Companies (EL), Franklin Templeton, Bristol Myers Squibb (BMS), Synopsys, AeroVironment, BNY, Caterpillar (Cat Minestar), Thermo Fisher Scientific, Nike, Microsoft(Teams), BlackRock (7.66%), Abbott, Eli Lilly, Tandem Diabetes Care, Insulet, Dexcom, Verisk Analytics, GXO Logistics, John Deere, Merck & Co, Amgen, AbbVie, McKesson, Accenture (Applied Intelligence), PayPal, SEI, D.R. Horton, Agilent Technologies, T. Rowe Price, Gilead, Solventum, IQVIA, Omnicom Group, Interpublic Group (IPG), Adobe (Firefly integrations), Supermicro, AT&T, Verizon Communications, Cisco Systems (Webex), Veeva Systems",
-      "fields": [
-        "participations"
-      ]
-    },
-    {
-      "enterprise_id": 4372,
-      "name": "Steve Chen",
+      "enterprise_id": 3850,
+      "name": "IVP",
       "action": "insert",
       "investor_id": null,
       "investor_type": null,
-      "participations": "Moonlake AI",
+      "participations": "Abridge, Amplitude, Baseten Technologies, MasterClass, Yext",
       "fields": [
+        "country",
+        "founded_year",
+        "description",
+        "main_competitors",
+        "company_status",
+        "participations",
+        "capital_investi"
+      ]
+    },
+    {
+      "enterprise_id": 4614,
+      "name": "Imagine K12",
+      "action": "insert",
+      "investor_id": null,
+      "investor_type": null,
+      "participations": "Remind",
+      "fields": [
+        "country",
+        "founded_year",
+        "description",
+        "main_competitors",
         "company_status",
         "participations"
       ]
     },
     {
-      "enterprise_id": 4637,
-      "name": "Stripes",
+      "enterprise_id": 3670,
+      "name": "India Quotient",
+      "action": "merge",
+      "investor_id": 77,
+      "investor_type": null,
+      "participations": "Powerplay, ShareChat, Sugar Cosmetics, Lendingkart, Kuku FM, Vidyo.ai",
+      "fields": [
+        "founded_year",
+        "main_competitors",
+        "company_status",
+        "participations"
+      ]
+    },
+    {
+      "enterprise_id": 4329,
+      "name": "JLL Spark",
       "action": "insert",
       "investor_id": null,
       "investor_type": null,
-      "participations": "Dataiku, Udemy, Balto",
+      "participations": "Qbiq, OpenSpace.ai",
+      "fields": [
+        "country",
+        "founded_year",
+        "description",
+        "main_competitors",
+        "company_status",
+        "participations",
+        "capital_investi"
+      ]
+    },
+    {
+      "enterprise_id": 4272,
+      "name": "Jane Street",
+      "action": "insert",
+      "investor_id": null,
+      "investor_type": null,
+      "participations": "Antithesis",
+      "fields": [
+        "country",
+        "founded_year",
+        "description",
+        "revenue_millions",
+        "main_competitors",
+        "company_status",
+        "participations"
+      ]
+    },
+    {
+      "enterprise_id": 4923,
+      "name": "Janus Henderson",
+      "action": "insert",
+      "investor_id": null,
+      "investor_type": null,
+      "participations": "Amdocs Limited, Stratec, NICE",
+      "fields": [
+        "country",
+        "founded_year",
+        "description",
+        "capitalization",
+        "revenue_millions",
+        "main_competitors",
+        "company_status",
+        "participations"
+      ]
+    },
+    {
+      "enterprise_id": 4248,
+      "name": "NFDG (Nat Friedman & Daniel Gross)",
+      "action": "insert",
+      "investor_id": null,
+      "investor_type": null,
+      "participations": "Creatify AI, Generalist AI, Latitude",
+      "fields": [
+        "country",
+        "founded_year",
+        "description",
+        "main_competitors",
+        "company_status",
+        "participations",
+        "capital_investi"
+      ]
+    },
+    {
+      "enterprise_id": 4360,
+      "name": "NFX",
+      "action": "insert",
+      "investor_id": null,
+      "investor_type": null,
+      "participations": "Maisa AI, Gizmo",
+      "fields": [
+        "country",
+        "founded_year",
+        "description",
+        "main_competitors",
+        "company_status",
+        "participations",
+        "capital_investi"
+      ]
+    },
+    {
+      "enterprise_id": 3455,
+      "name": "NIBC Bank.",
+      "action": "insert",
+      "investor_id": null,
+      "investor_type": null,
+      "participations": "OakNorth Credit Intelligence",
+      "fields": [
+        "country",
+        "founded_year",
+        "description",
+        "capitalization",
+        "revenue_millions",
+        "main_competitors",
+        "company_status",
+        "participations"
+      ]
+    },
+    {
+      "enterprise_id": 3271,
+      "name": "New Enterprise Associates (NEA)",
+      "action": "insert",
+      "investor_id": null,
+      "investor_type": null,
+      "participations": "Sakana AI, Turi, Elastic, Duolingo, Bonsai, Xaira Therapeutics(États-Unis), Rocket.Chat, Norwest Venture Partners (dup), 23andMe, Vori Health",
+      "fields": [
+        "country",
+        "founded_year",
+        "description",
+        "main_competitors",
+        "company_status",
+        "participations",
+        "capital_investi"
+      ]
+    },
+    {
+      "enterprise_id": 4836,
+      "name": "Norges Bank",
+      "action": "insert",
+      "investor_id": null,
+      "investor_type": null,
+      "participations": "Capgemini, Straumann, Adidas, Mobileye (Intel), Valeo, Legal & General",
+      "fields": [
+        "country",
+        "founded_year",
+        "description",
+        "revenue_millions",
+        "main_competitors",
+        "company_status",
+        "participations"
+      ]
+    },
+    {
+      "enterprise_id": 4420,
+      "name": "Norwest Venture Partners (dup)",
+      "action": "merge",
+      "investor_id": 109,
+      "investor_type": null,
+      "participations": "Qualified, Spotify, Uber, Plaid, Udemy, Gong, FireEye, Swiggy, Lumana, Talkspace, Generalist AI",
+      "fields": [
+        "founded_year",
+        "company_status",
+        "participations"
+      ]
+    },
+    {
+      "enterprise_id": 3361,
+      "name": "Renaissance Technologies",
+      "action": "merge",
+      "investor_id": 120,
+      "investor_type": null,
+      "participations": "Palantir, Positions quantitatives liquides sur les actions mondiales (Nvidia, Meta, Alphabet, etc.), Zoom Video Communications, POET Technologies",
+      "fields": [
+        "founded_year",
+        "revenue_millions",
+        "main_competitors",
+        "company_status",
+        "participations"
+      ]
+    },
+    {
+      "enterprise_id": 4316,
+      "name": "UPMC Enterprises",
+      "action": "insert",
+      "investor_id": null,
+      "investor_type": null,
+      "participations": "Penguin Ai",
+      "fields": [
+        "country",
+        "founded_year",
+        "description",
+        "main_competitors",
+        "company_status",
+        "participations",
+        "capital_investi"
+      ]
+    },
+    {
+      "enterprise_id": 3166,
+      "name": "Xavier Niel (Iliad)",
+      "action": "merge",
+      "investor_id": 153,
+      "investor_type": null,
+      "participations": "H Company, Iliad Group (~96% via HoldCo II), Unibail-Rodamco-Westfield (~27%), Millicom (~40%), Mistral AI, Kyutai (cofondateur), Poolside, ByteDance",
+      "fields": [
+        "company_status"
+      ]
+    },
+    {
+      "enterprise_id": 4683,
+      "name": "yabeo",
+      "action": "insert",
+      "investor_id": null,
+      "investor_type": null,
+      "participations": "Cera Care",
       "fields": [
         "country",
         "founded_year",
@@ -197,154 +500,229 @@
   ],
   "deleted_partnerships": [
     {
-      "id": 541,
-      "from": "IBM",
-      "to": "Berkshire Hathaway"
+      "id": 419,
+      "from": "Cerebras",
+      "to": "Benchmark"
     },
     {
-      "id": 878,
-      "from": "4Paradigm",
-      "to": "Goldman Sachs"
+      "id": 495,
+      "from": "DeepL",
+      "to": "Benchmark"
     },
     {
-      "id": 1082,
-      "from": "Harvey",
-      "to": "Goldman Sachs"
+      "id": 654,
+      "from": "DentalMonitoring",
+      "to": "ISALT"
     },
     {
-      "id": 1167,
-      "from": "Apple",
-      "to": "Berkshire Hathaway"
+      "id": 665,
+      "from": "H Company",
+      "to": "Xavier Niel (Iliad)"
     },
     {
-      "id": 1224,
+      "id": 749,
+      "from": "CoreWeave",
+      "to": "Blackstone"
+    },
+    {
+      "id": 917,
+      "from": "Sakana AI",
+      "to": "New Enterprise Associates (NEA)"
+    },
+    {
+      "id": 1042,
+      "from": "Cyera",
+      "to": "Blackstone"
+    },
+    {
+      "id": 1223,
       "from": "Palantir",
-      "to": "State Street Corporation (dup)"
+      "to": "Renaissance Technologies"
     },
     {
-      "id": 1522,
-      "from": "AMI Labs",
-      "to": "GIM Marcel Dassault"
+      "id": 1452,
+      "from": "Celonis",
+      "to": "Franklin Templeton"
     },
     {
-      "id": 2020,
-      "from": "ByteDance",
-      "to": "Goldman Sachs"
+      "id": 1540,
+      "from": "OakNorth Credit Intelligence",
+      "to": "NIBC Bank."
     },
     {
-      "id": 2017,
-      "from": "ByteDance",
-      "to": "General Atlantic"
+      "id": 1749,
+      "from": "Astrid Education",
+      "to": "Fredrik Jung Abbou"
     },
     {
-      "id": 2483,
-      "from": "Doctolib",
-      "to": "General Atlantic"
+      "id": 1829,
+      "from": "Dexter",
+      "to": "FundersClub"
     },
     {
-      "id": 2713,
-      "from": "AI6 TECHOLOGIES",
-      "to": "Generali France"
+      "id": 1983,
+      "from": "Powerplay",
+      "to": "India Quotient"
     },
     {
-      "id": 3378,
-      "from": "PathAI",
-      "to": "General Atlantic"
+      "id": 2105,
+      "from": "Turi",
+      "to": "New Enterprise Associates (NEA)"
     },
     {
-      "id": 3709,
-      "from": "7AI",
-      "to": "Greylock Partners (dup)"
+      "id": 2179,
+      "from": "Meta",
+      "to": "BlackRock (7.66%)"
     },
     {
-      "id": 3793,
-      "from": "Superblocks",
-      "to": "Greenoaks"
+      "id": 2240,
+      "from": "5C Group",
+      "to": "Deutsche Bank."
     },
     {
-      "id": 3813,
-      "from": "Bretton AI",
-      "to": "Greylock Partners (dup)"
+      "id": 2398,
+      "from": "Comand AI",
+      "to": "Frst"
     },
     {
-      "id": 3921,
-      "from": "Applied Compute",
-      "to": "Greenoaks"
+      "id": 2457,
+      "from": "Abridge",
+      "to": "IVP"
     },
     {
-      "id": 3949,
-      "from": "Moonlake AI",
-      "to": "Steve Chen"
+      "id": 2506,
+      "from": "Cognex",
+      "to": "Fidelity Management & Research (dup)"
     },
     {
-      "id": 3995,
-      "from": "Knostic",
-      "to": "SVCI"
+      "id": 2518,
+      "from": "OLLAMA",
+      "to": "Benchmark"
     },
     {
-      "id": 4053,
-      "from": "The Bot Company",
-      "to": "Greenoaks"
+      "id": 3687,
+      "from": "Duolingo",
+      "to": "New Enterprise Associates (NEA)"
     },
     {
-      "id": 4338,
-      "from": "Pluralsight",
-      "to": "Goldman Sachs"
+      "id": 3717,
+      "from": "depthfirst",
+      "to": "BoxGroup"
     },
     {
-      "id": 4375,
+      "id": 3746,
+      "from": "Creatify AI",
+      "to": "NFDG (Nat Friedman & Daniel Gross)"
+    },
+    {
+      "id": 3767,
+      "from": "Serval",
+      "to": "BoxGroup"
+    },
+    {
+      "id": 3787,
+      "from": "Antithesis",
+      "to": "Jane Street"
+    },
+    {
+      "id": 3808,
+      "from": "AgentSmyth",
+      "to": "FinTech Collective"
+    },
+    {
+      "id": 3860,
+      "from": "Penguin Ai",
+      "to": "UPMC Enterprises"
+    },
+    {
+      "id": 3863,
+      "from": "Periodic Labs",
+      "to": "Felicis"
+    },
+    {
+      "id": 3886,
+      "from": "Qbiq",
+      "to": "JLL Spark"
+    },
+    {
+      "id": 3906,
+      "from": "Aaru",
+      "to": "Felicis"
+    },
+    {
+      "id": 3931,
+      "from": "Maisa AI",
+      "to": "NFX"
+    },
+    {
+      "id": 4001,
+      "from": "LMArena",
+      "to": "Felicis"
+    },
+    {
+      "id": 4032,
+      "from": "Generalist AI",
+      "to": "Norwest Venture Partners (dup)"
+    },
+    {
+      "id": 4036,
+      "from": "Generalist AI",
+      "to": "Bezos Expeditions"
+    },
+    {
+      "id": 4067,
+      "from": "Riiid",
+      "to": "Formation Group"
+    },
+    {
+      "id": 4201,
+      "from": "Gizmo",
+      "to": "NFX"
+    },
+    {
+      "id": 4291,
+      "from": "Osmosis",
+      "to": "FundRx"
+    },
+    {
+      "id": 4362,
+      "from": "Remind",
+      "to": "Imagine K12"
+    },
+    {
+      "id": 4376,
       "from": "Seesaw",
-      "to": "Greylock Partners (dup)"
+      "to": "Benchmark"
     },
     {
-      "id": 4405,
-      "from": "Udemy",
-      "to": "Stripes"
+      "id": 4492,
+      "from": "Cera Care",
+      "to": "yabeo"
     },
     {
-      "id": 4474,
-      "from": "Viz.ai",
-      "to": "Greenoaks"
+      "id": 4523,
+      "from": "Cleerly",
+      "to": "Fidelity Management & Research (dup)"
     },
     {
-      "id": 4634,
-      "from": "Included Health",
-      "to": "Greylock Partners (dup)"
+      "id": 4557,
+      "from": "Komodo Health",
+      "to": "Felicis"
     },
     {
-      "id": 4685,
-      "from": "Horizon Robotics",
-      "to": "HongShan (Sequoia China)"
+      "id": 4569,
+      "from": "Freenome, Inc.",
+      "to": "Fidelity Management & Research (dup)"
     },
     {
-      "id": 4696,
-      "from": "Yitu Technology",
-      "to": "HongShan (Sequoia China)"
+      "id": 5001,
+      "from": "Amdocs Limited",
+      "to": "Janus Henderson"
     },
     {
-      "id": 4713,
-      "from": "Meituan",
-      "to": "HongShan (Sequoia China)"
-    },
-    {
-      "id": 4776,
-      "from": "Unisound",
-      "to": "SIG China"
-    },
-    {
-      "id": 4804,
-      "from": "DeepGlint",
-      "to": "HongShan (Sequoia China)"
-    },
-    {
-      "id": 4912,
-      "from": "Persado",
-      "to": "Goldman Sachs"
-    },
-    {
-      "id": 4916,
-      "from": "GumGum",
-      "to": "Goldman Sachs"
+      "id": 5020,
+      "from": "Zoom Video Communications",
+      "to": "Renaissance Technologies"
     }
   ]
 }

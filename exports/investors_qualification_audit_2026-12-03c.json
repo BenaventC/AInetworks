@@ -1,0 +1,142 @@
+[
+ {
+  "id": 530,
+  "investor_type": "Family Office",
+  "country": "United States",
+  "ownership": null,
+  "renamed_to": null
+ },
+ {
+  "id": 531,
+  "investor_type": "Private Equity",
+  "country": "United States",
+  "ownership": null,
+  "renamed_to": null
+ },
+ {
+  "id": 532,
+  "investor_type": "Venture Capital",
+  "country": "United States",
+  "ownership": null,
+  "renamed_to": null
+ },
+ {
+  "id": 533,
+  "investor_type": "Venture Capital",
+  "country": "United States",
+  "ownership": null,
+  "renamed_to": null
+ },
+ {
+  "id": 534,
+  "investor_type": "Venture Capital",
+  "country": "United States",
+  "ownership": null,
+  "renamed_to": null
+ },
+ {
+  "id": 535,
+  "investor_type": "Investisseur individuel",
+  "country": "Sweden",
+  "ownership": null,
+  "renamed_to": null
+ },
+ {
+  "id": 536,
+  "investor_type": "Venture Capital",
+  "country": "United States",
+  "ownership": null,
+  "renamed_to": null
+ },
+ {
+  "id": 537,
+  "investor_type": "Private Equity",
+  "country": "France",
+  "ownership": null,
+  "renamed_to": null
+ },
+ {
+  "id": 538,
+  "investor_type": "Growth Equity",
+  "country": "United States",
+  "ownership": null,
+  "renamed_to": null
+ },
+ {
+  "id": 539,
+  "investor_type": "Accélérateur / Incubateur",
+  "country": "United States",
+  "ownership": null,
+  "renamed_to": null
+ },
+ {
+  "id": 540,
+  "investor_type": "Corporate VC",
+  "country": "United States",
+  "ownership": "JLL",
+  "renamed_to": null
+ },
+ {
+  "id": 541,
+  "investor_type": "Hedge Fund",
+  "country": "United States",
+  "ownership": null,
+  "renamed_to": null
+ },
+ {
+  "id": 542,
+  "investor_type": "Gestionnaire d'actifs",
+  "country": "United Kingdom",
+  "ownership": null,
+  "renamed_to": null
+ },
+ {
+  "id": 543,
+  "investor_type": "Venture Capital",
+  "country": "United States",
+  "ownership": null,
+  "renamed_to": null
+ },
+ {
+  "id": 544,
+  "investor_type": "Venture Capital",
+  "country": "United States",
+  "ownership": null,
+  "renamed_to": null
+ },
+ {
+  "id": 545,
+  "investor_type": "Banque d'investissement",
+  "country": "Netherlands",
+  "ownership": "Blackstone",
+  "renamed_to": "NIBC Bank"
+ },
+ {
+  "id": 546,
+  "investor_type": "Venture Capital",
+  "country": "United States",
+  "ownership": null,
+  "renamed_to": null
+ },
+ {
+  "id": 547,
+  "investor_type": "Fonds souverain",
+  "country": "Norway",
+  "ownership": null,
+  "renamed_to": null
+ },
+ {
+  "id": 548,
+  "investor_type": "Corporate VC",
+  "country": "United States",
+  "ownership": "UPMC",
+  "renamed_to": null
+ },
+ {
+  "id": 549,
+  "investor_type": "Venture Capital",
+  "country": "Germany",
+  "ownership": null,
+  "renamed_to": null
+ }
+]
