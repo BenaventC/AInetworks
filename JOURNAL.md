@@ -4,6 +4,22 @@ Journal de bord du projet *Réseaux d'acteurs IA*. **Toute modification de la ba
 (`database.db`) ou des notebooks d'analyse doit y être consignée** : date, objet,
 script ou méthode, volumes touchés, sauvegarde et commit associés.
 
+## 2026-12-03 — Import du complément Gemini, lot 3
+
+**Objet** : base
+
+**Opération** :
+- import du troisième CSV Gemini (`gemini-code-1796290345679.txt`, 250 lignes) via
+  `scripts/import_gemini_complement.py --file` ;
+- **242 entreprises enrichies** (239 descriptions, 240 années, 239 pays, 240 listes de
+  concurrents, 233 listes d'investisseurs, 192 CA, 117 levées, 117 valorisations) ;
+- 7 noms inconnus rapportés sans création (Rubrik, Zoho, Seiko Epson, Woebot…) ;
+- rejeu : 0 ; `integrity_check` ok ; 0 mojibake ; source archivée ;
+- export de revue régénéré : il reste **361 fiches sans description** (600 → 361).
+
+**Audit** : `exports/gemini_complement_import_audit_1796290345679.json`.
+**Commit** : voir historique du 2026-12-03.
+
 ## 2026-12-03 — Import du complément Gemini, lot 2
 
 **Objet** : base
