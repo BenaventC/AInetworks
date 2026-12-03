@@ -4,6 +4,31 @@ Journal de bord du projet *Réseaux d'acteurs IA*. **Toute modification de la ba
 (`database.db`) ou des notebooks d'analyse doit y être consignée** : date, objet,
 script ou méthode, volumes touchés, sauvegarde et commit associés.
 
+## 2026-12-03 — Tri investisseurs de la liste « sans description »
+
+**Objet** : base
+
+**Opération** :
+- export de revue `exports/enterprises_missing_description.csv` (1 366 fiches sans
+  description), puis tri de cette liste :
+- **migration de 93 fiches vers `investors`** (fonds, VC, angels, holdings
+  d'investissement) via `scripts/migrate_investors_from_enterprises.js --ids` :
+  77 insertions, 16 fusions avec des investisseurs existants (dont 2 doublons Ark renommés
+  pour forcer la fusion), 127 relations reprises en `participations` ;
+- **2 fusions de doublons** vers les entreprises canoniques : `Scale AI (10B+ investment)`
+  → Scale AI (#86), `Tencent Holdings` → Tencent (#2123) ;
+- **7 suppressions de fragments non-entités** (ex. `angel investor`,
+  `government guidance funds`, débris de phrases) avec leurs liens ;
+- WWF et Meta Marketing Partners examinés et volontairement laissés dans `enterprises` ;
+- rejeu de l'aperçu : 0 candidat restant ; `PRAGMA integrity_check` : ok ;
+- les 77 nouveaux investisseurs ont `investor_type` NULL → **à qualifier** (prochain lot).
+
+**État de la base** : 4 321 entreprises · 513 investisseurs.
+**Sauvegarde / audit** : `database_backups/database_before_investor_sort_20261203_0942.db`,
+`exports/investor_migration_audit.json`.
+**Commit** : voir historique du 2026-12-03.
+
+
 Compléments de traçabilité :
 - table `change_log` en base : journal automatique champ par champ des écritures sur `enterprises` ;
 - audits détaillés par lot sous `exports/` ;
