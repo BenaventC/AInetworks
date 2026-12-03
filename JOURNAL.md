@@ -4,6 +4,27 @@ Journal de bord du projet *Réseaux d'acteurs IA*. **Toute modification de la ba
 (`database.db`) ou des notebooks d'analyse doit y être consignée** : date, objet,
 script ou méthode, volumes touchés, sauvegarde et commit associés.
 
+## 2026-12-03 — Import du lot ISE Final Database (défense & aérospatial)
+
+**Objet** : base
+
+**Opération** :
+- import du lot ISE Final Database (`ISE Final Database.csv`, 43 entreprises réelles sur
+  999 lignes — le reste étant des lignes vides d'export) via le nouveau script rejouable
+  `scripts/import_ise_final_database.py` (parsing `~$472B`→USD M, dates annotées, alias
+  forcés `Palantir Technologies`→Palantir et `Saab AB`→Saab) ;
+- **29 créations** (GE Aerospace, RTX, Rolls-Royce, General Dynamics, BAE Systems,
+  L3Harris, Elbit, Aselsan, HAL, Hanwha Aerospace, Kongsberg, Leidos, Embraer, Hensoldt,
+  Naval Group, KNDS…) avec descriptions anglaises, données financières, partenaires,
+  `is_validated=3`, secteur laissé vide (à rapprocher de l'ontologie) ;
+- **14 fill-updates** (Palantir, Saab, Boeing, Lockheed Martin, Airbus, Thales, Safran,
+  Northrop…) : villes, résultats nets, partenariats, caps manquantes ;
+- rejeu : 0/0 ; `integrity_check` ok ; 0 mojibake.
+
+**État de la base** : 4 372 entreprises.
+**Audit** : `exports/ise_final_database_import_audit.json`.
+**Commit** : voir historique du 2026-12-03.
+
 ## 2026-12-03 — Import du lot ISE PharmaTech (30 entreprises)
 
 **Objet** : base

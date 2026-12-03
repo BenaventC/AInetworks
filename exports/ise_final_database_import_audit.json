@@ -1,0 +1,203 @@
+{
+ "source": "ISE Final Database.csv",
+ "created": [
+  "GE Aerospace",
+  "RTX Corporation (formerly Raytheon Technologies)",
+  "Rolls-Royce",
+  "General Dynamics",
+  "Mitsubishi Heavy Industries",
+  "BAE Systems",
+  "L3Harris Technologies",
+  "Hindustan Aeronautics Limited (HAL)",
+  "Elbit Systems",
+  "Aselsan",
+  "Bharat Electronics Limited (BEL)",
+  "Hanwha Aerospace",
+  "CSG (Czechoslovak Group)",
+  "AVIC Chengdu Aircraft",
+  "Kongsberg Gruppen",
+  "Leidos",
+  "CACI International",
+  "Embraer",
+  "Hensoldt",
+  "HII (Huntington Ingalls Industries)",
+  "Kratos Defense & Security Solutions",
+  "Babcock International",
+  "QinetiQ",
+  "Rostec",
+  "Israel Aerospace Industries (IAI)",
+  "Naval Group",
+  "KNDS",
+  "Zastava Arms (Zastava Oružje AD)",
+  "Zastava Arms USA"
+ ],
+ "updated": [
+  {
+   "id": 162,
+   "name": "Palantir",
+   "fields": [
+    "profit_millions",
+    "strategic_partnerships"
+   ]
+  },
+  {
+   "id": 3837,
+   "name": "Airbus",
+   "fields": [
+    "capitalization",
+    "headquarter_city",
+    "profit_millions",
+    "strategic_partnerships"
+   ]
+  },
+  {
+   "id": 2131,
+   "name": "Boeing",
+   "fields": [
+    "capitalization",
+    "country",
+    "founded_year",
+    "headquarter_city",
+    "main_investors",
+    "profit_millions",
+    "revenue_millions",
+    "strategic_partnerships"
+   ]
+  },
+  {
+   "id": 2132,
+   "name": "Lockheed Martin",
+   "fields": [
+    "capitalization",
+    "country",
+    "founded_year",
+    "headquarter_city",
+    "main_investors",
+    "profit_millions",
+    "revenue_millions",
+    "strategic_partnerships"
+   ]
+  },
+  {
+   "id": 5278,
+   "name": "Safran",
+   "fields": [
+    "capitalization",
+    "founded_year",
+    "headquarter_city",
+    "main_competitors",
+    "main_investors",
+    "profit_millions",
+    "revenue_millions",
+    "strategic_partnerships"
+   ]
+  },
+  {
+   "id": 2481,
+   "name": "Northrop Grumman",
+   "fields": [
+    "capitalization",
+    "country",
+    "founded_year",
+    "headquarter_city",
+    "main_investors",
+    "profit_millions",
+    "revenue_millions",
+    "strategic_partnerships"
+   ]
+  },
+  {
+   "id": 5275,
+   "name": "Rheinmetall",
+   "fields": [
+    "capitalization",
+    "founded_year",
+    "headquarter_city",
+    "main_competitors",
+    "main_investors",
+    "profit_millions",
+    "revenue_millions",
+    "strategic_partnerships"
+   ]
+  },
+  {
+   "id": 2180,
+   "name": "Thales",
+   "fields": [
+    "capitalization",
+    "country",
+    "founded_year",
+    "headquarter_city",
+    "main_investors",
+    "profit_millions",
+    "revenue_millions",
+    "strategic_partnerships"
+   ]
+  },
+  {
+   "id": 3832,
+   "name": "Saab",
+   "fields": [
+    "headquarter_city",
+    "profit_millions",
+    "strategic_partnerships"
+   ]
+  },
+  {
+   "id": 5257,
+   "name": "Leonardo",
+   "fields": [
+    "capitalization",
+    "founded_year",
+    "headquarter_city",
+    "main_competitors",
+    "main_investors",
+    "profit_millions",
+    "revenue_millions",
+    "strategic_partnerships"
+   ]
+  },
+  {
+   "id": 3821,
+   "name": "Dassault Aviation",
+   "fields": [
+    "headquarter_city",
+    "profit_millions",
+    "strategic_partnerships"
+   ]
+  },
+  {
+   "id": 2251,
+   "name": "Booz Allen Hamilton",
+   "fields": [
+    "capitalization",
+    "country",
+    "founded_year",
+    "headquarter_city",
+    "main_investors",
+    "profit_millions",
+    "revenue_millions",
+    "strategic_partnerships"
+   ]
+  },
+  {
+   "id": 3469,
+   "name": "AeroVironment",
+   "fields": [
+    "headquarter_city",
+    "profit_millions",
+    "strategic_partnerships"
+   ]
+  },
+  {
+   "id": 3981,
+   "name": "MBDA",
+   "fields": [
+    "headquarter_city",
+    "profit_millions",
+    "strategic_partnerships"
+   ]
+  }
+ ],
+ "skipped_investors": []
+}
