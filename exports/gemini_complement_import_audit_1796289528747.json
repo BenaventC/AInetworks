@@ -1,0 +1,4008 @@
+{
+ "source": "gemini-code-1796289528747.txt",
+ "updates": [
+  {
+   "id": 3696,
+   "name": "Geek+",
+   "fields": [
+    "capitalization",
+    "country",
+    "description",
+    "founded_year",
+    "funds_raised",
+    "main_competitors",
+    "main_investors",
+    "revenue_millions"
+   ]
+  },
+  {
+   "id": 3690,
+   "name": "General Atlantic",
+   "fields": [
+    "country",
+    "description",
+    "founded_year",
+    "funds_raised",
+    "main_competitors",
+    "main_investors"
+   ]
+  },
+  {
+   "id": 3083,
+   "name": "General Catalyst",
+   "fields": [
+    "country",
+    "description",
+    "founded_year",
+    "funds_raised",
+    "main_competitors",
+    "main_investors"
+   ]
+  },
+  {
+   "id": 3982,
+   "name": "General Cherry",
+   "fields": [
+    "country",
+    "description",
+    "founded_year",
+    "main_competitors"
+   ]
+  },
+  {
+   "id": 3969,
+   "name": "Generali France",
+   "fields": [
+    "country",
+    "description",
+    "founded_year",
+    "main_competitors",
+    "main_investors",
+    "revenue_millions"
+   ]
+  },
+  {
+   "id": 4181,
+   "name": "Genesys",
+   "fields": [
+    "capitalization",
+    "country",
+    "description",
+    "founded_year",
+    "funds_raised",
+    "main_competitors",
+    "main_investors",
+    "revenue_millions"
+   ]
+  },
+  {
+   "id": 3790,
+   "name": "Genius",
+   "fields": [
+    "capitalization",
+    "country",
+    "description",
+    "founded_year",
+    "funds_raised",
+    "main_competitors",
+    "main_investors",
+    "revenue_millions"
+   ]
+  },
+  {
+   "id": 3814,
+   "name": "Georgian",
+   "fields": [
+    "country",
+    "description",
+    "founded_year",
+    "funds_raised",
+    "main_competitors",
+    "main_investors"
+   ]
+  },
+  {
+   "id": 3317,
+   "name": "GIC",
+   "fields": [
+    "country",
+    "description",
+    "founded_year",
+    "funds_raised",
+    "main_competitors",
+    "main_investors"
+   ]
+  },
+  {
+   "id": 4700,
+   "name": "Gilead",
+   "fields": [
+    "capitalization",
+    "country",
+    "description",
+    "founded_year",
+    "main_competitors",
+    "main_investors",
+    "revenue_millions"
+   ]
+  },
+  {
+   "id": 3453,
+   "name": "GIM Marcel Dassault",
+   "fields": [
+    "country",
+    "description",
+    "founded_year",
+    "main_competitors",
+    "main_investors",
+    "revenue_millions"
+   ]
+  },
+  {
+   "id": 4606,
+   "name": "GitPrime",
+   "fields": [
+    "capitalization",
+    "country",
+    "description",
+    "founded_year",
+    "funds_raised",
+    "main_competitors",
+    "main_investors",
+    "revenue_millions"
+   ]
+  },
+  {
+   "id": 3540,
+   "name": "Glass Health",
+   "fields": [
+    "country",
+    "description",
+    "founded_year",
+    "funds_raised",
+    "main_competitors",
+    "main_investors"
+   ]
+  },
+  {
+   "id": 3318,
+   "name": "Goldman Sachs",
+   "fields": [
+    "capitalization",
+    "country",
+    "description",
+    "founded_year",
+    "main_competitors",
+    "main_investors",
+    "revenue_millions"
+   ]
+  },
+  {
+   "id": 3576,
+   "name": "Gong",
+   "fields": [
+    "capitalization",
+    "country",
+    "description",
+    "founded_year",
+    "funds_raised",
+    "main_competitors",
+    "main_investors",
+    "revenue_millions"
+   ]
+  },
+  {
+   "id": 3127,
+   "name": "Google(Cloud)",
+   "fields": [
+    "capitalization",
+    "country",
+    "description",
+    "founded_year",
+    "main_competitors",
+    "main_investors",
+    "revenue_millions"
+   ]
+  },
+  {
+   "id": 22,
+   "name": "Google DeepMind",
+   "fields": [
+    "main_competitors",
+    "main_investors"
+   ]
+  },
+  {
+   "id": 4441,
+   "name": "GoStudent",
+   "fields": [
+    "capitalization",
+    "country",
+    "description",
+    "founded_year",
+    "funds_raised",
+    "main_competitors",
+    "main_investors",
+    "revenue_millions"
+   ]
+  },
+  {
+   "id": 1629,
+   "name": "Gradio",
+   "fields": [
+    "country",
+    "description",
+    "founded_year",
+    "main_competitors",
+    "main_investors"
+   ]
+  },
+  {
+   "id": 4043,
+   "name": "grafana Labs",
+   "fields": [
+    "capitalization",
+    "country",
+    "description",
+    "founded_year",
+    "funds_raised",
+    "main_competitors",
+    "main_investors",
+    "revenue_millions"
+   ]
+  },
+  {
+   "id": 4728,
+   "name": "Grail",
+   "fields": [
+    "capitalization",
+    "country",
+    "description",
+    "founded_year",
+    "funds_raised",
+    "main_competitors",
+    "main_investors",
+    "revenue_millions"
+   ]
+  },
+  {
+   "id": 4042,
+   "name": "Graylog",
+   "fields": [
+    "country",
+    "description",
+    "founded_year",
+    "funds_raised",
+    "main_competitors",
+    "main_investors",
+    "revenue_millions"
+   ]
+  },
+  {
+   "id": 4275,
+   "name": "Greenoaks",
+   "fields": [
+    "country",
+    "description",
+    "founded_year",
+    "funds_raised",
+    "main_competitors",
+    "main_investors"
+   ]
+  },
+  {
+   "id": 4843,
+   "name": "Grey Global",
+   "fields": [
+    "country",
+    "description",
+    "founded_year",
+    "main_competitors",
+    "main_investors",
+    "revenue_millions"
+   ]
+  },
+  {
+   "id": 3444,
+   "name": "Greycroft",
+   "fields": [
+    "country",
+    "description",
+    "founded_year",
+    "funds_raised",
+    "main_competitors",
+    "main_investors"
+   ]
+  },
+  {
+   "id": 4217,
+   "name": "Greylock",
+   "fields": [
+    "country",
+    "description",
+    "founded_year",
+    "funds_raised",
+    "main_competitors",
+    "main_investors"
+   ]
+  },
+  {
+   "id": 3694,
+   "name": "GreyOrange",
+   "fields": [
+    "capitalization",
+    "country",
+    "description",
+    "founded_year",
+    "funds_raised",
+    "main_competitors",
+    "main_investors",
+    "revenue_millions"
+   ]
+  },
+  {
+   "id": 3158,
+   "name": "Groupe Schwarz",
+   "fields": [
+    "country",
+    "description",
+    "founded_year",
+    "main_competitors",
+    "main_investors",
+    "revenue_millions"
+   ]
+  },
+  {
+   "id": 4846,
+   "name": "GroupM VML",
+   "fields": [
+    "country",
+    "description",
+    "founded_year",
+    "main_competitors",
+    "main_investors",
+    "revenue_millions"
+   ]
+  },
+  {
+   "id": 4449,
+   "name": "Grupo INICIE",
+   "fields": [
+    "country",
+    "description",
+    "founded_year",
+    "main_competitors",
+    "main_investors"
+   ]
+  },
+  {
+   "id": 3965,
+   "name": "Guidewire Software",
+   "fields": [
+    "capitalization",
+    "country",
+    "description",
+    "founded_year",
+    "main_competitors",
+    "main_investors",
+    "revenue_millions"
+   ]
+  },
+  {
+   "id": 4001,
+   "name": "GXO Logistics",
+   "fields": [
+    "capitalization",
+    "country",
+    "description",
+    "founded_year",
+    "main_competitors",
+    "main_investors",
+    "revenue_millions"
+   ]
+  },
+  {
+   "id": 3986,
+   "name": "Hadian.io",
+   "fields": [
+    "country",
+    "description",
+    "founded_year",
+    "main_competitors"
+   ]
+  },
+  {
+   "id": 3247,
+   "name": "Hailuo AI",
+   "fields": [
+    "country",
+    "description",
+    "founded_year",
+    "funds_raised",
+    "main_competitors",
+    "main_investors"
+   ]
+  },
+  {
+   "id": 3600,
+   "name": "Harmix",
+   "fields": [
+    "country",
+    "description",
+    "founded_year",
+    "main_competitors",
+    "main_investors"
+   ]
+  },
+  {
+   "id": 4841,
+   "name": "Havas Group",
+   "fields": [
+    "capitalization",
+    "country",
+    "description",
+    "founded_year",
+    "main_competitors",
+    "main_investors",
+    "revenue_millions"
+   ]
+  },
+  {
+   "id": 4280,
+   "name": "Haystack",
+   "fields": [
+    "country",
+    "description",
+    "founded_year",
+    "funds_raised",
+    "main_competitors",
+    "main_investors"
+   ]
+  },
+  {
+   "id": 4096,
+   "name": "Headline",
+   "fields": [
+    "country",
+    "description",
+    "founded_year",
+    "funds_raised",
+    "main_competitors",
+    "main_investors"
+   ]
+  },
+  {
+   "id": 3886,
+   "name": "Health Catalyst",
+   "fields": [
+    "capitalization",
+    "country",
+    "description",
+    "founded_year",
+    "funds_raised",
+    "main_competitors",
+    "main_investors",
+    "revenue_millions"
+   ]
+  },
+  {
+   "id": 3262,
+   "name": "HeartFlow",
+   "fields": [
+    "capitalization",
+    "country",
+    "description",
+    "founded_year",
+    "funds_raised",
+    "main_competitors",
+    "main_investors",
+    "revenue_millions"
+   ]
+  },
+  {
+   "id": 3815,
+   "name": "Hedosophia",
+   "fields": [
+    "country",
+    "description",
+    "founded_year",
+    "funds_raised",
+    "main_competitors",
+    "main_investors"
+   ]
+  },
+  {
+   "id": 4384,
+   "name": "Helena",
+   "fields": [
+    "country",
+    "description",
+    "founded_year",
+    "main_competitors",
+    "main_investors"
+   ]
+  },
+  {
+   "id": 3900,
+   "name": "Helium 10",
+   "fields": [
+    "country",
+    "description",
+    "founded_year",
+    "main_competitors",
+    "main_investors",
+    "revenue_millions"
+   ]
+  },
+  {
+   "id": 3525,
+   "name": "HemoTag",
+   "fields": [
+    "country",
+    "description",
+    "founded_year",
+    "funds_raised",
+    "main_competitors",
+    "main_investors"
+   ]
+  },
+  {
+   "id": 4814,
+   "name": "Hesai",
+   "fields": [
+    "capitalization",
+    "country",
+    "description",
+    "founded_year",
+    "funds_raised",
+    "main_competitors",
+    "main_investors",
+    "revenue_millions"
+   ]
+  },
+  {
+   "id": 3547,
+   "name": "High-Tech Gründerfonds (HTGF)",
+   "fields": [
+    "country",
+    "description",
+    "founded_year",
+    "funds_raised",
+    "main_competitors",
+    "main_investors"
+   ]
+  },
+  {
+   "id": 3823,
+   "name": "Highland Europe",
+   "fields": [
+    "country",
+    "description",
+    "founded_year",
+    "funds_raised",
+    "main_competitors",
+    "main_investors"
+   ]
+  },
+  {
+   "id": 4762,
+   "name": "Hikvision",
+   "fields": [
+    "capitalization",
+    "country",
+    "description",
+    "founded_year",
+    "main_competitors",
+    "main_investors",
+    "revenue_millions"
+   ]
+  },
+  {
+   "id": 4475,
+   "name": "HiMama",
+   "fields": [
+    "capitalization",
+    "country",
+    "description",
+    "founded_year",
+    "funds_raised",
+    "main_competitors",
+    "main_investors",
+    "revenue_millions"
+   ]
+  },
+  {
+   "id": 4745,
+   "name": "Hinge Health",
+   "fields": [
+    "capitalization",
+    "country",
+    "description",
+    "founded_year",
+    "funds_raised",
+    "main_competitors",
+    "main_investors",
+    "revenue_millions"
+   ]
+  },
+  {
+   "id": 3941,
+   "name": "Histovery",
+   "fields": [
+    "country",
+    "description",
+    "founded_year",
+    "main_competitors",
+    "main_investors",
+    "revenue_millions"
+   ]
+  },
+  {
+   "id": 4462,
+   "name": "Holtzbrinck Digital",
+   "fields": [
+    "country",
+    "description",
+    "founded_year",
+    "main_competitors",
+    "main_investors"
+   ]
+  },
+  {
+   "id": 4685,
+   "name": "Home Instead",
+   "fields": [
+    "country",
+    "description",
+    "founded_year",
+    "main_competitors",
+    "main_investors",
+    "revenue_millions"
+   ]
+  },
+  {
+   "id": 4774,
+   "name": "HongShan (Sequoia China)",
+   "fields": [
+    "country",
+    "description",
+    "founded_year",
+    "funds_raised",
+    "main_competitors",
+    "main_investors"
+   ]
+  },
+  {
+   "id": 4687,
+   "name": "Honor",
+   "fields": [
+    "capitalization",
+    "country",
+    "description",
+    "founded_year",
+    "funds_raised",
+    "main_competitors",
+    "main_investors",
+    "revenue_millions"
+   ]
+  },
+  {
+   "id": 3663,
+   "name": "Hoppscotch",
+   "fields": [
+    "country",
+    "description",
+    "founded_year",
+    "funds_raised",
+    "main_competitors",
+    "main_investors"
+   ]
+  },
+  {
+   "id": 3091,
+   "name": "HTC (2017 - 1100)",
+   "fields": [
+    "capitalization",
+    "country",
+    "description",
+    "founded_year",
+    "main_competitors",
+    "main_investors",
+    "revenue_millions"
+   ]
+  },
+  {
+   "id": 3340,
+   "name": "Huawei(smartphone)",
+   "fields": [
+    "country",
+    "description",
+    "founded_year",
+    "main_competitors",
+    "main_investors",
+    "revenue_millions"
+   ]
+  },
+  {
+   "id": 2374,
+   "name": "HubSpot",
+   "fields": [
+    "capitalization",
+    "country",
+    "founded_year",
+    "funds_raised",
+    "main_investors",
+    "revenue_millions"
+   ]
+  },
+  {
+   "id": 3890,
+   "name": "Humbi AI",
+   "fields": [
+    "country",
+    "description",
+    "founded_year",
+    "main_competitors"
+   ]
+  },
+  {
+   "id": 4012,
+   "name": "Hypertec",
+   "fields": [
+    "country",
+    "description",
+    "founded_year",
+    "main_competitors",
+    "main_investors",
+    "revenue_millions"
+   ]
+  },
+  {
+   "id": 3810,
+   "name": "iBionext.",
+   "fields": [
+    "country",
+    "description",
+    "founded_year",
+    "funds_raised",
+    "main_competitors",
+    "main_investors"
+   ]
+  },
+  {
+   "id": 4779,
+   "name": "ICBC International",
+   "fields": [
+    "country",
+    "description",
+    "founded_year",
+    "main_competitors",
+    "main_investors"
+   ]
+  },
+  {
+   "id": 4413,
+   "name": "Illuminate Financial",
+   "fields": [
+    "country",
+    "description",
+    "founded_year",
+    "funds_raised",
+    "main_competitors",
+    "main_investors"
+   ]
+  },
+  {
+   "id": 4614,
+   "name": "Imagine K12",
+   "fields": [
+    "country",
+    "description",
+    "founded_year",
+    "main_competitors",
+    "main_investors"
+   ]
+  },
+  {
+   "id": 3264,
+   "name": "Imbio",
+   "fields": [
+    "country",
+    "description",
+    "founded_year",
+    "funds_raised",
+    "main_competitors",
+    "main_investors",
+    "revenue_millions"
+   ]
+  },
+  {
+   "id": 4562,
+   "name": "Impact Engine",
+   "fields": [
+    "country",
+    "description",
+    "founded_year",
+    "funds_raised",
+    "main_competitors",
+    "main_investors"
+   ]
+  },
+  {
+   "id": 1982,
+   "name": "INCEPTO MEDICAL",
+   "fields": [
+    "founded_year",
+    "funds_raised",
+    "main_competitors",
+    "main_investors",
+    "revenue_millions"
+   ]
+  },
+  {
+   "id": 3486,
+   "name": "Incode Technologies(États-Unis)",
+   "fields": [
+    "capitalization",
+    "country",
+    "description",
+    "founded_year",
+    "funds_raised",
+    "main_competitors",
+    "main_investors",
+    "revenue_millions"
+   ]
+  },
+  {
+   "id": 3630,
+   "name": "Indeed",
+   "fields": [
+    "country",
+    "description",
+    "founded_year",
+    "main_competitors",
+    "main_investors",
+    "revenue_millions"
+   ]
+  },
+  {
+   "id": 3670,
+   "name": "India Quotient",
+   "fields": [
+    "country",
+    "description",
+    "founded_year",
+    "funds_raised",
+    "main_competitors",
+    "main_investors"
+   ]
+  },
+  {
+   "id": 4055,
+   "name": "Inetum",
+   "fields": [
+    "capitalization",
+    "country",
+    "description",
+    "founded_year",
+    "main_competitors",
+    "main_investors",
+    "revenue_millions"
+   ]
+  },
+  {
+   "id": 4781,
+   "name": "Infervision",
+   "fields": [
+    "capitalization",
+    "country",
+    "description",
+    "founded_year",
+    "funds_raised",
+    "main_competitors",
+    "main_investors",
+    "revenue_millions"
+   ]
+  },
+  {
+   "id": 4673,
+   "name": "Infinitus",
+   "fields": [
+    "capitalization",
+    "country",
+    "description",
+    "founded_year",
+    "funds_raised",
+    "main_competitors",
+    "main_investors",
+    "revenue_millions"
+   ]
+  },
+  {
+   "id": 4910,
+   "name": "Infobip",
+   "fields": [
+    "capitalization",
+    "country",
+    "description",
+    "founded_year",
+    "funds_raised",
+    "main_competitors",
+    "main_investors",
+    "revenue_millions"
+   ]
+  },
+  {
+   "id": 3597,
+   "name": "Inhubber",
+   "fields": [
+    "country",
+    "description",
+    "founded_year",
+    "funds_raised",
+    "main_competitors",
+    "main_investors"
+   ]
+  },
+  {
+   "id": 3811,
+   "name": "iniVation(Suisse)",
+   "fields": [
+    "country",
+    "description",
+    "founded_year",
+    "funds_raised",
+    "main_competitors",
+    "main_investors",
+    "revenue_millions"
+   ]
+  },
+  {
+   "id": 3391,
+   "name": "Inmarsat",
+   "fields": [
+    "capitalization",
+    "country",
+    "description",
+    "founded_year",
+    "main_competitors",
+    "main_investors",
+    "revenue_millions"
+   ]
+  },
+  {
+   "id": 4833,
+   "name": "INMO",
+   "fields": [
+    "country",
+    "description",
+    "founded_year",
+    "funds_raised",
+    "main_competitors",
+    "main_investors"
+   ]
+  },
+  {
+   "id": 3921,
+   "name": "Innovacom",
+   "fields": [
+    "country",
+    "description",
+    "founded_year",
+    "funds_raised",
+    "main_competitors",
+    "main_investors"
+   ]
+  },
+  {
+   "id": 4868,
+   "name": "Innovid",
+   "fields": [
+    "capitalization",
+    "country",
+    "description",
+    "founded_year",
+    "funds_raised",
+    "main_competitors",
+    "main_investors",
+    "revenue_millions"
+   ]
+  },
+  {
+   "id": 4805,
+   "name": "Innoviz",
+   "fields": [
+    "capitalization",
+    "country",
+    "description",
+    "founded_year",
+    "funds_raised",
+    "main_competitors",
+    "main_investors",
+    "revenue_millions"
+   ]
+  },
+  {
+   "id": 3662,
+   "name": "Insomnia",
+   "fields": [
+    "country",
+    "description",
+    "founded_year",
+    "main_competitors",
+    "main_investors"
+   ]
+  },
+  {
+   "id": 4901,
+   "name": "Inspur.",
+   "fields": [
+    "capitalization",
+    "country",
+    "description",
+    "founded_year",
+    "main_competitors",
+    "main_investors",
+    "revenue_millions"
+   ]
+  },
+  {
+   "id": 3928,
+   "name": "Insulet",
+   "fields": [
+    "capitalization",
+    "country",
+    "description",
+    "founded_year",
+    "main_competitors",
+    "main_investors",
+    "revenue_millions"
+   ]
+  },
+  {
+   "id": 4889,
+   "name": "Integral Ad Science",
+   "fields": [
+    "capitalization",
+    "country",
+    "description",
+    "founded_year",
+    "funds_raised",
+    "main_competitors",
+    "main_investors",
+    "revenue_millions"
+   ]
+  },
+  {
+   "id": 4115,
+   "name": "Intelsat.",
+   "fields": [
+    "capitalization",
+    "country",
+    "description",
+    "founded_year",
+    "main_competitors",
+    "main_investors",
+    "revenue_millions"
+   ]
+  },
+  {
+   "id": 4840,
+   "name": "Interpublic Group (IPG)",
+   "fields": [
+    "capitalization",
+    "country",
+    "description",
+    "founded_year",
+    "main_competitors",
+    "main_investors",
+    "revenue_millions"
+   ]
+  },
+  {
+   "id": 3483,
+   "name": "iProov(Royaume-Uni)",
+   "fields": [
+    "capitalization",
+    "country",
+    "description",
+    "founded_year",
+    "funds_raised",
+    "main_competitors",
+    "main_investors",
+    "revenue_millions"
+   ]
+  },
+  {
+   "id": 4719,
+   "name": "IQVIA",
+   "fields": [
+    "capitalization",
+    "country",
+    "description",
+    "founded_year",
+    "main_competitors",
+    "main_investors",
+    "revenue_millions"
+   ]
+  },
+  {
+   "id": 4069,
+   "name": "Iremos",
+   "fields": [
+    "country",
+    "description",
+    "founded_year",
+    "main_competitors"
+   ]
+  },
+  {
+   "id": 3904,
+   "name": "ISAI",
+   "fields": [
+    "country",
+    "description",
+    "founded_year",
+    "funds_raised",
+    "main_competitors",
+    "main_investors"
+   ]
+  },
+  {
+   "id": 3160,
+   "name": "ISALT",
+   "fields": [
+    "country",
+    "description",
+    "founded_year",
+    "main_competitors",
+    "main_investors"
+   ]
+  },
+  {
+   "id": 3649,
+   "name": "Isomorphic Labs(Royaume-Uni)",
+   "fields": [
+    "country",
+    "description",
+    "founded_year",
+    "main_competitors",
+    "main_investors"
+   ]
+  },
+  {
+   "id": 3276,
+   "name": "Itochu",
+   "fields": [
+    "capitalization",
+    "country",
+    "description",
+    "founded_year",
+    "main_competitors",
+    "main_investors",
+    "revenue_millions"
+   ]
+  },
+  {
+   "id": 3201,
+   "name": "Ivo",
+   "fields": [
+    "country",
+    "description",
+    "founded_year",
+    "funds_raised",
+    "main_competitors",
+    "main_investors",
+    "revenue_millions"
+   ]
+  },
+  {
+   "id": 3850,
+   "name": "IVP",
+   "fields": [
+    "country",
+    "description",
+    "founded_year",
+    "funds_raised",
+    "main_competitors",
+    "main_investors"
+   ]
+  },
+  {
+   "id": 3716,
+   "name": "J&T Express",
+   "fields": [
+    "capitalization",
+    "country",
+    "description",
+    "founded_year",
+    "funds_raised",
+    "main_competitors",
+    "main_investors",
+    "revenue_millions"
+   ]
+  },
+  {
+   "id": 3236,
+   "name": "JAMA Network",
+   "fields": [
+    "country",
+    "description",
+    "founded_year",
+    "main_competitors",
+    "main_investors",
+    "revenue_millions"
+   ]
+  },
+  {
+   "id": 3171,
+   "name": "Jamespot",
+   "fields": [
+    "country",
+    "description",
+    "founded_year",
+    "main_competitors",
+    "revenue_millions"
+   ]
+  },
+  {
+   "id": 4272,
+   "name": "Jane Street",
+   "fields": [
+    "country",
+    "description",
+    "founded_year",
+    "main_competitors",
+    "main_investors",
+    "revenue_millions"
+   ]
+  },
+  {
+   "id": 3189,
+   "name": "JanitorAI",
+   "fields": [
+    "country",
+    "description",
+    "founded_year",
+    "main_competitors"
+   ]
+  },
+  {
+   "id": 4923,
+   "name": "Janus Henderson",
+   "fields": [
+    "capitalization",
+    "country",
+    "description",
+    "founded_year",
+    "main_competitors",
+    "main_investors",
+    "revenue_millions"
+   ]
+  },
+  {
+   "id": 3747,
+   "name": "JCET Group",
+   "fields": [
+    "capitalization",
+    "country",
+    "description",
+    "founded_year",
+    "main_competitors",
+    "main_investors",
+    "revenue_millions"
+   ]
+  },
+  {
+   "id": 2402,
+   "name": "JD.com",
+   "fields": [
+    "capitalization",
+    "country",
+    "founded_year",
+    "main_investors",
+    "revenue_millions"
+   ]
+  },
+  {
+   "id": 3642,
+   "name": "Jimini AI",
+   "fields": [
+    "country",
+    "description",
+    "founded_year",
+    "funds_raised",
+    "main_competitors",
+    "main_investors"
+   ]
+  },
+  {
+   "id": 861,
+   "name": "JinaAI",
+   "fields": [
+    "capitalization",
+    "founded_year",
+    "funds_raised",
+    "main_competitors",
+    "main_investors",
+    "revenue_millions"
+   ]
+  },
+  {
+   "id": 4329,
+   "name": "JLL Spark",
+   "fields": [
+    "country",
+    "description",
+    "founded_year",
+    "funds_raised",
+    "main_competitors",
+    "main_investors"
+   ]
+  },
+  {
+   "id": 4005,
+   "name": "John Deere",
+   "fields": [
+    "capitalization",
+    "country",
+    "description",
+    "founded_year",
+    "main_competitors",
+    "main_investors",
+    "revenue_millions"
+   ]
+  },
+  {
+   "id": 4161,
+   "name": "John Wiley & Sons.",
+   "fields": [
+    "capitalization",
+    "country",
+    "description",
+    "founded_year",
+    "main_competitors",
+    "main_investors",
+    "revenue_millions"
+   ]
+  },
+  {
+   "id": 3629,
+   "name": "Join",
+   "fields": [
+    "country",
+    "description",
+    "founded_year",
+    "funds_raised",
+    "main_competitors",
+    "main_investors",
+    "revenue_millions"
+   ]
+  },
+  {
+   "id": 1821,
+   "name": "JPMorgan Chase & Co.",
+   "fields": [
+    "capitalization",
+    "country",
+    "description",
+    "founded_year",
+    "main_competitors",
+    "main_investors",
+    "revenue_millions"
+   ]
+  },
+  {
+   "id": 4382,
+   "name": "Jump Trading",
+   "fields": [
+    "country",
+    "description",
+    "founded_year",
+    "main_competitors",
+    "main_investors"
+   ]
+  },
+  {
+   "id": 2407,
+   "name": "Juniper Networks",
+   "fields": [
+    "capitalization",
+    "country",
+    "founded_year",
+    "main_investors",
+    "revenue_millions"
+   ]
+  },
+  {
+   "id": 4887,
+   "name": "JustPremium",
+   "fields": [
+    "capitalization",
+    "country",
+    "description",
+    "founded_year",
+    "funds_raised",
+    "main_competitors",
+    "main_investors",
+    "revenue_millions"
+   ]
+  },
+  {
+   "id": 4346,
+   "name": "K5 Global",
+   "fields": [
+    "country",
+    "description",
+    "founded_year",
+    "funds_raised",
+    "main_competitors",
+    "main_investors"
+   ]
+  },
+  {
+   "id": 4748,
+   "name": "Kaia Health",
+   "fields": [
+    "capitalization",
+    "country",
+    "description",
+    "founded_year",
+    "funds_raised",
+    "main_competitors",
+    "main_investors",
+    "revenue_millions"
+   ]
+  },
+  {
+   "id": 4882,
+   "name": "Kamua",
+   "fields": [
+    "country",
+    "description",
+    "founded_year",
+    "main_competitors",
+    "main_investors"
+   ]
+  },
+  {
+   "id": 4446,
+   "name": "Kaplan",
+   "fields": [
+    "country",
+    "description",
+    "founded_year",
+    "main_competitors",
+    "main_investors",
+    "revenue_millions"
+   ]
+  },
+  {
+   "id": 4356,
+   "name": "Kaya",
+   "fields": [
+    "country",
+    "description",
+    "founded_year",
+    "funds_raised",
+    "main_competitors",
+    "main_investors"
+   ]
+  },
+  {
+   "id": 4344,
+   "name": "Keren Maccabi",
+   "fields": [
+    "country",
+    "description",
+    "founded_year",
+    "main_competitors",
+    "main_investors"
+   ]
+  },
+  {
+   "id": 3228,
+   "name": "Kleiner Perkins",
+   "fields": [
+    "country",
+    "description",
+    "founded_year",
+    "funds_raised",
+    "main_competitors",
+    "main_investors"
+   ]
+  },
+  {
+   "id": 4440,
+   "name": "Knewton",
+   "fields": [
+    "capitalization",
+    "country",
+    "description",
+    "founded_year",
+    "funds_raised",
+    "main_competitors",
+    "main_investors",
+    "revenue_millions"
+   ]
+  },
+  {
+   "id": 3511,
+   "name": "Komatsu.",
+   "fields": [
+    "capitalization",
+    "country",
+    "description",
+    "founded_year",
+    "main_competitors",
+    "main_investors",
+    "revenue_millions"
+   ]
+  },
+  {
+   "id": 4436,
+   "name": "Korea Development Bank (KDB)",
+   "fields": [
+    "country",
+    "description",
+    "founded_year",
+    "main_competitors",
+    "main_investors",
+    "revenue_millions"
+   ]
+  },
+  {
+   "id": 3920,
+   "name": "Kreaxi",
+   "fields": [
+    "country",
+    "description",
+    "founded_year",
+    "funds_raised",
+    "main_competitors",
+    "main_investors"
+   ]
+  },
+  {
+   "id": 3844,
+   "name": "Kuaishou Technology (69%)",
+   "fields": [
+    "capitalization",
+    "country",
+    "description",
+    "founded_year",
+    "funds_raised",
+    "main_competitors",
+    "main_investors",
+    "revenue_millions"
+   ]
+  },
+  {
+   "id": 4121,
+   "name": "Kunlun Tech",
+   "fields": [
+    "capitalization",
+    "country",
+    "description",
+    "founded_year",
+    "main_competitors",
+    "main_investors",
+    "revenue_millions"
+   ]
+  },
+  {
+   "id": 4245,
+   "name": "Laconia",
+   "fields": [
+    "country",
+    "description",
+    "founded_year",
+    "funds_raised",
+    "main_competitors",
+    "main_investors"
+   ]
+  },
+  {
+   "id": 3951,
+   "name": "Lamy Liaisons",
+   "fields": [
+    "country",
+    "description",
+    "founded_year",
+    "main_competitors",
+    "main_investors",
+    "revenue_millions"
+   ]
+  },
+  {
+   "id": 4848,
+   "name": "Landor & Fitch",
+   "fields": [
+    "country",
+    "description",
+    "founded_year",
+    "main_competitors",
+    "main_investors",
+    "revenue_millions"
+   ]
+  },
+  {
+   "id": 4445,
+   "name": "Langoo (acquired 2021)",
+   "fields": [
+    "country",
+    "description",
+    "founded_year",
+    "main_competitors",
+    "main_investors"
+   ]
+  },
+  {
+   "id": 4455,
+   "name": "Langotalk",
+   "fields": [
+    "country",
+    "description",
+    "founded_year",
+    "main_competitors",
+    "main_investors"
+   ]
+  },
+  {
+   "id": 4097,
+   "name": "Latitude",
+   "fields": [
+    "country",
+    "description",
+    "founded_year",
+    "funds_raised",
+    "main_competitors",
+    "main_investors",
+    "revenue_millions"
+   ]
+  },
+  {
+   "id": 4403,
+   "name": "LDVP",
+   "fields": [
+    "country",
+    "description",
+    "founded_year",
+    "funds_raised",
+    "main_competitors",
+    "main_investors"
+   ]
+  },
+  {
+   "id": 4098,
+   "name": "Leaps by Bayer",
+   "fields": [
+    "country",
+    "description",
+    "founded_year",
+    "funds_raised",
+    "main_competitors",
+    "main_investors"
+   ]
+  },
+  {
+   "id": 4508,
+   "name": "Learning Commons",
+   "fields": [
+    "country",
+    "description",
+    "founded_year",
+    "main_competitors",
+    "main_investors"
+   ]
+  },
+  {
+   "id": 4572,
+   "name": "LearnStart",
+   "fields": [
+    "country",
+    "description",
+    "founded_year",
+    "funds_raised",
+    "main_competitors",
+    "main_investors"
+   ]
+  },
+  {
+   "id": 3936,
+   "name": "Leeto",
+   "fields": [
+    "country",
+    "description",
+    "founded_year",
+    "funds_raised",
+    "main_competitors",
+    "main_investors",
+    "revenue_millions"
+   ]
+  },
+  {
+   "id": 4837,
+   "name": "Legal & General",
+   "fields": [
+    "capitalization",
+    "country",
+    "description",
+    "founded_year",
+    "main_competitors",
+    "main_investors",
+    "revenue_millions"
+   ]
+  },
+  {
+   "id": 3957,
+   "name": "LegalProd IA",
+   "fields": [
+    "country",
+    "description",
+    "founded_year",
+    "main_competitors"
+   ]
+  },
+  {
+   "id": 3342,
+   "name": "Lenovo(PC)",
+   "fields": [
+    "capitalization",
+    "country",
+    "description",
+    "founded_year",
+    "main_competitors",
+    "main_investors",
+    "revenue_millions"
+   ]
+  },
+  {
+   "id": 3460,
+   "name": "Leroy Merlin(Groupe Adeo)",
+   "fields": [
+    "country",
+    "description",
+    "founded_year",
+    "main_competitors",
+    "main_investors",
+    "revenue_millions"
+   ]
+  },
+  {
+   "id": 2157,
+   "name": "LexisNexis",
+   "fields": [
+    "country",
+    "founded_year",
+    "main_investors",
+    "revenue_millions"
+   ]
+  },
+  {
+   "id": 3952,
+   "name": "Lextenso",
+   "fields": [
+    "country",
+    "description",
+    "founded_year",
+    "main_competitors",
+    "main_investors",
+    "revenue_millions"
+   ]
+  },
+  {
+   "id": 3711,
+   "name": "Li Auto",
+   "fields": [
+    "capitalization",
+    "country",
+    "description",
+    "founded_year",
+    "funds_raised",
+    "main_competitors",
+    "main_investors",
+    "revenue_millions"
+   ]
+  },
+  {
+   "id": 4667,
+   "name": "LinkedIn",
+   "fields": [
+    "country",
+    "description",
+    "founded_year",
+    "main_competitors",
+    "revenue_millions"
+   ]
+  },
+  {
+   "id": 4338,
+   "name": "LionBird",
+   "fields": [
+    "country",
+    "description",
+    "founded_year",
+    "funds_raised",
+    "main_competitors",
+    "main_investors"
+   ]
+  },
+  {
+   "id": 3244,
+   "name": "LiteLLM",
+   "fields": [
+    "country",
+    "description",
+    "founded_year",
+    "funds_raised",
+    "main_competitors",
+    "main_investors"
+   ]
+  },
+  {
+   "id": 3102,
+   "name": "Lobe",
+   "fields": [
+    "country",
+    "description",
+    "founded_year",
+    "main_competitors",
+    "main_investors"
+   ]
+  },
+  {
+   "id": 3089,
+   "name": "Looker (2019 - 2600)",
+   "fields": [
+    "capitalization",
+    "country",
+    "description",
+    "founded_year",
+    "funds_raised",
+    "main_competitors",
+    "main_investors",
+    "revenue_millions"
+   ]
+  },
+  {
+   "id": 3191,
+   "name": "Loverse",
+   "fields": [
+    "country",
+    "description",
+    "founded_year",
+    "main_competitors",
+    "main_investors"
+   ]
+  },
+  {
+   "id": 4858,
+   "name": "LTV.ai",
+   "fields": [
+    "country",
+    "description",
+    "founded_year",
+    "funds_raised",
+    "main_competitors",
+    "main_investors"
+   ]
+  },
+  {
+   "id": 3667,
+   "name": "Lufthansa Systems",
+   "fields": [
+    "country",
+    "description",
+    "founded_year",
+    "main_competitors",
+    "main_investors",
+    "revenue_millions"
+   ]
+  },
+  {
+   "id": 4737,
+   "name": "Luma Health",
+   "fields": [
+    "capitalization",
+    "country",
+    "description",
+    "founded_year",
+    "funds_raised",
+    "main_competitors",
+    "main_investors",
+    "revenue_millions"
+   ]
+  },
+  {
+   "id": 3417,
+   "name": "LumenVox",
+   "fields": [
+    "country",
+    "description",
+    "founded_year",
+    "main_competitors",
+    "revenue_millions"
+   ]
+  },
+  {
+   "id": 4804,
+   "name": "Luminar",
+   "fields": [
+    "capitalization",
+    "country",
+    "description",
+    "founded_year",
+    "funds_raised",
+    "main_competitors",
+    "main_investors",
+    "revenue_millions"
+   ]
+  },
+  {
+   "id": 3613,
+   "name": "Luminence",
+   "fields": [
+    "country",
+    "description",
+    "founded_year",
+    "main_competitors"
+   ]
+  },
+  {
+   "id": 3964,
+   "name": "Lumnion",
+   "fields": [
+    "country",
+    "description",
+    "founded_year",
+    "funds_raised",
+    "main_competitors",
+    "main_investors"
+   ]
+  },
+  {
+   "id": 4278,
+   "name": "LVMH",
+   "fields": [
+    "capitalization",
+    "country",
+    "description",
+    "founded_year",
+    "main_competitors",
+    "main_investors",
+    "revenue_millions"
+   ]
+  },
+  {
+   "id": 3883,
+   "name": "M12",
+   "fields": [
+    "country",
+    "description",
+    "founded_year",
+    "main_competitors",
+    "main_investors"
+   ]
+  },
+  {
+   "id": 1723,
+   "name": "Magento",
+   "fields": [
+    "capitalization",
+    "country",
+    "description",
+    "founded_year",
+    "funds_raised",
+    "main_competitors",
+    "main_investors",
+    "revenue_millions"
+   ]
+  },
+  {
+   "id": 3974,
+   "name": "MAIF Avenir",
+   "fields": [
+    "country",
+    "description",
+    "founded_year",
+    "funds_raised",
+    "main_competitors",
+    "main_investors"
+   ]
+  },
+  {
+   "id": 4171,
+   "name": "MaintainX (Mai 2026)",
+   "fields": [
+    "capitalization",
+    "country",
+    "description",
+    "founded_year",
+    "funds_raised",
+    "main_competitors",
+    "main_investors",
+    "revenue_millions"
+   ]
+  },
+  {
+   "id": 4047,
+   "name": "Manifold Bio",
+   "fields": [
+    "country",
+    "description",
+    "founded_year",
+    "funds_raised",
+    "main_competitors",
+    "main_investors"
+   ]
+  },
+  {
+   "id": 4472,
+   "name": "Mark Cuban Companies",
+   "fields": [
+    "country",
+    "description",
+    "founded_year",
+    "main_competitors",
+    "main_investors"
+   ]
+  },
+  {
+   "id": 4549,
+   "name": "MasterClass",
+   "fields": [
+    "capitalization",
+    "country",
+    "description",
+    "founded_year",
+    "funds_raised",
+    "main_competitors",
+    "main_investors",
+    "revenue_millions"
+   ]
+  },
+  {
+   "id": 3701,
+   "name": "Mattermost",
+   "fields": [
+    "capitalization",
+    "country",
+    "description",
+    "founded_year",
+    "funds_raised",
+    "main_competitors",
+    "main_investors",
+    "revenue_millions"
+   ]
+  },
+  {
+   "id": 4722,
+   "name": "Mavens",
+   "fields": [
+    "country",
+    "description",
+    "founded_year",
+    "main_competitors",
+    "main_investors",
+    "revenue_millions"
+   ]
+  },
+  {
+   "id": 3466,
+   "name": "Maverick Silicon",
+   "fields": [
+    "country",
+    "description",
+    "founded_year",
+    "funds_raised",
+    "main_competitors",
+    "main_investors"
+   ]
+  },
+  {
+   "id": 3981,
+   "name": "MBDA",
+   "fields": [
+    "country",
+    "description",
+    "founded_year",
+    "main_competitors",
+    "main_investors",
+    "revenue_millions"
+   ]
+  },
+  {
+   "id": 4645,
+   "name": "MBOSS",
+   "fields": [
+    "country",
+    "description",
+    "founded_year",
+    "main_competitors"
+   ]
+  },
+  {
+   "id": 4082,
+   "name": "McKesson",
+   "fields": [
+    "capitalization",
+    "country",
+    "description",
+    "founded_year",
+    "main_competitors",
+    "main_investors",
+    "revenue_millions"
+   ]
+  },
+  {
+   "id": 4857,
+   "name": "Media.Monks",
+   "fields": [
+    "capitalization",
+    "country",
+    "description",
+    "founded_year",
+    "main_competitors",
+    "main_investors",
+    "revenue_millions"
+   ]
+  },
+  {
+   "id": 3869,
+   "name": "Medicus Health",
+   "fields": [
+    "country",
+    "description",
+    "founded_year",
+    "main_competitors",
+    "revenue_millions"
+   ]
+  },
+  {
+   "id": 3932,
+   "name": "Mediq",
+   "fields": [
+    "country",
+    "description",
+    "founded_year",
+    "main_competitors",
+    "main_investors",
+    "revenue_millions"
+   ]
+  },
+  {
+   "id": 4080,
+   "name": "MEDITECH",
+   "fields": [
+    "capitalization",
+    "country",
+    "description",
+    "founded_year",
+    "main_competitors",
+    "main_investors",
+    "revenue_millions"
+   ]
+  },
+  {
+   "id": 3528,
+   "name": "MedTech Innovator.",
+   "fields": [
+    "country",
+    "description",
+    "founded_year",
+    "main_competitors",
+    "main_investors"
+   ]
+  },
+  {
+   "id": 3152,
+   "name": "Megvii (Face++)",
+   "fields": [
+    "capitalization",
+    "country",
+    "description",
+    "founded_year",
+    "funds_raised",
+    "main_competitors",
+    "main_investors",
+    "revenue_millions"
+   ]
+  },
+  {
+   "id": 3948,
+   "name": "Meltwater",
+   "fields": [
+    "capitalization",
+    "country",
+    "description",
+    "founded_year",
+    "main_competitors",
+    "main_investors",
+    "revenue_millions"
+   ]
+  },
+  {
+   "id": 4205,
+   "name": "Memrise",
+   "fields": [
+    "country",
+    "description",
+    "founded_year",
+    "funds_raised",
+    "main_competitors",
+    "main_investors",
+    "revenue_millions"
+   ]
+  },
+  {
+   "id": 4003,
+   "name": "Mercedes-Benz",
+   "fields": [
+    "capitalization",
+    "country",
+    "description",
+    "founded_year",
+    "main_competitors",
+    "main_investors",
+    "revenue_millions"
+   ]
+  },
+  {
+   "id": 4049,
+   "name": "Merck & Co",
+   "fields": [
+    "capitalization",
+    "country",
+    "description",
+    "founded_year",
+    "main_competitors",
+    "main_investors",
+    "revenue_millions"
+   ]
+  },
+  {
+   "id": 3464,
+   "name": "Merck KGaA",
+   "fields": [
+    "capitalization",
+    "country",
+    "description",
+    "founded_year",
+    "main_competitors",
+    "main_investors",
+    "revenue_millions"
+   ]
+  },
+  {
+   "id": 3266,
+   "name": "Mercy",
+   "fields": [
+    "country",
+    "description",
+    "founded_year",
+    "main_competitors",
+    "revenue_millions"
+   ]
+  },
+  {
+   "id": 4222,
+   "name": "Meritech",
+   "fields": [
+    "country",
+    "description",
+    "founded_year",
+    "funds_raised",
+    "main_competitors",
+    "main_investors"
+   ]
+  },
+  {
+   "id": 4911,
+   "name": "MessageBird",
+   "fields": [
+    "capitalization",
+    "country",
+    "description",
+    "founded_year",
+    "funds_raised",
+    "main_competitors",
+    "main_investors",
+    "revenue_millions"
+   ]
+  },
+  {
+   "id": 3186,
+   "name": "Meta(Muse)",
+   "fields": [
+    "capitalization",
+    "country",
+    "description",
+    "founded_year",
+    "main_competitors",
+    "main_investors",
+    "revenue_millions"
+   ]
+  },
+  {
+   "id": 3792,
+   "name": "MetroLyrics",
+   "fields": [
+    "country",
+    "description",
+    "founded_year",
+    "main_competitors",
+    "revenue_millions"
+   ]
+  },
+  {
+   "id": 1906,
+   "name": "Microchip Technology",
+   "fields": [
+    "main_investors"
+   ]
+  },
+  {
+   "id": 3700,
+   "name": "Microsoft(Teams)",
+   "fields": [
+    "capitalization",
+    "country",
+    "description",
+    "founded_year",
+    "main_competitors",
+    "main_investors",
+    "revenue_millions"
+   ]
+  },
+  {
+   "id": 3530,
+   "name": "Midas",
+   "fields": [
+    "country",
+    "description",
+    "founded_year",
+    "funds_raised",
+    "main_competitors",
+    "main_investors",
+    "revenue_millions"
+   ]
+  },
+  {
+   "id": 3841,
+   "name": "Middleware (AI Agent)",
+   "fields": [
+    "country",
+    "description",
+    "founded_year",
+    "funds_raised",
+    "main_competitors",
+    "main_investors"
+   ]
+  },
+  {
+   "id": 143,
+   "name": "Midjourney",
+   "fields": [
+    "description",
+    "main_competitors",
+    "main_investors",
+    "revenue_millions"
+   ]
+  },
+  {
+   "id": 4793,
+   "name": "miHoYo (HoYoverse)",
+   "fields": [
+    "capitalization",
+    "country",
+    "description",
+    "founded_year",
+    "main_competitors",
+    "main_investors",
+    "revenue_millions"
+   ]
+  },
+  {
+   "id": 4249,
+   "name": "Millennium New Horizons",
+   "fields": [
+    "country",
+    "description",
+    "founded_year",
+    "main_competitors",
+    "main_investors"
+   ]
+  },
+  {
+   "id": 4185,
+   "name": "Minds",
+   "fields": [
+    "country",
+    "description",
+    "founded_year",
+    "funds_raised",
+    "main_competitors",
+    "main_investors",
+    "revenue_millions"
+   ]
+  },
+  {
+   "id": 3277,
+   "name": "Mitsubishi Electric",
+   "fields": [
+    "capitalization",
+    "country",
+    "description",
+    "founded_year",
+    "main_competitors",
+    "main_investors",
+    "revenue_millions"
+   ]
+  },
+  {
+   "id": 3275,
+   "name": "Mizuho",
+   "fields": [
+    "capitalization",
+    "country",
+    "description",
+    "founded_year",
+    "main_competitors",
+    "main_investors",
+    "revenue_millions"
+   ]
+  },
+  {
+   "id": 4790,
+   "name": "Mobike",
+   "fields": [
+    "capitalization",
+    "country",
+    "description",
+    "founded_year",
+    "funds_raised",
+    "main_competitors",
+    "main_investors",
+    "revenue_millions"
+   ]
+  },
+  {
+   "id": 4021,
+   "name": "Mobileye (Intel)",
+   "fields": [
+    "capitalization",
+    "country",
+    "description",
+    "founded_year",
+    "main_competitors",
+    "main_investors",
+    "revenue_millions"
+   ]
+  },
+  {
+   "id": 4756,
+   "name": "Mobvoi",
+   "fields": [
+    "capitalization",
+    "country",
+    "description",
+    "founded_year",
+    "funds_raised",
+    "main_competitors",
+    "main_investors",
+    "revenue_millions"
+   ]
+  },
+  {
+   "id": 3299,
+   "name": "Modal",
+   "fields": [
+    "capitalization",
+    "country",
+    "description",
+    "founded_year",
+    "funds_raised",
+    "main_competitors",
+    "main_investors",
+    "revenue_millions"
+   ]
+  },
+  {
+   "id": 3863,
+   "name": "MonDocteur",
+   "fields": [
+    "capitalization",
+    "country",
+    "description",
+    "founded_year",
+    "funds_raised",
+    "main_competitors",
+    "main_investors",
+    "revenue_millions"
+   ]
+  },
+  {
+   "id": 3147,
+   "name": "Moonshot AI (Kimi)",
+   "fields": [
+    "capitalization",
+    "country",
+    "description",
+    "founded_year",
+    "funds_raised",
+    "main_competitors",
+    "main_investors",
+    "revenue_millions"
+   ]
+  },
+  {
+   "id": 4663,
+   "name": "Morgenthaler",
+   "fields": [
+    "country",
+    "description",
+    "founded_year",
+    "funds_raised",
+    "main_competitors",
+    "main_investors"
+   ]
+  },
+  {
+   "id": 4017,
+   "name": "Moz",
+   "fields": [
+    "country",
+    "description",
+    "founded_year",
+    "main_competitors",
+    "main_investors",
+    "revenue_millions"
+   ]
+  },
+  {
+   "id": 4087,
+   "name": "Mu Sigma",
+   "fields": [
+    "capitalization",
+    "country",
+    "description",
+    "founded_year",
+    "funds_raised",
+    "main_competitors",
+    "main_investors",
+    "revenue_millions"
+   ]
+  },
+  {
+   "id": 3273,
+   "name": "MUFG",
+   "fields": [
+    "capitalization",
+    "country",
+    "description",
+    "founded_year",
+    "main_competitors",
+    "main_investors",
+    "revenue_millions"
+   ]
+  },
+  {
+   "id": 4084,
+   "name": "Mujin",
+   "fields": [
+    "capitalization",
+    "country",
+    "description",
+    "founded_year",
+    "funds_raised",
+    "main_competitors",
+    "main_investors",
+    "revenue_millions"
+   ]
+  },
+  {
+   "id": 4479,
+   "name": "MyChild (acquired 2016)",
+   "fields": [
+    "country",
+    "description",
+    "founded_year",
+    "main_competitors",
+    "main_investors"
+   ]
+  },
+  {
+   "id": 4928,
+   "name": "Mycom OSI (Service assurance cloud software)",
+   "fields": [
+    "country",
+    "description",
+    "founded_year",
+    "main_competitors",
+    "main_investors",
+    "revenue_millions"
+   ]
+  },
+  {
+   "id": 4192,
+   "name": "Nautilus Labs",
+   "fields": [
+    "country",
+    "description",
+    "founded_year",
+    "funds_raised",
+    "main_competitors",
+    "main_investors",
+    "revenue_millions"
+   ]
+  },
+  {
+   "id": 4869,
+   "name": "NBCUniversal",
+   "fields": [
+    "country",
+    "description",
+    "founded_year",
+    "main_competitors",
+    "main_investors",
+    "revenue_millions"
+   ]
+  },
+  {
+   "id": 3457,
+   "name": "nCino",
+   "fields": [
+    "capitalization",
+    "country",
+    "description",
+    "founded_year",
+    "funds_raised",
+    "main_competitors",
+    "main_investors",
+    "revenue_millions"
+   ]
+  },
+  {
+   "id": 3421,
+   "name": "Nebius Group (Nebius)",
+   "fields": [
+    "capitalization",
+    "country",
+    "description",
+    "founded_year",
+    "funds_raised",
+    "main_competitors",
+    "main_investors",
+    "revenue_millions"
+   ]
+  },
+  {
+   "id": 3235,
+   "name": "NEJM Group",
+   "fields": [
+    "country",
+    "description",
+    "founded_year",
+    "main_competitors",
+    "main_investors",
+    "revenue_millions"
+   ]
+  },
+  {
+   "id": 3534,
+   "name": "Neko Health",
+   "fields": [
+    "capitalization",
+    "country",
+    "description",
+    "founded_year",
+    "funds_raised",
+    "main_competitors",
+    "main_investors",
+    "revenue_millions"
+   ]
+  },
+  {
+   "id": 4166,
+   "name": "Nemetschek (Archicad)",
+   "fields": [
+    "capitalization",
+    "country",
+    "description",
+    "founded_year",
+    "main_competitors",
+    "main_investors",
+    "revenue_millions"
+   ]
+  },
+  {
+   "id": 4352,
+   "name": "Neo",
+   "fields": [
+    "country",
+    "description",
+    "founded_year",
+    "funds_raised",
+    "main_competitors",
+    "main_investors"
+   ]
+  },
+  {
+   "id": 3178,
+   "name": "NeoGenomics",
+   "fields": [
+    "capitalization",
+    "country",
+    "description",
+    "founded_year",
+    "main_competitors",
+    "main_investors",
+    "revenue_millions"
+   ]
+  },
+  {
+   "id": 4924,
+   "name": "Netcracker",
+   "fields": [
+    "country",
+    "description",
+    "founded_year",
+    "main_competitors",
+    "main_investors",
+    "revenue_millions"
+   ]
+  },
+  {
+   "id": 3345,
+   "name": "Netflix(Entertainment)",
+   "fields": [
+    "capitalization",
+    "country",
+    "description",
+    "founded_year",
+    "main_competitors",
+    "main_investors",
+    "revenue_millions"
+   ]
+  },
+  {
+   "id": 3643,
+   "name": "Netherlands Aerospace Group",
+   "fields": [
+    "country",
+    "description",
+    "founded_year",
+    "main_competitors",
+    "main_investors"
+   ]
+  },
+  {
+   "id": 4416,
+   "name": "Neva SGR",
+   "fields": [
+    "country",
+    "description",
+    "founded_year",
+    "funds_raised",
+    "main_competitors",
+    "main_investors"
+   ]
+  },
+  {
+   "id": 3271,
+   "name": "New Enterprise Associates (NEA)",
+   "fields": [
+    "country",
+    "description",
+    "founded_year",
+    "funds_raised",
+    "main_competitors",
+    "main_investors"
+   ]
+  },
+  {
+   "id": 4794,
+   "name": "New Oriental",
+   "fields": [
+    "capitalization",
+    "country",
+    "description",
+    "founded_year",
+    "main_competitors",
+    "main_investors",
+    "revenue_millions"
+   ]
+  },
+  {
+   "id": 3665,
+   "name": "NewBlack",
+   "fields": [
+    "country",
+    "description",
+    "founded_year",
+    "funds_raised",
+    "main_competitors",
+    "main_investors",
+    "revenue_millions"
+   ]
+  },
+  {
+   "id": 3685,
+   "name": "Next New Networks",
+   "fields": [
+    "capitalization",
+    "country",
+    "description",
+    "founded_year",
+    "funds_raised",
+    "main_competitors",
+    "main_investors",
+    "revenue_millions"
+   ]
+  },
+  {
+   "id": 4610,
+   "name": "Next Tech",
+   "fields": [
+    "country",
+    "description",
+    "founded_year",
+    "main_competitors",
+    "main_investors"
+   ]
+  },
+  {
+   "id": 3170,
+   "name": "Nextcloud",
+   "fields": [
+    "country",
+    "description",
+    "founded_year",
+    "main_competitors",
+    "main_investors",
+    "revenue_millions"
+   ]
+  },
+  {
+   "id": 3976,
+   "name": "NextRetreat",
+   "fields": [
+    "country",
+    "description",
+    "founded_year",
+    "funds_raised",
+    "main_competitors",
+    "main_investors"
+   ]
+  },
+  {
+   "id": 4248,
+   "name": "NFDG (Nat Friedman & Daniel Gross)",
+   "fields": [
+    "country",
+    "description",
+    "founded_year",
+    "funds_raised",
+    "main_competitors",
+    "main_investors"
+   ]
+  },
+  {
+   "id": 4360,
+   "name": "NFX",
+   "fields": [
+    "country",
+    "description",
+    "founded_year",
+    "funds_raised",
+    "main_competitors",
+    "main_investors"
+   ]
+  },
+  {
+   "id": 3455,
+   "name": "NIBC Bank.",
+   "fields": [
+    "capitalization",
+    "country",
+    "description",
+    "founded_year",
+    "main_competitors",
+    "main_investors",
+    "revenue_millions"
+   ]
+  },
+  {
+   "id": 4175,
+   "name": "NICE",
+   "fields": [
+    "capitalization",
+    "country",
+    "description",
+    "founded_year",
+    "main_competitors",
+    "main_investors",
+    "revenue_millions"
+   ]
+  },
+  {
+   "id": 3514,
+   "name": "Nightwatch",
+   "fields": [
+    "country",
+    "description",
+    "founded_year",
+    "main_competitors",
+    "main_investors",
+    "revenue_millions"
+   ]
+  },
+  {
+   "id": 3697,
+   "name": "Nike",
+   "fields": [
+    "capitalization",
+    "country",
+    "description",
+    "founded_year",
+    "main_competitors",
+    "main_investors",
+    "revenue_millions"
+   ]
+  },
+  {
+   "id": 4904,
+   "name": "Nimble Storage",
+   "fields": [
+    "capitalization",
+    "country",
+    "description",
+    "founded_year",
+    "funds_raised",
+    "main_competitors",
+    "main_investors",
+    "revenue_millions"
+   ]
+  },
+  {
+   "id": 3503,
+   "name": "Nissan",
+   "fields": [
+    "capitalization",
+    "country",
+    "description",
+    "founded_year",
+    "main_competitors",
+    "main_investors",
+    "revenue_millions"
+   ]
+  },
+  {
+   "id": 4197,
+   "name": "Nomi AI",
+   "fields": [
+    "country",
+    "description",
+    "founded_year",
+    "main_competitors",
+    "main_investors"
+   ]
+  },
+  {
+   "id": 4347,
+   "name": "Nordstar",
+   "fields": [
+    "country",
+    "description",
+    "founded_year",
+    "funds_raised",
+    "main_competitors",
+    "main_investors"
+   ]
+  },
+  {
+   "id": 4836,
+   "name": "Norges Bank",
+   "fields": [
+    "country",
+    "description",
+    "founded_year",
+    "main_competitors",
+    "main_investors",
+    "revenue_millions"
+   ]
+  },
+  {
+   "id": 4420,
+   "name": "Norwest",
+   "fields": [
+    "country",
+    "description",
+    "founded_year",
+    "main_investors"
+   ]
+  },
+  {
+   "id": 3545,
+   "name": "Novalis Biotech",
+   "fields": [
+    "country",
+    "description",
+    "founded_year",
+    "funds_raised",
+    "main_competitors",
+    "main_investors"
+   ]
+  },
+  {
+   "id": 4024,
+   "name": "Novatek",
+   "fields": [
+    "capitalization",
+    "country",
+    "description",
+    "founded_year",
+    "main_competitors",
+    "main_investors",
+    "revenue_millions"
+   ]
+  },
+  {
+   "id": 3387,
+   "name": "Nuance Communications(Microsoft)",
+   "fields": [
+    "capitalization",
+    "country",
+    "description",
+    "founded_year",
+    "main_competitors",
+    "main_investors",
+    "revenue_millions"
+   ]
+  },
+  {
+   "id": 3535,
+   "name": "numares AG",
+   "fields": [
+    "country",
+    "description",
+    "founded_year",
+    "funds_raised",
+    "main_competitors",
+    "main_investors"
+   ]
+  },
+  {
+   "id": 3458,
+   "name": "Numerated",
+   "fields": [
+    "country",
+    "description",
+    "founded_year",
+    "funds_raised",
+    "main_competitors",
+    "main_investors",
+    "revenue_millions"
+   ]
+  },
+  {
+   "id": 4602,
+   "name": "O'Reilly Media",
+   "fields": [
+    "country",
+    "description",
+    "founded_year",
+    "main_competitors",
+    "main_investors",
+    "revenue_millions"
+   ]
+  },
+  {
+   "id": 4025,
+   "name": "Oak HC/FT",
+   "fields": [
+    "country",
+    "description",
+    "founded_year",
+    "funds_raised",
+    "main_competitors",
+    "main_investors"
+   ]
+  },
+  {
+   "id": 4177,
+   "name": "Observe.AI",
+   "fields": [
+    "capitalization",
+    "country",
+    "description",
+    "founded_year",
+    "funds_raised",
+    "main_competitors",
+    "main_investors",
+    "revenue_millions"
+   ]
+  },
+  {
+   "id": 4068,
+   "name": "Ockham Solutions",
+   "fields": [
+    "country",
+    "description",
+    "founded_year",
+    "main_competitors"
+   ]
+  },
+  {
+   "id": 3937,
+   "name": "Odigo",
+   "fields": [
+    "country",
+    "description",
+    "founded_year",
+    "main_competitors",
+    "main_investors",
+    "revenue_millions"
+   ]
+  },
+  {
+   "id": 4842,
+   "name": "Ogilvy Group",
+   "fields": [
+    "country",
+    "description",
+    "founded_year",
+    "main_competitors",
+    "main_investors",
+    "revenue_millions"
+   ]
+  },
+  {
+   "id": 4746,
+   "name": "Omada Health",
+   "fields": [
+    "capitalization",
+    "country",
+    "description",
+    "founded_year",
+    "funds_raised",
+    "main_competitors",
+    "main_investors",
+    "revenue_millions"
+   ]
+  },
+  {
+   "id": 3615,
+   "name": "Omdena",
+   "fields": [
+    "country",
+    "description",
+    "founded_year",
+    "main_competitors",
+    "main_investors",
+    "revenue_millions"
+   ]
+  },
+  {
+   "id": 4530,
+   "name": "Omidyar Network",
+   "fields": [
+    "country",
+    "description",
+    "founded_year",
+    "funds_raised",
+    "main_competitors",
+    "main_investors"
+   ]
+  },
+  {
+   "id": 4838,
+   "name": "Omnicom Group",
+   "fields": [
+    "capitalization",
+    "country",
+    "description",
+    "founded_year",
+    "main_competitors",
+    "main_investors",
+    "revenue_millions"
+   ]
+  },
+  {
+   "id": 4023,
+   "name": "OmniVision",
+   "fields": [
+    "capitalization",
+    "country",
+    "description",
+    "founded_year",
+    "main_competitors",
+    "main_investors",
+    "revenue_millions"
+   ]
+  },
+  {
+   "id": 4733,
+   "name": "One Medical",
+   "fields": [
+    "capitalization",
+    "country",
+    "description",
+    "founded_year",
+    "funds_raised",
+    "main_competitors",
+    "main_investors",
+    "revenue_millions"
+   ]
+  },
+  {
+   "id": 3485,
+   "name": "Oosto(anciennement AnyVision - Israël/USA)",
+   "fields": [
+    "capitalization",
+    "country",
+    "description",
+    "founded_year",
+    "funds_raised",
+    "main_competitors",
+    "main_investors",
+    "revenue_millions"
+   ]
+  },
+  {
+   "id": 3223,
+   "name": "OpenAI(DAall-e)",
+   "fields": [
+    "capitalization",
+    "country",
+    "description",
+    "founded_year",
+    "funds_raised",
+    "main_competitors",
+    "main_investors",
+    "revenue_millions"
+   ]
+  },
+  {
+   "id": 3656,
+   "name": "OpenSearch",
+   "fields": [
+    "country",
+    "description",
+    "founded_year",
+    "main_competitors",
+    "main_investors"
+   ]
+  },
+  {
+   "id": 3507,
+   "name": "OpenSpace.ai",
+   "fields": [
+    "capitalization",
+    "country",
+    "description",
+    "founded_year",
+    "funds_raised",
+    "main_competitors",
+    "main_investors",
+    "revenue_millions"
+   ]
+  },
+  {
+   "id": 4893,
+   "name": "Optimove",
+   "fields": [
+    "capitalization",
+    "country",
+    "description",
+    "founded_year",
+    "funds_raised",
+    "main_competitors",
+    "main_investors",
+    "revenue_millions"
+   ]
+  },
+  {
+   "id": 4925,
+   "name": "Oracle Communications",
+   "fields": [
+    "country",
+    "description",
+    "founded_year",
+    "main_competitors",
+    "main_investors",
+    "revenue_millions"
+   ]
+  },
+  {
+   "id": 3956,
+   "name": "Ordalie",
+   "fields": [
+    "country",
+    "description",
+    "founded_year",
+    "main_competitors",
+    "main_investors"
+   ]
+  },
+  {
+   "id": 3098,
+   "name": "Osmos",
+   "fields": [
+    "country",
+    "description",
+    "founded_year",
+    "funds_raised",
+    "main_competitors",
+    "main_investors"
+   ]
+  },
+  {
+   "id": 4806,
+   "name": "Ouster",
+   "fields": [
+    "capitalization",
+    "country",
+    "description",
+    "founded_year",
+    "funds_raised",
+    "main_competitors",
+    "main_investors",
+    "revenue_millions"
+   ]
+  },
+  {
+   "id": 3660,
+   "name": "Outrider",
+   "fields": [
+    "capitalization",
+    "country",
+    "description",
+    "founded_year",
+    "funds_raised",
+    "main_competitors",
+    "main_investors",
+    "revenue_millions"
+   ]
+  },
+  {
+   "id": 3899,
+   "name": "Pacvue",
+   "fields": [
+    "capitalization",
+    "country",
+    "description",
+    "founded_year",
+    "main_competitors",
+    "main_investors",
+    "revenue_millions"
+   ]
+  },
+  {
+   "id": 4182,
+   "name": "Page.AI",
+   "fields": [
+    "capitalization",
+    "country",
+    "description",
+    "founded_year",
+    "funds_raised",
+    "main_competitors",
+    "main_investors",
+    "revenue_millions"
+   ]
+  },
+  {
+   "id": 3436,
+   "name": "PAL robotics",
+   "fields": [
+    "country",
+    "description",
+    "founded_year",
+    "main_competitors",
+    "revenue_millions"
+   ]
+  },
+  {
+   "id": 4038,
+   "name": "PandaDoc",
+   "fields": [
+    "capitalization",
+    "country",
+    "description",
+    "founded_year",
+    "funds_raised",
+    "main_competitors",
+    "main_investors",
+    "revenue_millions"
+   ]
+  },
+  {
+   "id": 3958,
+   "name": "Pappers Justice",
+   "fields": [
+    "country",
+    "description",
+    "founded_year",
+    "main_competitors",
+    "main_investors",
+    "revenue_millions"
+   ]
+  },
+  {
+   "id": 4859,
+   "name": "Paramark",
+   "fields": [
+    "country",
+    "description",
+    "founded_year",
+    "funds_raised",
+    "main_competitors",
+    "main_investors"
+   ]
+  },
+  {
+   "id": 3470,
+   "name": "Parrot",
+   "fields": [
+    "capitalization",
+    "country",
+    "description",
+    "founded_year",
+    "main_competitors",
+    "main_investors",
+    "revenue_millions"
+   ]
+  },
+  {
+   "id": 4669,
+   "name": "Pathway",
+   "fields": [
+    "country",
+    "description",
+    "founded_year",
+    "funds_raised",
+    "main_competitors",
+    "main_investors"
+   ]
+  },
+  {
+   "id": 3635,
+   "name": "Paylocity",
+   "fields": [
+    "capitalization",
+    "country",
+    "description",
+    "founded_year",
+    "main_competitors",
+    "main_investors",
+    "revenue_millions"
+   ]
+  },
+  {
+   "id": 4129,
+   "name": "PayPal",
+   "fields": [
+    "capitalization",
+    "country",
+    "description",
+    "founded_year",
+    "main_competitors",
+    "main_investors",
+    "revenue_millions"
+   ]
+  },
+  {
+   "id": 4892,
+   "name": "Pecan AI",
+   "fields": [
+    "capitalization",
+    "country",
+    "description",
+    "founded_year",
+    "funds_raised",
+    "main_competitors",
+    "main_investors",
+    "revenue_millions"
+   ]
+  },
+  {
+   "id": 4724,
+   "name": "Perceptive Advisors",
+   "fields": [
+    "country",
+    "description",
+    "founded_year",
+    "funds_raised",
+    "main_competitors",
+    "main_investors"
+   ]
+  },
+  {
+   "id": 3901,
+   "name": "Perpetua",
+   "fields": [
+    "capitalization",
+    "country",
+    "description",
+    "founded_year",
+    "main_competitors",
+    "main_investors",
+    "revenue_millions"
+   ]
+  },
+  {
+   "id": 3633,
+   "name": "Personio",
+   "fields": [
+    "capitalization",
+    "country",
+    "description",
+    "founded_year",
+    "funds_raised",
+    "main_competitors",
+    "main_investors",
+    "revenue_millions"
+   ]
+  },
+  {
+   "id": 3800,
+   "name": "Pex",
+   "fields": [
+    "capitalization",
+    "country",
+    "description",
+    "founded_year",
+    "funds_raised",
+    "main_competitors",
+    "main_investors",
+    "revenue_millions"
+   ]
+  },
+  {
+   "id": 3889,
+   "name": "Pharmacy Quality Solutions",
+   "fields": [
+    "country",
+    "description",
+    "founded_year",
+    "main_competitors",
+    "main_investors",
+    "revenue_millions"
+   ]
+  },
+  {
+   "id": 4048,
+   "name": "Phenomic AI",
+   "fields": [
+    "country",
+    "description",
+    "founded_year",
+    "funds_raised",
+    "main_competitors",
+    "main_investors"
+   ]
+  },
+  {
+   "id": 3382,
+   "name": "Physical Works",
+   "fields": [
+    "country",
+    "description",
+    "founded_year",
+    "main_competitors"
+   ]
+  },
+  {
+   "id": 3512,
+   "name": "Piavita",
+   "fields": [
+    "country",
+    "description",
+    "founded_year",
+    "funds_raised",
+    "main_competitors",
+    "main_investors"
+   ]
+  },
+  {
+   "id": 4712,
+   "name": "Pieces",
+   "fields": [
+    "country",
+    "description",
+    "founded_year",
+    "funds_raised",
+    "main_competitors",
+    "main_investors"
+   ]
+  },
+  {
+   "id": 4399,
+   "name": "Pitango",
+   "fields": [
+    "country",
+    "description",
+    "founded_year",
+    "funds_raised",
+    "main_competitors",
+    "main_investors"
+   ]
+  },
+  {
+   "id": 4174,
+   "name": "PlanGrid (gestion de chantiers).",
+   "fields": [
+    "capitalization",
+    "country",
+    "description",
+    "founded_year",
+    "funds_raised",
+    "main_competitors",
+    "main_investors",
+    "revenue_millions"
+   ]
+  },
+  {
+   "id": 4366,
+   "name": "Playfair",
+   "fields": [
+    "country",
+    "description",
+    "founded_year",
+    "funds_raised",
+    "main_competitors",
+    "main_investors"
+   ]
+  },
+  {
+   "id": 4912,
+   "name": "Plivo",
+   "fields": [
+    "capitalization",
+    "country",
+    "description",
+    "founded_year",
+    "funds_raised",
+    "main_competitors",
+    "main_investors",
+    "revenue_millions"
+   ]
+  },
+  {
+   "id": 4370,
+   "name": "Plug and Play",
+   "fields": [
+    "country",
+    "description",
+    "founded_year",
+    "main_competitors",
+    "main_investors"
+   ]
+  },
+  {
+   "id": 3591,
+   "name": "Plume Labs",
+   "fields": [
+    "country",
+    "description",
+    "founded_year",
+    "funds_raised",
+    "main_competitors",
+    "main_investors",
+    "revenue_millions"
+   ]
+  },
+  {
+   "id": 3394,
+   "name": "Pony.ai",
+   "fields": [
+    "capitalization",
+    "country",
+    "description",
+    "founded_year",
+    "funds_raised",
+    "main_competitors",
+    "main_investors",
+    "revenue_millions"
+   ]
+  },
+  {
+   "id": 4123,
+   "name": "Poplar",
+   "fields": [
+    "country",
+    "description",
+    "founded_year",
+    "funds_raised",
+    "main_competitors",
+    "main_investors"
+   ]
+  },
+  {
+   "id": 3242,
+   "name": "Porkey",
+   "fields": [
+    "country",
+    "description",
+    "founded_year",
+    "funds_raised",
+    "main_competitors",
+    "main_investors"
+   ]
+  },
+  {
+   "id": 3654,
+   "name": "PostgreSQL",
+   "fields": [
+    "country",
+    "description",
+    "founded_year",
+    "main_competitors",
+    "main_investors"
+   ]
+  },
+  {
+   "id": 4034,
+   "name": "PostHog",
+   "fields": [
+    "capitalization",
+    "country",
+    "description",
+    "founded_year",
+    "funds_raised",
+    "main_competitors",
+    "main_investors",
+    "revenue_millions"
+   ]
+  },
+  {
+   "id": 3954,
+   "name": "Predictice",
+   "fields": [
+    "country",
+    "description",
+    "founded_year",
+    "funds_raised",
+    "main_competitors",
+    "main_investors",
+    "revenue_millions"
+   ]
+  },
+  {
+   "id": 4144,
+   "name": "PrestaShop",
+   "fields": [
+    "country",
+    "description",
+    "founded_year",
+    "main_competitors",
+    "main_investors",
+    "revenue_millions"
+   ]
+  },
+  {
+   "id": 4646,
+   "name": "Princeton Review",
+   "fields": [
+    "country",
+    "description",
+    "founded_year",
+    "main_competitors",
+    "main_investors",
+    "revenue_millions"
+   ]
+  },
+  {
+   "id": 4732,
+   "name": "Priority Health",
+   "fields": [
+    "country",
+    "description",
+    "founded_year",
+    "main_competitors",
+    "main_investors",
+    "revenue_millions"
+   ]
+  },
+  {
+   "id": 3484,
+   "name": "PrivateID(États-Unis)",
+   "fields": [
+    "country",
+    "description",
+    "founded_year",
+    "funds_raised",
+    "main_competitors",
+    "main_investors"
+   ]
+  },
+  {
+   "id": 4474,
+   "name": "Procare Solutions",
+   "fields": [
+    "capitalization",
+    "country",
+    "description",
+    "founded_year",
+    "main_competitors",
+    "main_investors",
+    "revenue_millions"
+   ]
+  },
+  {
+   "id": 4636,
+   "name": "Procreate",
+   "fields": [
+    "country",
+    "description",
+    "founded_year",
+    "main_competitors",
+    "main_investors",
+    "revenue_millions"
+   ]
+  },
+  {
+   "id": 3897,
+   "name": "Profitero",
+   "fields": [
+    "capitalization",
+    "country",
+    "description",
+    "founded_year",
+    "funds_raised",
+    "main_competitors",
+    "main_investors",
+    "revenue_millions"
+   ]
+  },
+  {
+   "id": 4639,
+   "name": "Prosus (Naspers)",
+   "fields": [
+    "capitalization",
+    "country",
+    "description",
+    "founded_year",
+    "main_competitors",
+    "main_investors",
+    "revenue_millions"
+   ]
+  },
+  {
+   "id": 3828,
+   "name": "Protai Bio",
+   "fields": [
+    "country",
+    "description",
+    "founded_year",
+    "funds_raised",
+    "main_competitors",
+    "main_investors"
+   ]
+  },
+  {
+   "id": 4046,
+   "name": "ProteinQure",
+   "fields": [
+    "country",
+    "description",
+    "founded_year",
+    "funds_raised",
+    "main_competitors",
+    "main_investors"
+   ]
+  },
+  {
+   "id": 4635,
+   "name": "Public Room",
+   "fields": [
+    "country",
+    "description",
+    "founded_year",
+    "main_competitors"
+   ]
+  },
+  {
+   "id": 3451,
+   "name": "Publicis Groupe",
+   "fields": [
+    "capitalization",
+    "country",
+    "description",
+    "founded_year",
+    "main_competitors",
+    "main_investors",
+    "revenue_millions"
+   ]
+  },
+  {
+   "id": 4444,
+   "name": "Qualson (acquired 2024)",
+   "fields": [
+    "country",
+    "description",
+    "founded_year",
+    "main_competitors",
+    "main_investors",
+    "revenue_millions"
+   ]
+  },
+  {
+   "id": 3908,
+   "name": "Quanta Computer",
+   "fields": [
+    "capitalization",
+    "country",
+    "description",
+    "founded_year",
+    "main_competitors",
+    "main_investors",
+    "revenue_millions"
+   ]
+  },
+  {
+   "id": 3963,
+   "name": "Quantee",
+   "fields": [
+    "country",
+    "description",
+    "founded_year",
+    "funds_raised",
+    "main_competitors",
+    "main_investors"
+   ]
+  },
+  {
+   "id": 4797,
+   "name": "Quantic Dream",
+   "fields": [
+    "country",
+    "description",
+    "founded_year",
+    "main_competitors",
+    "main_investors",
+    "revenue_millions"
+   ]
+  },
+  {
+   "id": 3902,
+   "name": "Quantonation",
+   "fields": [
+    "country",
+    "description",
+    "founded_year",
+    "funds_raised",
+    "main_competitors",
+    "main_investors"
+   ]
+  },
+  {
+   "id": 4105,
+   "name": "Quantum AI",
+   "fields": [
+    "country",
+    "description",
+    "founded_year",
+    "main_competitors",
+    "main_investors"
+   ]
+  }
+ ],
+ "skipped_investors": [],
+ "unknown": [
+  "Gumloop",
+  "HP Inc.",
+  "Hyundai Motor Company",
+  "Lambda",
+  "Lefebvre Dalloz",
+  "Limitless",
+  "Livongo",
+  "Macquarie Group",
+  "Majestic",
+  "Moody's",
+  "Nuvia",
+  "Oxford University Press"
+ ]
+}

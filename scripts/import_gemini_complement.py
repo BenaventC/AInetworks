@@ -33,11 +33,16 @@ import sys
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 DB = os.path.join(ROOT, 'database.db')
+# Target file: --file <name> (searched in complementIren/ then Archives_Iren/),
+# default = the first batch.
 FILENAME = 'gemini-code-1796288731050.txt'
+if '--file' in sys.argv:
+    FILENAME = sys.argv[sys.argv.index('--file') + 1]
 SRC = os.path.join(ROOT, 'complementIren', FILENAME)
 if not os.path.exists(SRC):
     SRC = os.path.join(ROOT, 'complementIren', 'Archives_Iren', FILENAME)
-AUDIT = os.path.join(ROOT, 'exports', 'gemini_complement_import_audit.json')
+AUDIT = os.path.join(ROOT, 'exports',
+                     f"gemini_complement_import_audit_{os.path.splitext(FILENAME)[0].split('-')[-1]}.json")
 
 sys.path.insert(0, os.path.join(ROOT, 'scripts'))
 from setup_change_log import set_context, reset_context  # noqa: E402
