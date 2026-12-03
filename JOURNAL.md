@@ -4,6 +4,27 @@ Journal de bord du projet *Réseaux d'acteurs IA*. **Toute modification de la ba
 (`database.db`) ou des notebooks d'analyse doit y être consignée** : date, objet,
 script ou méthode, volumes touchés, sauvegarde et commit associés.
 
+## 2026-12-03 — Migration des fiches requalifiées Investor (salve manuelle)
+
+**Objet** : base
+
+**Opération** :
+- migration des 13 fiches marquées `organization_type='Investor'` par le propriétaire :
+  **6 insertions** (Generali France, Greenoaks, SIG China, SVCI, Steve Chen, Stripes) et
+  **7 fusions** (Berkshire Hathaway, GIM Marcel Dassault, General Atlantic, Goldman Sachs,
+  HongShan, + Greylock et State Street fusionnés de force sur Greylock Partners et
+  State Street Corporation via renommage préalable), 30 relations reprises en
+  `participations` ;
+- qualification immédiate des 6 nouveaux : `investor_type`, pays, `ownership`
+  (SIG China → Susquehanna), descriptions FR, `is_validated=0` ;
+- rejeu : 0 candidat ; `integrity_check` ok ; 0 mojibake ; table investors 100 % typée.
+
+**État de la base** : 4 310 entreprises · 518 investisseurs.
+**Sauvegarde / audit** : `database_backups/database_before_investor_migration_20261203_1124.db`,
+`exports/investor_migration_audit.json`, `exports/investors_qualification_audit_2026-12-03b.json`.
+**Commit** : voir historique du 2026-12-03.
+
+
 ## 2026-12-03 — Import du lot ISE Final Database (défense & aérospatial)
 
 **Objet** : base

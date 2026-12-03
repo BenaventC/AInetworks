@@ -1,0 +1,38 @@
+[
+ {
+  "id": 524,
+  "investor_type": "Industriel stratégique",
+  "country": "France",
+  "ownership": null
+ },
+ {
+  "id": 525,
+  "investor_type": "Growth Equity",
+  "country": "United States",
+  "ownership": null
+ },
+ {
+  "id": 526,
+  "investor_type": "Venture Capital",
+  "country": "China",
+  "ownership": "Susquehanna International Group"
+ },
+ {
+  "id": 527,
+  "investor_type": "Club d'investissement",
+  "country": "United States",
+  "ownership": null
+ },
+ {
+  "id": 528,
+  "investor_type": "Investisseur individuel",
+  "country": "United States",
+  "ownership": null
+ },
+ {
+  "id": 529,
+  "investor_type": "Growth Equity",
+  "country": "United States",
+  "ownership": null
+ }
+]

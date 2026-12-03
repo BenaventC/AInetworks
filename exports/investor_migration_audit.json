@@ -1,1646 +1,350 @@
 {
-  "generated_at": "2026-12-03T08:43:36.145Z",
+  "generated_at": "2026-12-03T10:24:20.470Z",
   "applied": true,
   "candidates": [
     {
-      "enterprise_id": 4419,
-      "name": "8VC",
-      "action": "insert",
-      "investor_id": null,
-      "investor_type": null,
-      "participations": "Cognition AI, Generalist AI",
-      "fields": [
-        "participations"
-      ]
-    },
-    {
-      "enterprise_id": 3861,
-      "name": "A.P. Moller Holding",
-      "action": "insert",
-      "investor_id": null,
-      "investor_type": null,
-      "participations": "Doctolib",
-      "fields": [
-        "participations"
-      ]
-    },
-    {
-      "enterprise_id": 4856,
-      "name": "A16z Scout Fund",
-      "action": "insert",
-      "investor_id": null,
-      "investor_type": null,
-      "participations": "AdsGency",
-      "fields": [
-        "participations"
-      ]
-    },
-    {
-      "enterprise_id": 3396,
-      "name": "ARK Investment Management LLC",
+      "enterprise_id": 3123,
+      "name": "Berkshire Hathaway",
       "action": "merge",
-      "investor_id": 173,
+      "investor_id": 19,
       "investor_type": null,
-      "participations": "Recursion Pharmaceuticals, Tesla, Nvidia, OpenAI, Anthropic, xAI, Figure AI, UiPath, Palantir",
-      "fields": []
+      "participations": "Apple, IBM, Alphabet, NVIDIA, Bank of America, American Express, Coca-Cola, Chevron, BYD, Snowflake (ex-position), Itochu",
+      "fields": [
+        "founded_year",
+        "main_competitors",
+        "participations"
+      ]
     },
     {
-      "enterprise_id": 4907,
-      "name": "ARK Investment Management LLC (dup a)",
+      "enterprise_id": 3453,
+      "name": "GIM Marcel Dassault",
       "action": "merge",
-      "investor_id": 173,
+      "investor_id": 62,
       "investor_type": null,
-      "participations": "Recursion Pharmaceuticals, Tesla, Nvidia, OpenAI, Anthropic, xAI, Figure AI, UiPath, Palantir, Twilio",
+      "participations": "AMI, Dassault Aviation (~65%), Dassault Systèmes (~40%), Figaro Groupe, Artcurial, BioMérieux, AMI Labs, Dassault Systèmes(Projet Living Heart / Living Lung), Dassault Aviation",
       "fields": [
+        "founded_year",
+        "revenue_millions",
+        "main_competitors",
+        "company_status",
         "participations"
       ]
     },
     {
-      "enterprise_id": 4931,
-      "name": "ARK Investment Management LLC (dup b)",
+      "enterprise_id": 3690,
+      "name": "General Atlantic",
       "action": "merge",
-      "investor_id": 173,
+      "investor_id": 64,
       "investor_type": null,
-      "participations": "Recursion Pharmaceuticals, Tesla, Nvidia, OpenAI, Anthropic, xAI, Figure AI, UiPath, Palantir, Zoom Video Communications",
+      "participations": "Ant Group, ByteDance, Anthropic, Shein, Airbnb, Adyen, Wiz, Doctolib, PathAI, Incode Technologies(États-Unis), ByteDance(Seedance), Mu Sigma, Biofourmis, Quizlet, Doctor On Demand",
       "fields": [
+        "founded_year",
+        "main_competitors",
+        "company_status",
         "participations"
       ]
     },
     {
-      "enterprise_id": 4269,
-      "name": "Amplify Partners",
+      "enterprise_id": 3969,
+      "name": "Generali France",
       "action": "insert",
       "investor_id": null,
       "investor_type": null,
-      "participations": "Antithesis, Boltz, Hex, DatologyAI, Diffbot",
+      "participations": "AI6 TECHOLOGIES",
       "fields": [
+        "country",
+        "founded_year",
+        "description",
+        "revenue_millions",
+        "main_competitors",
+        "company_status",
         "participations"
       ]
     },
     {
-      "enterprise_id": 3424,
-      "name": "Arena Holdings",
+      "enterprise_id": 3318,
+      "name": "Goldman Sachs",
       "action": "merge",
-      "investor_id": 12,
+      "investor_id": 67,
       "investor_type": null,
-      "participations": "Celonis, Anthropic, Scale AI, Ramp, Figma, Notion",
-      "fields": []
-    },
-    {
-      "enterprise_id": 4679,
-      "name": "BDT and MSD Partners",
-      "action": "insert",
-      "investor_id": null,
-      "investor_type": null,
-      "participations": "Cera Care",
+      "participations": "4Paradigm, ByteDance, Harvey, Mistral AI, Anthropic (via fonds clients), Stripe, Wiz, Databricks, Pluralsight, Persado, GumGum, CallMiner, Page.AI, Infervision, Zipwhip",
       "fields": [
+        "founded_year",
+        "revenue_millions",
+        "main_competitors",
         "participations"
       ]
     },
     {
-      "enterprise_id": 4759,
-      "name": "Bank of China Group Investment",
+      "enterprise_id": 4275,
+      "name": "Greenoaks",
       "action": "insert",
       "investor_id": null,
       "investor_type": null,
-      "participations": "Megvii",
+      "participations": "Superblocks, Applied Compute, The Bot Company, Viz.ai, Sierra, Personio, Brex, Commure",
       "fields": [
-        "participations"
+        "country",
+        "founded_year",
+        "description",
+        "main_competitors",
+        "company_status",
+        "participations",
+        "capital_investi"
       ]
     },
     {
-      "enterprise_id": 4431,
-      "name": "Berkeley Angel Network",
-      "action": "insert",
-      "investor_id": null,
-      "investor_type": null,
-      "participations": "InOrbit",
-      "fields": [
-        "participations"
-      ]
-    },
-    {
-      "enterprise_id": 4216,
-      "name": "Blackstone Innovations Investments",
-      "action": "insert",
-      "investor_id": null,
-      "investor_type": null,
-      "participations": "7AI",
-      "fields": [
-        "participations"
-      ]
-    },
-    {
-      "enterprise_id": 4723,
-      "name": "Breakaway Partners",
-      "action": "insert",
-      "investor_id": null,
-      "investor_type": null,
-      "participations": "Komodo Health",
-      "fields": [
-        "participations"
-      ]
-    },
-    {
-      "enterprise_id": 4630,
-      "name": "Burda Principal Investments",
-      "action": "insert",
-      "investor_id": null,
-      "investor_type": null,
-      "participations": "Skillshare",
-      "fields": [
-        "participations"
-      ]
-    },
-    {
-      "enterprise_id": 4826,
-      "name": "CDH Investments",
-      "action": "insert",
-      "investor_id": null,
-      "investor_type": null,
-      "participations": "DeepGlint",
-      "fields": [
-        "participations"
-      ]
-    },
-    {
-      "enterprise_id": 4065,
-      "name": "CHAPS Holding",
-      "action": "insert",
-      "investor_id": null,
-      "investor_type": null,
-      "participations": "ChapsVision",
-      "fields": [
-        "participations"
-      ]
-    },
-    {
-      "enterprise_id": 4694,
-      "name": "CPP Investments",
-      "action": "insert",
-      "investor_id": null,
-      "investor_type": null,
-      "participations": "insitro",
-      "fields": [
-        "participations"
-      ]
-    },
-    {
-      "enterprise_id": 3520,
-      "name": "Carma Fund (Fonds d'investissement axé sur la santé en Europe)",
-      "action": "insert",
-      "investor_id": null,
-      "investor_type": null,
-      "participations": "Acorai",
-      "fields": [
-        "participations"
-      ]
-    },
-    {
-      "enterprise_id": 3406,
-      "name": "CenterBook Partners LP (1.42 %)",
+      "enterprise_id": 4217,
+      "name": "Greylock Partners (dup)",
       "action": "merge",
-      "investor_id": 40,
+      "investor_id": 476,
       "investor_type": null,
-      "participations": "WhiteFiber, Positions liquides sur les marchés actions mondiaux (dont valeurs IA/tech)",
-      "fields": []
-    },
-    {
-      "enterprise_id": 4767,
-      "name": "China Internet Investment Fund",
-      "action": "insert",
-      "investor_id": null,
-      "investor_type": null,
-      "participations": "CloudWalk Technology",
+      "participations": "Netic, Ambiance, Lyra Health, 7AI, Bretton AI, Seesaw, Included Health",
       "fields": [
-        "participations"
+        "founded_year",
+        "main_competitors",
+        "company_status",
+        "participations",
+        "capital_investi"
       ]
     },
     {
-      "enterprise_id": 3337,
-      "name": "Cisco Investments",
+      "enterprise_id": 4774,
+      "name": "HongShan (Sequoia China)",
       "action": "merge",
-      "investor_id": 42,
+      "investor_id": 74,
       "investor_type": null,
-      "participations": "World Labs, Cohere, Mistral AI, Scale AI, CoreWeave, Hugging Face, Rubrik",
-      "fields": []
-    },
-    {
-      "enterprise_id": 4483,
-      "name": "Coherence Fund",
-      "action": "insert",
-      "investor_id": null,
-      "investor_type": null,
-      "participations": "Brisk Teaching, Diffit",
+      "participations": "01.AI, ByteDance, Alibaba, Meituan, Pinduoduo, Moonshot AI, Zhipu AI, MiniMax, Unitree Robotics, Horizon Robotics, Yitu Technology, DeepGlint, Moonshot AI (Kimi), Hailuo AI, AgiBot (Zhiyuan), Pony.ai, Xiaohongshu (Little Red Book), J&T Express, Kuaishou Technology (69%), Mobvoi, Yitu, Infervision, Deepwise, Xreal, RayNeo (TCL), Innovid, Skai",
       "fields": [
+        "founded_year",
+        "main_competitors",
+        "company_status",
         "participations"
       ]
     },
     {
-      "enterprise_id": 4376,
-      "name": "DCVC",
+      "enterprise_id": 4817,
+      "name": "SIG China",
       "action": "insert",
       "investor_id": null,
       "investor_type": null,
-      "participations": "Unconventional AI",
+      "participations": "Unisound, ByteDance(Seedance)",
       "fields": [
+        "country",
+        "founded_year",
+        "description",
+        "main_competitors",
+        "company_status",
+        "participations",
+        "capital_investi"
+      ]
+    },
+    {
+      "enterprise_id": 4397,
+      "name": "SVCI",
+      "action": "insert",
+      "investor_id": null,
+      "investor_type": null,
+      "participations": "Knostic",
+      "fields": [
+        "country",
+        "founded_year",
+        "description",
+        "main_competitors",
+        "company_status",
         "participations"
       ]
     },
     {
-      "enterprise_id": 4437,
-      "name": "DSC Investment",
-      "action": "insert",
-      "investor_id": null,
-      "investor_type": null,
-      "participations": "Riiid",
-      "fields": [
-        "participations"
-      ]
-    },
-    {
-      "enterprise_id": 4211,
-      "name": "Decibel Partners",
-      "action": "insert",
-      "investor_id": null,
-      "investor_type": null,
-      "participations": "Strella, Scrunch AI",
-      "fields": [
-        "participations"
-      ]
-    },
-    {
-      "enterprise_id": 4583,
-      "name": "Desert Angels",
-      "action": "insert",
-      "investor_id": null,
-      "investor_type": null,
-      "participations": "Picmonic",
-      "fields": [
-        "participations"
-      ]
-    },
-    {
-      "enterprise_id": 3250,
-      "name": "Dragoneer Investment Group",
+      "enterprise_id": 3362,
+      "name": "State Street Corporation (dup)",
       "action": "merge",
-      "investor_id": 49,
+      "investor_id": 167,
       "investor_type": null,
-      "participations": "Waymo, OpenAI, Databricks, Snowflake, Uber, Spotify, ByteDance, Chime, Lyra Health",
+      "participations": "Amazon, Broadcom, Cisco, IBM, Intel, Meta, Microsoft, Nvidia, Palantir, Salesforce, Tesla, Apple, Alphabet, Broadcom (via fonds indiciels SPDR), JPMorgan Chase & Co., Microchip Technology, Juniper Networks, Berkshire Hathaway, NeoGenomics, Blackstone, DigitalBridge, Teladoc Health, Goldman Sachs, Baker Hughes, Dow, The Estée Lauder Companies (EL), Franklin Templeton, Bristol Myers Squibb (BMS), Synopsys, AeroVironment, BNY, Caterpillar (Cat Minestar), Thermo Fisher Scientific, Nike, Microsoft(Teams), BlackRock (7.66%), Abbott, Eli Lilly, Tandem Diabetes Care, Insulet, Dexcom, Verisk Analytics, GXO Logistics, John Deere, Merck & Co, Amgen, AbbVie, McKesson, Accenture (Applied Intelligence), PayPal, SEI, D.R. Horton, Agilent Technologies, T. Rowe Price, Gilead, Solventum, IQVIA, Omnicom Group, Interpublic Group (IPG), Adobe (Firefly integrations), Supermicro, AT&T, Verizon Communications, Cisco Systems (Webex), Veeva Systems",
       "fields": [
         "participations"
       ]
     },
     {
-      "enterprise_id": 3943,
-      "name": "Elaia Partners",
+      "enterprise_id": 4372,
+      "name": "Steve Chen",
       "action": "insert",
       "investor_id": null,
       "investor_type": null,
-      "participations": "ARMIS.tech",
+      "participations": "Moonlake AI",
       "fields": [
+        "company_status",
         "participations"
       ]
     },
     {
-      "enterprise_id": 4321,
-      "name": "Energy Impact Partners (Elevate Future Fund)",
+      "enterprise_id": 4637,
+      "name": "Stripes",
       "action": "insert",
       "investor_id": null,
       "investor_type": null,
-      "participations": "Atomic Canyon",
+      "participations": "Dataiku, Udemy, Balto",
       "fields": [
-        "participations"
-      ]
-    },
-    {
-      "enterprise_id": 3585,
-      "name": "Entrepreneurs Roundtable Accelerator (ERA)",
-      "action": "insert",
-      "investor_id": null,
-      "investor_type": null,
-      "participations": "Blended",
-      "fields": [
-        "participations"
-      ]
-    },
-    {
-      "enterprise_id": 4408,
-      "name": "Essence VC",
-      "action": "insert",
-      "investor_id": null,
-      "investor_type": null,
-      "participations": "Keycard",
-      "fields": [
-        "participations"
-      ]
-    },
-    {
-      "enterprise_id": 3926,
-      "name": "European Innovation Council Fund",
-      "action": "insert",
-      "investor_id": null,
-      "investor_type": null,
-      "participations": "Diabeloop",
-      "fields": [
-        "participations"
-      ]
-    },
-    {
-      "enterprise_id": 4684,
-      "name": "Evolve Healthcare Partners",
-      "action": "insert",
-      "investor_id": null,
-      "investor_type": null,
-      "participations": "Cera Care",
-      "fields": [
-        "participations"
-      ]
-    },
-    {
-      "enterprise_id": 3835,
-      "name": "Expeditions Fund",
-      "action": "merge",
-      "investor_id": 55,
-      "investor_type": null,
-      "participations": "Comand AI, Iceye, Blackshark.ai, Alpine Eagle, Silent Eight",
-      "fields": []
-    },
-    {
-      "enterprise_id": 3193,
-      "name": "Founders Fund",
-      "action": "merge",
-      "investor_id": 181,
-      "investor_type": "Venture Capital",
-      "participations": "Cognition AI, Cognition, Replit, Stripe, Netic, SpaceX, Palantir, Anduril, Scale AI, OpenAI (historique), Rippling, Neuralink, Forward, Sword Health, Included Health, Hedra",
-      "fields": [
-        "participations"
-      ]
-    },
-    {
-      "enterprise_id": 4339,
-      "name": "Fusion Fund",
-      "action": "insert",
-      "investor_id": null,
-      "investor_type": null,
-      "participations": "Rhino Federated Computing",
-      "fields": [
-        "participations"
-      ]
-    },
-    {
-      "enterprise_id": 3862,
-      "name": "Generation Investment Management",
-      "action": "insert",
-      "investor_id": null,
-      "investor_type": null,
-      "participations": "Doctolib, Innovaccer, Spring Health",
-      "fields": [
-        "participations"
-      ]
-    },
-    {
-      "enterprise_id": 3522,
-      "name": "Golden Angels Investors.",
-      "action": "insert",
-      "investor_id": null,
-      "investor_type": null,
-      "participations": "Acorai",
-      "fields": [
-        "participations"
-      ]
-    },
-    {
-      "enterprise_id": 4265,
-      "name": "Greylock Partners",
-      "action": "insert",
-      "investor_id": null,
-      "investor_type": null,
-      "participations": "Netic, Ambiance, Lyra Health",
-      "fields": [
-        "participations"
-      ]
-    },
-    {
-      "enterprise_id": 4884,
-      "name": "Guggenheim Investments",
-      "action": "insert",
-      "investor_id": null,
-      "investor_type": null,
-      "participations": "CreativeX",
-      "fields": [
-        "participations"
-      ]
-    },
-    {
-      "enterprise_id": 4100,
-      "name": "HAT Technology Fund 4",
-      "action": "insert",
-      "investor_id": null,
-      "investor_type": null,
-      "participations": "Huma",
-      "fields": [
-        "participations"
-      ]
-    },
-    {
-      "enterprise_id": 3157,
-      "name": "Hong Kong Investment Corporation",
-      "action": "insert",
-      "investor_id": null,
-      "investor_type": null,
-      "participations": "StepFun",
-      "fields": [
-        "participations"
-      ]
-    },
-    {
-      "enterprise_id": 4435,
-      "name": "IMM Investment",
-      "action": "insert",
-      "investor_id": null,
-      "investor_type": null,
-      "participations": "Riiid",
-      "fields": [
-        "participations"
-      ]
-    },
-    {
-      "enterprise_id": 3894,
-      "name": "Insight Partners",
-      "action": "merge",
-      "investor_id": 78,
-      "investor_type": null,
-      "participations": "PlanRadar, Scale AI, Wiz, Databricks, Hugging Face, Jasper, SentinelOne, Twitter, Shopify, Snorkel AI, CommerceIQ, Alteryx, Qbiq, E2B, Pluralsight, Udemy, Viz.ai, Cleerly, Hinge Health, Inc., BrightEdge, Sisense, Metabase, Kintsugi, Yext",
-      "fields": [
-        "participations"
-      ]
-    },
-    {
-      "enterprise_id": 4535,
-      "name": "Inspara Partners",
-      "action": "insert",
-      "investor_id": null,
-      "investor_type": null,
-      "participations": "Lecturio",
-      "fields": [
-        "participations"
-      ]
-    },
-    {
-      "enterprise_id": 4803,
-      "name": "Lightspeed China Partners",
-      "action": "insert",
-      "investor_id": null,
-      "investor_type": null,
-      "participations": "Hesai Technology",
-      "fields": [
-        "participations"
-      ]
-    },
-    {
-      "enterprise_id": 4815,
-      "name": "Magic Stone Alternative Investment",
-      "action": "insert",
-      "investor_id": null,
-      "investor_type": null,
-      "participations": "Unisound",
-      "fields": [
-        "participations"
-      ]
-    },
-    {
-      "enterprise_id": 4226,
-      "name": "Mantis VC",
-      "action": "insert",
-      "investor_id": null,
-      "investor_type": null,
-      "participations": "depthfirst, Keycard",
-      "fields": [
-        "participations"
-      ]
-    },
-    {
-      "enterprise_id": 4412,
-      "name": "Marathon Management Partners",
-      "action": "insert",
-      "investor_id": null,
-      "investor_type": null,
-      "participations": "Straiker",
-      "fields": [
-        "participations"
-      ]
-    },
-    {
-      "enterprise_id": 4057,
-      "name": "Matrix Partners",
-      "action": "insert",
-      "investor_id": null,
-      "investor_type": null,
-      "participations": "Centaur Labs, Salient",
-      "fields": [
-        "participations"
-      ]
-    },
-    {
-      "enterprise_id": 4219,
-      "name": "Mayfield Fund",
-      "action": "insert",
-      "investor_id": null,
-      "investor_type": null,
-      "participations": "Aurascape",
-      "fields": [
-        "participations"
-      ]
-    },
-    {
-      "enterprise_id": 4407,
-      "name": "Modern Technical Fund (mtf.vc)",
-      "action": "insert",
-      "investor_id": null,
-      "investor_type": null,
-      "participations": "Keycard",
-      "fields": [
-        "participations"
-      ]
-    },
-    {
-      "enterprise_id": 3374,
-      "name": "Morgan Stanley Investment",
-      "action": "insert",
-      "investor_id": null,
-      "investor_type": null,
-      "participations": "Tempus AI",
-      "fields": [
-        "participations"
-      ]
-    },
-    {
-      "enterprise_id": 3639,
-      "name": "Motive Partners",
-      "action": "merge",
-      "investor_id": 165,
-      "investor_type": null,
-      "participations": "Lawx, Dun & Bradstreet, InvestCloud, Backbase, Splitit, CAIS",
-      "fields": []
-    },
-    {
-      "enterprise_id": 4334,
-      "name": "Norrsken VC",
-      "action": "insert",
-      "investor_id": null,
-      "investor_type": null,
-      "participations": "Ankar",
-      "fields": [
-        "participations"
-      ]
-    },
-    {
-      "enterprise_id": 4736,
-      "name": "Northwell Holdings",
-      "action": "insert",
-      "investor_id": null,
-      "investor_type": null,
-      "participations": "Memora Health, Cognixion",
-      "fields": [
-        "participations"
-      ]
-    },
-    {
-      "enterprise_id": 3500,
-      "name": "Notable Angels",
-      "action": "merge",
-      "investor_id": 183,
-      "investor_type": "Club d'investissement",
-      "participations": "4.screen, Investissements individuels dans des startups IA en phase initiale",
-      "fields": []
-    },
-    {
-      "enterprise_id": 4628,
-      "name": "OMERS Growth Equity",
-      "action": "insert",
-      "investor_id": null,
-      "investor_type": null,
-      "participations": "Skillshare",
-      "fields": [
-        "participations"
-      ]
-    },
-    {
-      "enterprise_id": 4238,
-      "name": "ONEVC",
-      "action": "insert",
-      "investor_id": null,
-      "investor_type": null,
-      "participations": "Tako",
-      "fields": [
-        "participations"
-      ]
-    },
-    {
-      "enterprise_id": 4331,
-      "name": "Ocean Azul Partners",
-      "action": "insert",
-      "investor_id": null,
-      "investor_type": null,
-      "participations": "Qbiq",
-      "fields": [
-        "participations"
-      ]
-    },
-    {
-      "enterprise_id": 3278,
-      "name": "OpenAI Startup Fund",
-      "action": "merge",
-      "investor_id": 111,
-      "investor_type": null,
-      "participations": "1X Technologies, 20face, Harvey AI, Ambience Healthcare, Figure AI, Descript, Speak, Chai Discovery, Cursor (Anysphere)",
-      "fields": []
-    },
-    {
-      "enterprise_id": 4818,
-      "name": "Oriza Holdings",
-      "action": "insert",
-      "investor_id": null,
-      "investor_type": null,
-      "participations": "Unisound",
-      "fields": [
-        "participations"
-      ]
-    },
-    {
-      "enterprise_id": 4458,
-      "name": "Partech Partners",
-      "action": "insert",
-      "investor_id": null,
-      "investor_type": null,
-      "participations": "Amboss",
-      "fields": [
-        "participations"
-      ]
-    },
-    {
-      "enterprise_id": 4235,
-      "name": "Peak XV Partners",
-      "action": "insert",
-      "investor_id": null,
-      "investor_type": null,
-      "participations": "Alex",
-      "fields": [
-        "participations"
-      ]
-    },
-    {
-      "enterprise_id": 4094,
-      "name": "Point72 Private Investments",
-      "action": "insert",
-      "investor_id": null,
-      "investor_type": null,
-      "participations": "Heidi Health",
-      "fields": [
-        "participations"
-      ]
-    },
-    {
-      "enterprise_id": 4671,
-      "name": "Premji Invest",
-      "action": "insert",
-      "investor_id": null,
-      "investor_type": null,
-      "participations": "Hippocratic AI",
-      "fields": [
-        "participations"
-      ]
-    },
-    {
-      "enterprise_id": 4622,
-      "name": "Providence Equity Partners",
-      "action": "insert",
-      "investor_id": null,
-      "investor_type": null,
-      "participations": "Seesaw, Smartly.io",
-      "fields": [
-        "participations"
-      ]
-    },
-    {
-      "enterprise_id": 4007,
-      "name": "Qatar Investment Authority",
-      "action": "insert",
-      "investor_id": null,
-      "investor_type": null,
-      "participations": "Apptronik, Positron, Skyryse",
-      "fields": [
-        "participations"
-      ]
-    },
-    {
-      "enterprise_id": 4063,
-      "name": "Qualium Investissement",
-      "action": "insert",
-      "investor_id": null,
-      "investor_type": null,
-      "participations": "ChapsVision",
-      "fields": [
-        "participations"
-      ]
-    },
-    {
-      "enterprise_id": 4332,
-      "name": "Random Forest VC",
-      "action": "insert",
-      "investor_id": null,
-      "investor_type": null,
-      "participations": "Qbiq",
-      "fields": [
-        "participations"
-      ]
-    },
-    {
-      "enterprise_id": 4520,
-      "name": "SEEK Investments",
-      "action": "insert",
-      "investor_id": null,
-      "investor_type": null,
-      "participations": "Gizmo",
-      "fields": [
-        "participations"
-      ]
-    },
-    {
-      "enterprise_id": 3854,
-      "name": "SV Angel",
-      "action": "insert",
-      "investor_id": null,
-      "investor_type": null,
-      "participations": "Abridge, Anam, depthfirst, Netic, ClassDojo, Hippocratic AI, Science Corporation",
-      "fields": [
-        "participations"
-      ]
-    },
-    {
-      "enterprise_id": 3940,
-      "name": "Saga Invest",
-      "action": "insert",
-      "investor_id": null,
-      "investor_type": null,
-      "participations": "Ask Mona",
-      "fields": [
-        "participations"
-      ]
-    },
-    {
-      "enterprise_id": 4357,
-      "name": "Scott Johnston (angel)",
-      "action": "insert",
-      "investor_id": null,
-      "investor_type": null,
-      "participations": "E2B",
-      "fields": [
-        "participations"
-      ]
-    },
-    {
-      "enterprise_id": 3255,
-      "name": "SoftBank Vision Fund 2",
-      "action": "insert",
-      "investor_id": null,
-      "investor_type": null,
-      "participations": "Aidoc, Labelbox, Riiid, Forward, Big Health, JAKA Robotics",
-      "fields": [
-        "participations"
-      ]
-    },
-    {
-      "enterprise_id": 3807,
-      "name": "Sony Innovation Fund",
-      "action": "merge",
-      "investor_id": 132,
-      "investor_type": null,
-      "participations": "Prophesee, Epic Games (via Sony Group), Cogitai, Tier IV, Raspberry Pi, startups IA créative, Defined.ai",
-      "fields": [
-        "participations"
-      ]
-    },
-    {
-      "enterprise_id": 3442,
-      "name": "Sovereign AI Fund.",
-      "action": "merge",
-      "investor_id": 133,
-      "investor_type": null,
-      "participations": "Ineffable Intelligence, Infrastructures GPU, datacenters et startups d'IA souveraine",
-      "fields": []
-    },
-    {
-      "enterprise_id": 4546,
-      "name": "Spectrum Equity",
-      "action": "insert",
-      "investor_id": null,
-      "investor_type": null,
-      "participations": "LinkedIn Learning, Headspace",
-      "fields": [
-        "participations"
-      ]
-    },
-    {
-      "enterprise_id": 4534,
-      "name": "Sterling Partners",
-      "action": "insert",
-      "investor_id": null,
-      "investor_type": null,
-      "participations": "Lecturio",
-      "fields": [
-        "participations"
-      ]
-    },
-    {
-      "enterprise_id": 3949,
-      "name": "Summit Partners",
-      "action": "insert",
-      "investor_id": null,
-      "investor_type": null,
-      "participations": "Doctrine",
-      "fields": [
-        "participations"
-      ]
-    },
-    {
-      "enterprise_id": 3919,
-      "name": "Supernova Invest",
-      "action": "insert",
-      "investor_id": null,
-      "investor_type": null,
-      "participations": "Diabeloop",
-      "fields": [
-        "participations"
-      ]
-    },
-    {
-      "enterprise_id": 3260,
-      "name": "TLV Partners",
-      "action": "insert",
-      "investor_id": null,
-      "investor_type": null,
-      "participations": "Aidoc",
-      "fields": [
-        "participations"
-      ]
-    },
-    {
-      "enterprise_id": 4451,
-      "name": "TMT Investments",
-      "action": "insert",
-      "investor_id": null,
-      "investor_type": null,
-      "participations": "Praktika",
-      "fields": [
-        "participations"
-      ]
-    },
-    {
-      "enterprise_id": 4411,
-      "name": "Tapestry VC",
-      "action": "insert",
-      "investor_id": null,
-      "investor_type": null,
-      "participations": "Keycard",
-      "fields": [
-        "participations"
-      ]
-    },
-    {
-      "enterprise_id": 4538,
-      "name": "Technological Founder's Fund Saxony",
-      "action": "insert",
-      "investor_id": null,
-      "investor_type": null,
-      "participations": "Lecturio",
-      "fields": [
-        "participations"
-      ]
-    },
-    {
-      "enterprise_id": 3472,
-      "name": "Temasek Holdings",
-      "action": "merge",
-      "investor_id": 140,
-      "investor_type": null,
-      "participations": "AMI, Ant Group, BenevolentAI, Singtel, DBS Group, Alibaba, ByteDance, Adyen, NVIDIA, BlackRock, GlobalFoundries, Sea Limited",
-      "fields": []
-    },
-    {
-      "enterprise_id": 4402,
-      "name": "The House Fund",
-      "action": "insert",
-      "investor_id": null,
-      "investor_type": null,
-      "participations": "LMArena",
-      "fields": [
-        "participations"
-      ]
-    },
-    {
-      "enterprise_id": 4253,
-      "name": "The MBA Fund",
-      "action": "insert",
-      "investor_id": null,
-      "investor_type": null,
-      "participations": "Creatify AI",
-      "fields": [
-        "participations"
-      ]
-    },
-    {
-      "enterprise_id": 4401,
-      "name": "UC Investments",
-      "action": "insert",
-      "investor_id": null,
-      "investor_type": null,
-      "participations": "LMArena",
-      "fields": [
-        "participations"
-      ]
-    },
-    {
-      "enterprise_id": 3214,
-      "name": "Valor Equity Partners",
-      "action": "insert",
-      "investor_id": null,
-      "investor_type": null,
-      "participations": "K Health, Positron, MagicSchool AI, Neuralink",
-      "fields": [
-        "participations"
-      ]
-    },
-    {
-      "enterprise_id": 3162,
-      "name": "Vitruvian Partners",
-      "action": "insert",
-      "investor_id": null,
-      "investor_type": null,
-      "participations": "DentalMonitoring",
-      "fields": [
-        "participations"
-      ]
-    },
-    {
-      "enterprise_id": 4461,
-      "name": "Wellington Partners",
-      "action": "insert",
-      "investor_id": null,
-      "investor_type": null,
-      "participations": "Amboss",
-      "fields": [
-        "participations"
-      ]
-    },
-    {
-      "enterprise_id": 3106,
-      "name": "btov Partners",
-      "action": "insert",
-      "investor_id": null,
-      "investor_type": null,
-      "participations": "DeepL",
-      "fields": [
-        "participations"
+        "country",
+        "founded_year",
+        "description",
+        "main_competitors",
+        "company_status",
+        "participations",
+        "capital_investi"
       ]
     }
   ],
   "deleted_partnerships": [
     {
-      "id": 496,
-      "from": "DeepL",
-      "to": "btov Partners"
+      "id": 541,
+      "from": "IBM",
+      "to": "Berkshire Hathaway"
     },
     {
-      "id": 640,
-      "from": "StepFun",
-      "to": "Hong Kong Investment Corporation"
+      "id": 878,
+      "from": "4Paradigm",
+      "to": "Goldman Sachs"
     },
     {
-      "id": 656,
-      "from": "DentalMonitoring",
-      "to": "Vitruvian Partners"
+      "id": 1082,
+      "from": "Harvey",
+      "to": "Goldman Sachs"
     },
     {
-      "id": 738,
-      "from": "Cognition AI",
-      "to": "Founders Fund"
+      "id": 1167,
+      "from": "Apple",
+      "to": "Berkshire Hathaway"
     },
     {
-      "id": 804,
-      "from": "K Health",
-      "to": "Valor Equity Partners"
+      "id": 1224,
+      "from": "Palantir",
+      "to": "State Street Corporation (dup)"
     },
     {
-      "id": 868,
-      "from": "Waymo",
-      "to": "Dragoneer Investment Group"
+      "id": 1522,
+      "from": "AMI Labs",
+      "to": "GIM Marcel Dassault"
     },
     {
-      "id": 897,
-      "from": "Aidoc",
-      "to": "SoftBank Vision Fund 2"
+      "id": 2020,
+      "from": "ByteDance",
+      "to": "Goldman Sachs"
     },
     {
-      "id": 902,
-      "from": "Aidoc",
-      "to": "TLV Partners"
+      "id": 2017,
+      "from": "ByteDance",
+      "to": "General Atlantic"
     },
     {
-      "id": 943,
-      "from": "1X Technologies",
-      "to": "OpenAI Startup Fund"
-    },
-    {
-      "id": 1022,
-      "from": "Cognition",
-      "to": "Founders Fund"
-    },
-    {
-      "id": 1119,
-      "from": "Replit",
-      "to": "Founders Fund"
-    },
-    {
-      "id": 1162,
-      "from": "World Labs",
-      "to": "Cisco Investments"
-    },
-    {
-      "id": 1276,
-      "from": "Tempus AI",
-      "to": "Morgan Stanley Investment"
-    },
-    {
-      "id": 1362,
-      "from": "Recursion Pharmaceuticals",
-      "to": "ARK Investment Management LLC"
-    },
-    {
-      "id": 1388,
-      "from": "WhiteFiber",
-      "to": "CenterBook Partners LP (1.42 %)"
-    },
-    {
-      "id": 1450,
-      "from": "Celonis",
-      "to": "Arena Holdings"
-    },
-    {
-      "id": 1507,
-      "from": "Ineffable Intelligence",
-      "to": "Sovereign AI Fund."
-    },
-    {
-      "id": 1608,
-      "from": "BenevolentAI",
-      "to": "Temasek Holdings"
-    },
-    {
-      "id": 1627,
-      "from": "20face",
-      "to": "OpenAI Startup Fund"
-    },
-    {
-      "id": 1651,
-      "from": "4.screen",
-      "to": "Notable Angels"
-    },
-    {
-      "id": 1680,
-      "from": "Acorai",
-      "to": "Carma Fund (Fonds d'investissement axé sur la santé en Europe)"
-    },
-    {
-      "id": 1682,
-      "from": "Acorai",
-      "to": "Golden Angels Investors."
-    },
-    {
-      "id": 1796,
-      "from": "Blended",
-      "to": "Entrepreneurs Roundtable Accelerator (ERA)"
-    },
-    {
-      "id": 1898,
-      "from": "Lawx",
-      "to": "Motive Partners"
-    },
-    {
-      "id": 2331,
-      "from": "Prophesee",
-      "to": "Sony Innovation Fund"
-    },
-    {
-      "id": 2399,
-      "from": "Comand AI",
-      "to": "Expeditions Fund"
-    },
-    {
-      "id": 2465,
-      "from": "Abridge",
-      "to": "SV Angel"
-    },
-    {
-      "id": 2488,
+      "id": 2483,
       "from": "Doctolib",
-      "to": "A.P. Moller Holding"
+      "to": "General Atlantic"
     },
     {
-      "id": 2489,
-      "from": "Doctolib",
-      "to": "Generation Investment Management"
+      "id": 2713,
+      "from": "AI6 TECHOLOGIES",
+      "to": "Generali France"
     },
     {
-      "id": 2551,
-      "from": "Innovaccer",
-      "to": "Generation Investment Management"
+      "id": 3378,
+      "from": "PathAI",
+      "to": "General Atlantic"
     },
     {
-      "id": 2565,
-      "from": "CommerceIQ",
-      "to": "Insight Partners"
-    },
-    {
-      "id": 2651,
-      "from": "Diabeloop",
-      "to": "Supernova Invest"
-    },
-    {
-      "id": 2658,
-      "from": "Diabeloop",
-      "to": "European Innovation Council Fund"
-    },
-    {
-      "id": 2676,
-      "from": "Ask Mona",
-      "to": "Saga Invest"
-    },
-    {
-      "id": 2679,
-      "from": "ARMIS.tech",
-      "to": "Elaia Partners"
-    },
-    {
-      "id": 2687,
-      "from": "Doctrine",
-      "to": "Summit Partners"
-    },
-    {
-      "id": 2791,
-      "from": "Apptronik",
-      "to": "Qatar Investment Authority"
-    },
-    {
-      "id": 2902,
-      "from": "Ambience Healthcare",
-      "to": "OpenAI Startup Fund"
-    },
-    {
-      "id": 3014,
-      "from": "Centaur Labs",
-      "to": "Matrix Partners"
-    },
-    {
-      "id": 3027,
-      "from": "ChapsVision",
-      "to": "Qualium Investissement"
-    },
-    {
-      "id": 3029,
-      "from": "ChapsVision",
-      "to": "CHAPS Holding"
-    },
-    {
-      "id": 3193,
-      "from": "Heidi Health",
-      "to": "Point72 Private Investments"
-    },
-    {
-      "id": 3213,
-      "from": "Huma",
-      "to": "HAT Technology Fund 4"
-    },
-    {
-      "id": 3475,
-      "from": "Stripe",
-      "to": "Founders Fund"
-    },
-    {
-      "id": 3699,
-      "from": "Anam",
-      "to": "SV Angel"
-    },
-    {
-      "id": 3703,
-      "from": "Strella",
-      "to": "Decibel Partners"
-    },
-    {
-      "id": 3708,
+      "id": 3709,
       "from": "7AI",
-      "to": "Blackstone Innovations Investments"
+      "to": "Greylock Partners (dup)"
     },
     {
-      "id": 3711,
-      "from": "Aurascape",
-      "to": "Mayfield Fund"
+      "id": 3793,
+      "from": "Superblocks",
+      "to": "Greenoaks"
     },
     {
-      "id": 3720,
-      "from": "depthfirst",
-      "to": "SV Angel"
+      "id": 3813,
+      "from": "Bretton AI",
+      "to": "Greylock Partners (dup)"
     },
     {
-      "id": 3719,
-      "from": "depthfirst",
-      "to": "Mantis VC"
+      "id": 3921,
+      "from": "Applied Compute",
+      "to": "Greenoaks"
     },
     {
-      "id": 3730,
-      "from": "Alex",
-      "to": "Peak XV Partners"
+      "id": 3949,
+      "from": "Moonlake AI",
+      "to": "Steve Chen"
     },
     {
-      "id": 3735,
-      "from": "Tako",
-      "to": "ONEVC"
+      "id": 3995,
+      "from": "Knostic",
+      "to": "SVCI"
     },
     {
-      "id": 3751,
-      "from": "Creatify AI",
-      "to": "The MBA Fund"
+      "id": 4053,
+      "from": "The Bot Company",
+      "to": "Greenoaks"
     },
     {
-      "id": 3775,
-      "from": "Netic",
-      "to": "Founders Fund"
-    },
-    {
-      "id": 3779,
-      "from": "Netic",
-      "to": "SV Angel"
-    },
-    {
-      "id": 3776,
-      "from": "Netic",
-      "to": "Greylock Partners"
-    },
-    {
-      "id": 3783,
-      "from": "Antithesis",
-      "to": "Amplify Partners"
-    },
-    {
-      "id": 3836,
-      "from": "Salient",
-      "to": "Matrix Partners"
-    },
-    {
-      "id": 3844,
-      "from": "Boltz",
-      "to": "Amplify Partners"
-    },
-    {
-      "id": 3875,
-      "from": "Atomic Canyon",
-      "to": "Energy Impact Partners (Elevate Future Fund)"
-    },
-    {
-      "id": 3885,
-      "from": "Qbiq",
-      "to": "Insight Partners"
-    },
-    {
-      "id": 3888,
-      "from": "Qbiq",
-      "to": "Ocean Azul Partners"
-    },
-    {
-      "id": 3889,
-      "from": "Qbiq",
-      "to": "Random Forest VC"
-    },
-    {
-      "id": 3893,
-      "from": "Ankar",
-      "to": "Norrsken VC"
-    },
-    {
-      "id": 3898,
-      "from": "Rhino Federated Computing",
-      "to": "Fusion Fund"
-    },
-    {
-      "id": 3924,
-      "from": "E2B",
-      "to": "Insight Partners"
-    },
-    {
-      "id": 3928,
-      "from": "E2B",
-      "to": "Scott Johnston (angel)"
-    },
-    {
-      "id": 3966,
-      "from": "Unconventional AI",
-      "to": "DCVC"
-    },
-    {
-      "id": 3982,
-      "from": "Positron",
-      "to": "Valor Equity Partners"
-    },
-    {
-      "id": 3977,
-      "from": "Positron",
-      "to": "Qatar Investment Authority"
-    },
-    {
-      "id": 4000,
-      "from": "LMArena",
-      "to": "UC Investments"
-    },
-    {
-      "id": 4004,
-      "from": "LMArena",
-      "to": "The House Fund"
-    },
-    {
-      "id": 4012,
-      "from": "Keycard",
-      "to": "Mantis VC"
-    },
-    {
-      "id": 4010,
-      "from": "Keycard",
-      "to": "Modern Technical Fund (mtf.vc)"
-    },
-    {
-      "id": 4011,
-      "from": "Keycard",
-      "to": "Essence VC"
-    },
-    {
-      "id": 4015,
-      "from": "Keycard",
-      "to": "Tapestry VC"
-    },
-    {
-      "id": 4016,
-      "from": "Straiker",
-      "to": "Marathon Management Partners"
-    },
-    {
-      "id": 4029,
-      "from": "Generalist AI",
-      "to": "8VC"
-    },
-    {
-      "id": 4045,
-      "from": "InOrbit",
-      "to": "Berkeley Angel Network"
-    },
-    {
-      "id": 4063,
-      "from": "Riiid",
-      "to": "SoftBank Vision Fund 2"
-    },
-    {
-      "id": 4064,
-      "from": "Riiid",
-      "to": "IMM Investment"
-    },
-    {
-      "id": 4066,
-      "from": "Riiid",
-      "to": "DSC Investment"
-    },
-    {
-      "id": 4083,
-      "from": "Praktika",
-      "to": "TMT Investments"
-    },
-    {
-      "id": 4093,
-      "from": "Amboss",
-      "to": "Partech Partners"
-    },
-    {
-      "id": 4096,
-      "from": "Amboss",
-      "to": "Wellington Partners"
-    },
-    {
-      "id": 4129,
-      "from": "Brisk Teaching",
-      "to": "Coherence Fund"
-    },
-    {
-      "id": 4146,
-      "from": "ClassDojo",
-      "to": "SV Angel"
-    },
-    {
-      "id": 4160,
-      "from": "Diffit",
-      "to": "Coherence Fund"
-    },
-    {
-      "id": 4203,
-      "from": "Gizmo",
-      "to": "SEEK Investments"
-    },
-    {
-      "id": 4226,
-      "from": "Lecturio",
-      "to": "Sterling Partners"
-    },
-    {
-      "id": 4227,
-      "from": "Lecturio",
-      "to": "Inspara Partners"
-    },
-    {
-      "id": 4231,
-      "from": "Lecturio",
-      "to": "Technological Founder's Fund Saxony"
-    },
-    {
-      "id": 4245,
-      "from": "LinkedIn Learning",
-      "to": "Spectrum Equity"
-    },
-    {
-      "id": 4263,
-      "from": "MagicSchool AI",
-      "to": "Valor Equity Partners"
-    },
-    {
-      "id": 4309,
-      "from": "Picmonic",
-      "to": "Desert Angels"
-    },
-    {
-      "id": 4340,
+      "id": 4338,
       "from": "Pluralsight",
-      "to": "Insight Partners"
+      "to": "Goldman Sachs"
     },
     {
-      "id": 4373,
+      "id": 4375,
       "from": "Seesaw",
-      "to": "Providence Equity Partners"
+      "to": "Greylock Partners (dup)"
     },
     {
-      "id": 4386,
-      "from": "Skillshare",
-      "to": "OMERS Growth Equity"
-    },
-    {
-      "id": 4390,
-      "from": "Skillshare",
-      "to": "Burda Principal Investments"
-    },
-    {
-      "id": 4403,
+      "id": 4405,
       "from": "Udemy",
-      "to": "Insight Partners"
+      "to": "Stripes"
     },
     {
-      "id": 4461,
-      "from": "Hippocratic AI",
-      "to": "SV Angel"
-    },
-    {
-      "id": 4459,
-      "from": "Hippocratic AI",
-      "to": "Premji Invest"
-    },
-    {
-      "id": 4469,
+      "id": 4474,
       "from": "Viz.ai",
-      "to": "Insight Partners"
+      "to": "Greenoaks"
     },
     {
-      "id": 4488,
-      "from": "Cera Care",
-      "to": "BDT and MSD Partners"
-    },
-    {
-      "id": 4493,
-      "from": "Cera Care",
-      "to": "Evolve Healthcare Partners"
-    },
-    {
-      "id": 4506,
-      "from": "insitro",
-      "to": "CPP Investments"
-    },
-    {
-      "id": 4520,
-      "from": "Cleerly",
-      "to": "Insight Partners"
-    },
-    {
-      "id": 4563,
-      "from": "Komodo Health",
-      "to": "Breakaway Partners"
-    },
-    {
-      "id": 4590,
-      "from": "Forward",
-      "to": "Founders Fund"
-    },
-    {
-      "id": 4589,
-      "from": "Forward",
-      "to": "SoftBank Vision Fund 2"
-    },
-    {
-      "id": 4602,
-      "from": "Memora Health",
-      "to": "Northwell Holdings"
-    },
-    {
-      "id": 4615,
-      "from": "Sword Health",
-      "to": "Founders Fund"
-    },
-    {
-      "id": 4621,
-      "from": "Hinge Health, Inc.",
-      "to": "Insight Partners"
-    },
-    {
-      "id": 4633,
+      "id": 4634,
       "from": "Included Health",
-      "to": "Founders Fund"
+      "to": "Greylock Partners (dup)"
     },
     {
-      "id": 4657,
-      "from": "Megvii",
-      "to": "Bank of China Group Investment"
+      "id": 4685,
+      "from": "Horizon Robotics",
+      "to": "HongShan (Sequoia China)"
     },
     {
-      "id": 4667,
-      "from": "CloudWalk Technology",
-      "to": "China Internet Investment Fund"
+      "id": 4696,
+      "from": "Yitu Technology",
+      "to": "HongShan (Sequoia China)"
     },
     {
-      "id": 4749,
-      "from": "Hesai Technology",
-      "to": "Lightspeed China Partners"
+      "id": 4713,
+      "from": "Meituan",
+      "to": "HongShan (Sequoia China)"
     },
     {
-      "id": 4774,
+      "id": 4776,
       "from": "Unisound",
-      "to": "Magic Stone Alternative Investment"
+      "to": "SIG China"
     },
     {
-      "id": 4777,
-      "from": "Unisound",
-      "to": "Oriza Holdings"
-    },
-    {
-      "id": 4806,
+      "id": 4804,
       "from": "DeepGlint",
-      "to": "CDH Investments"
+      "to": "HongShan (Sequoia China)"
     },
     {
-      "id": 4850,
-      "from": "AdsGency",
-      "to": "A16z Scout Fund"
+      "id": 4912,
+      "from": "Persado",
+      "to": "Goldman Sachs"
     },
     {
-      "id": 4865,
-      "from": "Ambiance",
-      "to": "Greylock Partners"
-    },
-    {
-      "id": 4877,
-      "from": "Hedra",
-      "to": "Founders Fund"
-    },
-    {
-      "id": 4902,
-      "from": "Smartly.io",
-      "to": "Providence Equity Partners"
-    },
-    {
-      "id": 4907,
-      "from": "CreativeX",
-      "to": "Guggenheim Investments"
-    },
-    {
-      "id": 4972,
-      "from": "Twilio",
-      "to": "ARK Investment Management LLC (dup a)"
-    },
-    {
-      "id": 5019,
-      "from": "Zoom Video Communications",
-      "to": "ARK Investment Management LLC (dup b)"
+      "id": 4916,
+      "from": "GumGum",
+      "to": "Goldman Sachs"
     }
   ]
 }
