@@ -4,6 +4,28 @@ Journal de bord du projet *Réseaux d'acteurs IA*. **Toute modification de la ba
 (`database.db`) ou des notebooks d'analyse doit y être consignée** : date, objet,
 script ou méthode, volumes touchés, sauvegarde et commit associés.
 
+## 2026-12-03 — Import du complément Gemini (fiches sans description)
+
+**Objet** : base
+
+**Opération** :
+- import du CSV généré par Gemini (`gemini-code-1796288731050.txt`, 377 lignes) documentant
+  les fiches de l'export de revue, via le nouveau script rejouable
+  `scripts/import_gemini_complement.py` (aperçu → `--apply`, remplissage des champs vides
+  uniquement, **aucune création**) ;
+- **354 entreprises enrichies** : 351 descriptions, 351 années de création,
+  351 listes de concurrents, 348 pays, 327 listes d'investisseurs, 240 chiffres d'affaires,
+  199 levées de fonds, 181 valorisations ;
+- 1 ligne ignorée (Alchemist Accelerator, déjà dans `investors`), 20 noms inconnus de la
+  base rapportés dans l'audit sans création (Cadence, Citigroup, Carl Zeiss, DJI…) ;
+- rejeu : 0 fill-update ; `integrity_check` ok ; 0 mojibake ; source archivée dans
+  `complementIren/Archives_Iren/` (fallback vérifié) ;
+- export de revue régénéré : il reste **913 fiches sans description** (1 264 → 913).
+
+**Sauvegarde / audit** : `database_backups/database_before_gemini_complement_20261203_1009.db`,
+`exports/gemini_complement_import_audit.json`.
+**Commit** : voir historique du 2026-12-03.
+
 ## 2026-12-03 — Qualification des 77 nouveaux investisseurs
 
 **Objet** : base
