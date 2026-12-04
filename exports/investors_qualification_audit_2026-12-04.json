@@ -1,0 +1,639 @@
+[
+ {
+  "id": 550,
+  "investor_type": "Venture Capital",
+  "country": null,
+  "ownership": null,
+  "renamed_to": null
+ },
+ {
+  "id": 551,
+  "investor_type": "Family Office",
+  "country": "Germany",
+  "ownership": null,
+  "renamed_to": null
+ },
+ {
+  "id": 552,
+  "investor_type": "Venture Capital",
+  "country": null,
+  "ownership": null,
+  "renamed_to": null
+ },
+ {
+  "id": 553,
+  "investor_type": "Gestionnaire d'actifs",
+  "country": null,
+  "ownership": null,
+  "renamed_to": null
+ },
+ {
+  "id": 554,
+  "investor_type": "Venture Capital",
+  "country": null,
+  "ownership": null,
+  "renamed_to": null
+ },
+ {
+  "id": 555,
+  "investor_type": "Venture Capital",
+  "country": null,
+  "ownership": null,
+  "renamed_to": null
+ },
+ {
+  "id": 556,
+  "investor_type": "Venture Capital",
+  "country": null,
+  "ownership": null,
+  "renamed_to": null
+ },
+ {
+  "id": 557,
+  "investor_type": "Gestionnaire d'actifs",
+  "country": null,
+  "ownership": null,
+  "renamed_to": null
+ },
+ {
+  "id": 558,
+  "investor_type": "Venture Capital",
+  "country": null,
+  "ownership": null,
+  "renamed_to": null
+ },
+ {
+  "id": 559,
+  "investor_type": "Investisseur individuel",
+  "country": "France",
+  "ownership": null,
+  "renamed_to": null
+ },
+ {
+  "id": 560,
+  "investor_type": "Venture Capital",
+  "country": null,
+  "ownership": null,
+  "renamed_to": null
+ },
+ {
+  "id": 561,
+  "investor_type": "Hedge Fund",
+  "country": null,
+  "ownership": null,
+  "renamed_to": null
+ },
+ {
+  "id": 562,
+  "investor_type": "Venture Capital",
+  "country": null,
+  "ownership": null,
+  "renamed_to": null
+ },
+ {
+  "id": 563,
+  "investor_type": "Corporate VC",
+  "country": null,
+  "ownership": "Bloomberg",
+  "renamed_to": null
+ },
+ {
+  "id": 564,
+  "investor_type": "Venture Capital",
+  "country": null,
+  "ownership": null,
+  "renamed_to": null
+ },
+ {
+  "id": 565,
+  "investor_type": "Growth Equity",
+  "country": null,
+  "ownership": null,
+  "renamed_to": null
+ },
+ {
+  "id": 566,
+  "investor_type": "Venture Capital",
+  "country": null,
+  "ownership": null,
+  "renamed_to": null
+ },
+ {
+  "id": 567,
+  "investor_type": "Venture Capital",
+  "country": null,
+  "ownership": null,
+  "renamed_to": null
+ },
+ {
+  "id": 568,
+  "investor_type": "Venture Capital",
+  "country": null,
+  "ownership": null,
+  "renamed_to": null
+ },
+ {
+  "id": 569,
+  "investor_type": "Holding / Conglomérat",
+  "country": "United Arab Emirates",
+  "ownership": null,
+  "renamed_to": "Chimera"
+ },
+ {
+  "id": 570,
+  "investor_type": "Banque d'investissement",
+  "country": null,
+  "ownership": null,
+  "renamed_to": null
+ },
+ {
+  "id": 571,
+  "investor_type": "Family Office",
+  "country": null,
+  "ownership": null,
+  "renamed_to": null
+ },
+ {
+  "id": 572,
+  "investor_type": "Family Office",
+  "country": "Singapore",
+  "ownership": null,
+  "renamed_to": null
+ },
+ {
+  "id": 573,
+  "investor_type": "Club d'investissement",
+  "country": null,
+  "ownership": null,
+  "renamed_to": null
+ },
+ {
+  "id": 574,
+  "investor_type": "Venture Capital",
+  "country": null,
+  "ownership": null,
+  "renamed_to": null
+ },
+ {
+  "id": 575,
+  "investor_type": "Venture Capital",
+  "country": null,
+  "ownership": null,
+  "renamed_to": null
+ },
+ {
+  "id": 576,
+  "investor_type": "Banque d'investissement",
+  "country": null,
+  "ownership": "UBS",
+  "renamed_to": null
+ },
+ {
+  "id": 577,
+  "investor_type": "Venture Capital",
+  "country": null,
+  "ownership": null,
+  "renamed_to": null
+ },
+ {
+  "id": 578,
+  "investor_type": "Venture Capital",
+  "country": null,
+  "ownership": null,
+  "renamed_to": null
+ },
+ {
+  "id": 579,
+  "investor_type": "Growth Equity",
+  "country": null,
+  "ownership": null,
+  "renamed_to": null
+ },
+ {
+  "id": 580,
+  "investor_type": "Venture Capital",
+  "country": null,
+  "ownership": null,
+  "renamed_to": null
+ },
+ {
+  "id": 581,
+  "investor_type": "Gestionnaire d'actifs",
+  "country": null,
+  "ownership": null,
+  "renamed_to": null
+ },
+ {
+  "id": 582,
+  "investor_type": "Gestionnaire d'actifs",
+  "country": null,
+  "ownership": null,
+  "renamed_to": null
+ },
+ {
+  "id": 583,
+  "investor_type": "Fonds public",
+  "country": "Denmark",
+  "ownership": null,
+  "renamed_to": null
+ },
+ {
+  "id": 584,
+  "investor_type": "Family Office",
+  "country": null,
+  "ownership": null,
+  "renamed_to": null
+ },
+ {
+  "id": 585,
+  "investor_type": "Venture Capital",
+  "country": null,
+  "ownership": null,
+  "renamed_to": null
+ },
+ {
+  "id": 586,
+  "investor_type": "Venture Capital",
+  "country": null,
+  "ownership": null,
+  "renamed_to": null
+ },
+ {
+  "id": 587,
+  "investor_type": "Venture Capital",
+  "country": null,
+  "ownership": null,
+  "renamed_to": null
+ },
+ {
+  "id": 588,
+  "investor_type": "Venture Capital",
+  "country": null,
+  "ownership": null,
+  "renamed_to": null
+ },
+ {
+  "id": 589,
+  "investor_type": "Venture Capital",
+  "country": null,
+  "ownership": null,
+  "renamed_to": null
+ },
+ {
+  "id": 590,
+  "investor_type": "Growth Equity",
+  "country": null,
+  "ownership": null,
+  "renamed_to": null
+ },
+ {
+  "id": 591,
+  "investor_type": "Corporate VC",
+  "country": null,
+  "ownership": "Holtzbrinck Publishing Group",
+  "renamed_to": null
+ },
+ {
+  "id": 592,
+  "investor_type": "Banque d'investissement",
+  "country": null,
+  "ownership": "ICBC",
+  "renamed_to": null
+ },
+ {
+  "id": 593,
+  "investor_type": "Venture Capital",
+  "country": null,
+  "ownership": null,
+  "renamed_to": null
+ },
+ {
+  "id": 594,
+  "investor_type": "Venture Capital",
+  "country": null,
+  "ownership": null,
+  "renamed_to": null
+ },
+ {
+  "id": 595,
+  "investor_type": "Venture Capital",
+  "country": null,
+  "ownership": null,
+  "renamed_to": null
+ },
+ {
+  "id": 596,
+  "investor_type": "Venture Capital",
+  "country": null,
+  "ownership": null,
+  "renamed_to": null
+ },
+ {
+  "id": 597,
+  "investor_type": "Venture Capital",
+  "country": null,
+  "ownership": null,
+  "renamed_to": null
+ },
+ {
+  "id": 598,
+  "investor_type": "Venture Capital",
+  "country": null,
+  "ownership": null,
+  "renamed_to": null
+ },
+ {
+  "id": 599,
+  "investor_type": "Corporate VC",
+  "country": null,
+  "ownership": "Bayer",
+  "renamed_to": null
+ },
+ {
+  "id": 600,
+  "investor_type": "Venture Capital",
+  "country": null,
+  "ownership": "Learn Capital",
+  "renamed_to": null
+ },
+ {
+  "id": 601,
+  "investor_type": "Gestionnaire d'actifs",
+  "country": null,
+  "ownership": null,
+  "renamed_to": null
+ },
+ {
+  "id": 602,
+  "investor_type": "Venture Capital",
+  "country": null,
+  "ownership": null,
+  "renamed_to": null
+ },
+ {
+  "id": 603,
+  "investor_type": "Corporate VC",
+  "country": null,
+  "ownership": "Microsoft",
+  "renamed_to": null
+ },
+ {
+  "id": 604,
+  "investor_type": "Corporate VC",
+  "country": null,
+  "ownership": "MAIF",
+  "renamed_to": null
+ },
+ {
+  "id": 605,
+  "investor_type": "Family Office",
+  "country": null,
+  "ownership": null,
+  "renamed_to": null
+ },
+ {
+  "id": 606,
+  "investor_type": "Accélérateur / Incubateur",
+  "country": null,
+  "ownership": null,
+  "renamed_to": "MedTech Innovator"
+ },
+ {
+  "id": 607,
+  "investor_type": "Growth Equity",
+  "country": null,
+  "ownership": "Millennium Management",
+  "renamed_to": null
+ },
+ {
+  "id": 608,
+  "investor_type": "Venture Capital",
+  "country": null,
+  "ownership": null,
+  "renamed_to": null
+ },
+ {
+  "id": 609,
+  "investor_type": "Venture Capital",
+  "country": null,
+  "ownership": null,
+  "renamed_to": null
+ },
+ {
+  "id": 610,
+  "investor_type": "Corporate VC",
+  "country": "Italy",
+  "ownership": "Intesa Sanpaolo",
+  "renamed_to": null
+ },
+ {
+  "id": 611,
+  "investor_type": "Venture Capital",
+  "country": null,
+  "ownership": null,
+  "renamed_to": null
+ },
+ {
+  "id": 612,
+  "investor_type": "Venture Capital",
+  "country": null,
+  "ownership": null,
+  "renamed_to": null
+ },
+ {
+  "id": 613,
+  "investor_type": "Fondation",
+  "country": null,
+  "ownership": null,
+  "renamed_to": null
+ },
+ {
+  "id": 614,
+  "investor_type": "Hedge Fund",
+  "country": null,
+  "ownership": null,
+  "renamed_to": null
+ },
+ {
+  "id": 615,
+  "investor_type": "Venture Capital",
+  "country": null,
+  "ownership": null,
+  "renamed_to": null
+ },
+ {
+  "id": 616,
+  "investor_type": "Venture Capital",
+  "country": null,
+  "ownership": null,
+  "renamed_to": null
+ },
+ {
+  "id": 617,
+  "investor_type": "Venture Capital",
+  "country": null,
+  "ownership": null,
+  "renamed_to": null
+ },
+ {
+  "id": 619,
+  "investor_type": "Holding / Conglomérat",
+  "country": "Japan",
+  "ownership": null,
+  "renamed_to": null
+ },
+ {
+  "id": 620,
+  "investor_type": "Gestionnaire d'actifs",
+  "country": null,
+  "ownership": null,
+  "renamed_to": null
+ },
+ {
+  "id": 621,
+  "investor_type": "Banque d'investissement",
+  "country": null,
+  "ownership": "Shanghai Pudong Development Bank",
+  "renamed_to": null
+ },
+ {
+  "id": 622,
+  "investor_type": "Corporate VC",
+  "country": null,
+  "ownership": "Samsung Electronics",
+  "renamed_to": null
+ },
+ {
+  "id": 623,
+  "investor_type": "Venture Capital",
+  "country": null,
+  "ownership": null,
+  "renamed_to": null
+ },
+ {
+  "id": 624,
+  "investor_type": "Accélérateur / Incubateur",
+  "country": null,
+  "ownership": null,
+  "renamed_to": null
+ },
+ {
+  "id": 625,
+  "investor_type": "Venture Capital",
+  "country": null,
+  "ownership": null,
+  "renamed_to": null
+ },
+ {
+  "id": 626,
+  "investor_type": "Venture Capital",
+  "country": null,
+  "ownership": null,
+  "renamed_to": null
+ },
+ {
+  "id": 627,
+  "investor_type": "Venture Capital",
+  "country": null,
+  "ownership": null,
+  "renamed_to": null
+ },
+ {
+  "id": 628,
+  "investor_type": "Venture Capital",
+  "country": null,
+  "ownership": null,
+  "renamed_to": null
+ },
+ {
+  "id": 629,
+  "investor_type": "Growth Equity",
+  "country": null,
+  "ownership": "TPG",
+  "renamed_to": null
+ },
+ {
+  "id": 630,
+  "investor_type": "Venture Capital",
+  "country": null,
+  "ownership": null,
+  "renamed_to": null
+ },
+ {
+  "id": 631,
+  "investor_type": "Venture Capital",
+  "country": null,
+  "ownership": null,
+  "renamed_to": null
+ },
+ {
+  "id": 632,
+  "investor_type": "Gestionnaire d'actifs",
+  "country": null,
+  "ownership": null,
+  "renamed_to": "The Vanguard Group"
+ },
+ {
+  "id": 633,
+  "investor_type": "Private Equity",
+  "country": null,
+  "ownership": null,
+  "renamed_to": null
+ },
+ {
+  "id": 634,
+  "investor_type": "Venture Capital",
+  "country": null,
+  "ownership": null,
+  "renamed_to": null
+ },
+ {
+  "id": 635,
+  "investor_type": "Venture Capital",
+  "country": null,
+  "ownership": null,
+  "renamed_to": null
+ },
+ {
+  "id": 636,
+  "investor_type": "Family Office",
+  "country": null,
+  "ownership": null,
+  "renamed_to": null
+ },
+ {
+  "id": 637,
+  "investor_type": "Hedge Fund",
+  "country": null,
+  "ownership": null,
+  "renamed_to": null
+ },
+ {
+  "id": 638,
+  "investor_type": "Venture Capital",
+  "country": null,
+  "ownership": null,
+  "renamed_to": null
+ },
+ {
+  "id": 639,
+  "investor_type": "Corporate VC",
+  "country": "Spain",
+  "ownership": "Telefónica",
+  "renamed_to": "Wayra"
+ },
+ {
+  "id": 640,
+  "investor_type": "Holding / Conglomérat",
+  "country": null,
+  "ownership": null,
+  "renamed_to": null
+ },
+ {
+  "id": 641,
+  "investor_type": "Accélérateur / Incubateur",
+  "country": "Germany",
+  "ownership": null,
+  "renamed_to": null
+ }
+]

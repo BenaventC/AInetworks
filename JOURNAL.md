@@ -4,6 +4,31 @@ Journal de bord du projet *Réseaux d'acteurs IA*. **Toute modification de la ba
 (`database.db`) ou des notebooks d'analyse doit y être consignée** : date, objet,
 script ou méthode, volumes touchés, sauvegarde et commit associés.
 
+## 2026-12-04 — Migration des 131 fiches marquées Investor
+
+**Objet** : base
+
+**Opération** :
+- migration des 131 fiches `organization_type='Investor'` : **92 insertions** et
+  **39 fusions** (dont 7 forcées par renommage : Coatue→Coatue Management,
+  Dragoneer→Dragoneer Investment Group, Meritech→Meritech Capital Partners,
+  Plug and Play→Plug and Play Tech Center, T. Rowe Price→T. Rowe Price Associates,
+  Temasek→Temasek Holdings, CICC→CICC Capital), 247 relations reprises en
+  `participations` ;
+- **correction d'un faux positif** : Ridgeline (plateforme fintech opérationnelle)
+  restaurée dans `enterprises` et retirée de `investors` ;
+- **qualification des 91 nouveaux** : `investor_type` (VC majoritaire, Growth Equity,
+  Gestionnaire d'actifs, Family Office, Hedge Fund, Corporate VC — M12→Microsoft,
+  Leaps→Bayer, Samsung NEXT, Wayra→Telefónica, Neva→Intesa —, Fondation Omidyar,
+  Fonds public EIFO…), pays, descriptions FR, `is_validated=0` ; renommages de
+  propreté (The Vanguard Group, Chimera, MedTech Innovator, Wayra) ;
+- rejeu : 0 candidat ; `integrity_check` ok ; 0 mojibake ; table 100 % typée.
+
+**État de la base** : 4 079 entreprises · 629 investisseurs.
+**Sauvegarde / audit** : `database_backups/database_before_investor_migration_20261204_0825.db`,
+`exports/investor_migration_audit.json`, `exports/investors_qualification_audit_2026-12-04.json`.
+**Commit** : voir historique du 2026-12-04.
+
 ## 2026-12-04 — Détection des investisseurs parmi les fiches Not validated
 
 **Objet** : base
