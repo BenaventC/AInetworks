@@ -1,0 +1,40 @@
+figure_id,company,activity_group,recorded_funding_usdm,incoming,outgoing
+1,Neuralink,Neurodevices,683.0,7,4
+2,Synchron,Neurodevices,145.0,4,4
+3,Precision Neuroscience,Neurodevices,155.0,5,5
+4,Paradromics,Neurodevices,87.0,4,4
+5,Blackrock Neurotech,Neurodevices,210.0,5,3
+6,Kernel,Neurodevices,153.0,3,2
+7,Science Corp,Neurodevices,190.0,0,1
+8,Emotiv,Neurodevices,15.0,3,3
+9,Neurable,Neurodevices,23.0,3,3
+10,Inbrain Neuroelectronics,Neurodevices,75.0,1,3
+11,Bitbrain,Neurodevices,8.0,3,3
+12,Cognixion,Neurodevices,18.0,0,3
+13,Alto Neuroscience,Clinical analytics,245.0,1,2
+14,Beacon Biosignals,Clinical analytics,92.0,5,3
+15,Cumulus Neuroscience,Clinical analytics,18.0,5,3
+16,Linus Health,Clinical analytics,55.0,5,3
+17,Rune Labs,Clinical analytics,52.0,2,2
+18,Cognetivity Neurosciences,Clinical analytics,14.0,4,3
+19,ViewMind,Clinical analytics,12.0,2,3
+20,NeuroPace,Neurodevices,320.0,0,0
+21,Brainomix,Clinical analytics,35.0,0,0
+22,Holmusk,Clinical analytics,70.0,0,2
+23,Woebot Health,Behavioral health,123.0,7,4
+24,Wysa,Behavioral health,30.0,3,4
+25,Limbic,Behavioral health,20.0,3,3
+26,Eleos Health,Behavioral health,68.0,1,3
+27,Akili Interactive,Behavioral health,300.0,2,3
+28,Big Health,Behavioral health,129.0,3,3
+29,Click Therapeutics,Behavioral health,92.0,2,3
+30,Spring Health,Behavioral health,370.0,4,3
+31,Lyra Health,Behavioral health,910.0,3,3
+32,Talkspace,Behavioral health,413.0,5,3
+33,Headspace,Behavioral health,315.0,3,4
+34,Kintsugi,Voice biomarkers,28.0,3,3
+35,Sonde Health,Voice biomarkers,32.0,3,3
+36,Ellipsis Health,Voice biomarkers,31.0,3,3
+37,Canary Speech,Voice biomarkers,25.0,3,3
+38,Aitia,Clinical analytics,105.0,0,0
+39,Cambridge Cognition,Clinical analytics,22.0,0,3

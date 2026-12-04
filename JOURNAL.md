@@ -4,6 +4,26 @@ Journal de bord du projet *Réseaux d'acteurs IA*. **Toute modification de la ba
 (`database.db`) ou des notebooks d'analyse doit y être consignée** : date, objet,
 script ou méthode, volumes touchés, sauvegarde et commit associés.
 
+## 2026-12-04 — Complément « entreprises sans concurrents » (v2)
+
+**Objet** : base
+
+**Opération** :
+- intégration du lot `enterprises_without_competitors_completed_v2.csv` (1 998 lignes,
+  1 986 matchées, 12 inconnues ignorées) : **1 707 fiches enrichies** sans toucher au
+  statut de validation ;
+- descriptions : 85 remplies, **1 602 synthèses** en cas de conflit (fusion par phrases,
+  texte existant conservé, apports non redondants ajoutés) ;
+- listes fusionnées en union sans doublon (282 : concurrents, investisseurs, partenaires,
+  acquisitions, participations) ; scalaires remplis si vides (279 : 88 années, 90 pays,
+  101 secteurs) ; `sector_domains` régénéré (101) ;
+- `integrity_check` ok ; 0 mojibake ; statuts inchangés (796 Validated, 0 partiel) ;
+  source archivée dans `Archives_Iren/`.
+
+**Sauvegarde / audit** : `database_backups/database_before_competitors_v2_20261204_0916.db`,
+`exports/competitors_complement_v2_audit.json`.
+**Commit** : voir historique du 2026-12-04.
+
 ## 2026-12-04 — Validation des 547 fiches partiellement validées
 
 **Objet** : base
