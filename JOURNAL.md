@@ -21,7 +21,10 @@ script ou méthode, volumes touchés, sauvegarde et commit associés.
   districts, suffixes coréens) ; 553 fiches localisées dans 190 villes (SF 55, NYC 35,
   Londres 29, Paris 29, Tokyo 18) ; garde anti-NaN (bug « Nan, Thaïlande » corrigé) ;
 - **scatter fréquence × masse des domaines** (log, quadrants médians, couleurs
-  ColorBrewer) en remplacement du double diagramme en barres ;
+  ColorBrewer) en remplacement du double diagramme en barres, décliné ensuite au niveau
+  des **56 labels de secteur** (points colorés par domaine parent, axes symlog/log,
+  22 labels saillants annotés — AI model 201 fiches / 29,5 T$, Hardware 89 / 16,4 T$,
+  SaaS fréquent mais léger 80 / 0,44 T$) ;
 - analyses chiffrées actualisées dans les cellules markdown ; exécution de bout en bout
   sans erreur.
 
