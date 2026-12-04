@@ -4,6 +4,26 @@ Journal de bord du projet *Réseaux d'acteurs IA*. **Toute modification de la ba
 (`database.db`) ou des notebooks d'analyse doit y être consignée** : date, objet,
 script ou méthode, volumes touchés, sauvegarde et commit associés.
 
+## 2026-12-04 — Toilettage : fusion de 11 paires de doublons (variantes espaces/casse)
+
+**Objet** : base
+
+**Opération** :
+- audit anti-doublons (clé nom sans espaces/casse) : 11 paires préexistantes fusionnées,
+  survivant = fiche validée/la plus riche, trous comblés par le doublon, listes unionnées,
+  liens `partnerships` (15) et historique des métriques réaffectés, doublon supprimé ;
+- noms canoniques rétablis : Capgemini (ex « Cap Gemini »), Jina AI (ex « JinaAI »),
+  DeepMind (ex « Deep Mind »), DeepMind (Veo), ElevenLabs, Black Forest Labs,
+  Kodiak Robotics, PolyAI, Microsoft (Copilot), Microsoft (Teams),
+  Nuance Communications (Microsoft) ;
+- aucun lien doublonné ni auto-lien après réaffectation ; `sector_domains` régénéré (2) ;
+  `integrity_check` ok ; 0 doublon espace/casse restant.
+
+**État de la base** : 4 048 entreprises · 629 investisseurs.
+**Sauvegarde / audit** : `database_backups/database_before_variant_dedup_20261204_2242.db`,
+`exports/variant_dedup_audit.json`.
+**Commit** : voir historique du 2026-12-04.
+
 ## 2026-12-04 — Import du lot AI_CRM_Network (35 éditeurs CRM/IA)
 
 **Objet** : base

@@ -1,0 +1,128 @@
+{
+  "timestamp": "2026-12-04T22:42:04",
+  "backup": "database_before_variant_dedup_20261204_2242.db",
+  "merges": [
+    {
+      "kept_id": 126,
+      "kept_name": "Black Forest Labs",
+      "deleted_id": 3293,
+      "deleted_name": "BlackForest Labs",
+      "filled_fields": [
+        "main_investors",
+        "main_competitors",
+        "is_validated"
+      ],
+      "partnership_links": 1,
+      "metrics_rows": 0
+    },
+    {
+      "kept_id": 2264,
+      "kept_name": "Capgemini",
+      "deleted_id": 3125,
+      "deleted_name": "Capgemini",
+      "filled_fields": [
+        "main_investors",
+        "main_competitors"
+      ],
+      "partnership_links": 1,
+      "metrics_rows": 0
+    },
+    {
+      "kept_id": 2297,
+      "kept_name": "DeepMind",
+      "deleted_id": 3122,
+      "deleted_name": "Deep Mind",
+      "filled_fields": [
+        "is_validated"
+      ],
+      "partnership_links": 1,
+      "metrics_rows": 0
+    },
+    {
+      "kept_id": 3913,
+      "kept_name": "DeepMind (Veo)",
+      "deleted_id": 3912,
+      "deleted_name": "Deepmind (Veo)",
+      "filled_fields": [],
+      "partnership_links": 1,
+      "metrics_rows": 0
+    },
+    {
+      "kept_id": 65,
+      "kept_name": "ElevenLabs",
+      "deleted_id": 2322,
+      "deleted_name": "Eleven Labs",
+      "filled_fields": [
+        "sector",
+        "main_competitors",
+        "company_status"
+      ],
+      "partnership_links": 2,
+      "metrics_rows": 0
+    },
+    {
+      "kept_id": 861,
+      "kept_name": "Jina AI",
+      "deleted_id": 3992,
+      "deleted_name": "Jina AI",
+      "filled_fields": [
+        "company_status"
+      ],
+      "partnership_links": 1,
+      "metrics_rows": 0
+    },
+    {
+      "kept_id": 2415,
+      "kept_name": "Kodiak Robotics",
+      "deleted_id": 2416,
+      "deleted_name": "KodiakRobotics",
+      "filled_fields": [
+        "sector",
+        "description",
+        "main_competitors"
+      ],
+      "partnership_links": 2,
+      "metrics_rows": 0
+    },
+    {
+      "kept_id": 3658,
+      "kept_name": "Microsoft (Copilot)",
+      "deleted_id": 3324,
+      "deleted_name": "Microsoft(Copilot)",
+      "filled_fields": [],
+      "partnership_links": 1,
+      "metrics_rows": 0
+    },
+    {
+      "kept_id": 3700,
+      "kept_name": "Microsoft (Teams)",
+      "deleted_id": 4932,
+      "deleted_name": "Microsoft (Teams)",
+      "filled_fields": [],
+      "partnership_links": 1,
+      "metrics_rows": 0
+    },
+    {
+      "kept_id": 3387,
+      "kept_name": "Nuance Communications (Microsoft)",
+      "deleted_id": 3415,
+      "deleted_name": "Nuance Communications (Microsoft)",
+      "filled_fields": [],
+      "partnership_links": 1,
+      "metrics_rows": 0
+    },
+    {
+      "kept_id": 1836,
+      "kept_name": "PolyAI",
+      "deleted_id": 2507,
+      "deleted_name": "POly AI",
+      "filled_fields": [
+        "sector",
+        "main_competitors",
+        "is_validated"
+      ],
+      "partnership_links": 3,
+      "metrics_rows": 0
+    }
+  ]
+}
