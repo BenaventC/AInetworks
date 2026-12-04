@@ -1,0 +1,121 @@
+[
+ {
+  "merged": "Wiz2",
+  "into": "Wiz",
+  "id": 3308,
+  "fields_from_fresh": [
+   "capitalization",
+   "company_status",
+   "description",
+   "funds_raised",
+   "main_competitors",
+   "main_investors",
+   "revenue_millions"
+  ]
+ },
+ {
+  "merged": "Xiaomi 2",
+  "into": "Xiaomi",
+  "id": 2187,
+  "fields_from_fresh": [
+   "capitalization",
+   "description",
+   "founded_year",
+   "funds_raised",
+   "is_validated",
+   "main_competitors",
+   "main_investors",
+   "revenue_millions"
+  ]
+ },
+ {
+  "merged": "Spotify2",
+  "into": "Spotify",
+  "id": 2589,
+  "fields_from_fresh": [
+   "capitalization",
+   "country",
+   "description",
+   "founded_year",
+   "funds_raised",
+   "main_competitors",
+   "main_investors",
+   "revenue_millions"
+  ]
+ },
+ {
+  "merged": "Leroy Merlin2",
+  "into": "Leroy Merlin",
+  "id": 2431,
+  "fields_from_fresh": [
+   "country",
+   "description",
+   "founded_year",
+   "is_validated",
+   "main_competitors",
+   "main_investors",
+   "revenue_millions"
+  ]
+ },
+ {
+  "merged": "iProov2",
+  "into": "iProov",
+  "id": 2670,
+  "fields_from_fresh": [
+   "capitalization",
+   "country",
+   "description",
+   "founded_year",
+   "funds_raised",
+   "is_validated",
+   "main_competitors",
+   "main_investors",
+   "revenue_millions"
+  ]
+ },
+ {
+  "merged": "Incode Technologies2",
+  "into": "Incode Technologies",
+  "id": 2391,
+  "fields_from_fresh": [
+   "capitalization",
+   "country",
+   "description",
+   "founded_year",
+   "funds_raised",
+   "main_competitors",
+   "main_investors",
+   "revenue_millions"
+  ]
+ },
+ {
+  "merged": "iniVation2",
+  "into": "iniVation",
+  "id": 2673,
+  "fields_from_fresh": [
+   "country",
+   "description",
+   "founded_year",
+   "funds_raised",
+   "is_validated",
+   "main_competitors",
+   "main_investors",
+   "revenue_millions"
+  ]
+ },
+ {
+  "merged": "Shopify2",
+  "into": "Shopify",
+  "id": 1792,
+  "fields_from_fresh": [
+   "capitalization",
+   "description",
+   "founded_year",
+   "funds_raised",
+   "is_validated",
+   "main_competitors",
+   "main_investors",
+   "revenue_millions"
+  ]
+ }
+]

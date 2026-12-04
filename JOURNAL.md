@@ -4,6 +4,25 @@ Journal de bord du projet *Réseaux d'acteurs IA*. **Toute modification de la ba
 (`database.db`) ou des notebooks d'analyse doit y être consignée** : date, objet,
 script ou méthode, volumes touchés, sauvegarde et commit associés.
 
+## 2026-12-04 — Fusion des doublons « *2 » (convention owner) + éditions manuelles
+
+**Objet** : base
+
+**Opération** :
+- nouvelle convention du propriétaire : une fiche dont le nom se termine par « 2 » est un
+  doublon à fusionner dans l'originale, **les valeurs les plus fraîches étant prioritaires** ;
+- **8 fusions appliquées** (Wiz2, Xiaomi 2, Spotify2, Leroy Merlin2, iProov2,
+  Incode Technologies2, iniVation2, Shopify2 → fiches originales), champs frais reportés
+  (7 à 9 par fiche), liens réaffectés sans doublon, fiches « 2 » supprimées ;
+- commit incluant également les éditions manuelles du jour faites dans l'UI
+  (source `unattributed` du change_log) ; `sector_domains` régénéré ;
+- `integrity_check` ok ; 0 doublon « *2 » restant.
+
+**État de la base** : 4 034 entreprises · 629 investisseurs.
+**Sauvegarde / audit** : `database_backups/database_before_dup2_merge_20261204_2232.db`,
+`exports/dup2_merge_audit.json`.
+**Commit** : voir historique du 2026-12-04.
+
 ## 2026-12-04 — Complément « entreprises sans concurrents » (v2)
 
 **Objet** : base
