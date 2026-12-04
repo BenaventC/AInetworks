@@ -4,6 +4,30 @@ Journal de bord du projet *Réseaux d'acteurs IA*. **Toute modification de la ba
 (`database.db`) ou des notebooks d'analyse doit y être consignée** : date, objet,
 script ou méthode, volumes touchés, sauvegarde et commit associés.
 
+## 2026-12-04 — Notebook 01 recentré sur le top 1000 par score
+
+**Objet** : `analyses/01_statistiques_entreprises.ipynb`
+
+**Opération** :
+- le tableau de bord statistique porte désormais sur les **1 000 premières entreprises
+  par score de classement applicatif** (`max(capitalisation, fonds levés)` en M$,
+  identique au tri de `server.js`) ; la base complète reste chargée pour comparaison ;
+- nouvelle section « Score Profile » (distribution log, origine capi/levées, top 15) ;
+- mise aux normes des skills : kernel `reseaux-acteurs-venv`, titres de graphiques en
+  anglais, chaque cellule de code documentée par une cellule markdown (49 cellules),
+  7 figures écrites dans `analyses/images/stats_top1000_*.png`, 4 exports CSV
+  `analyses/exports/stats_top1000_*.csv` (classement complet, synthèse pays, secteurs,
+  complétude) ;
+- exécution de bout en bout sans erreur (15/15 cellules, nbconvert).
+
+**Lecture clé** : seuil d'entrée 95 M$ ; médiane 2 000 M$ ; US 51 %, Chine 9,3 %,
+France 5,9 % ; 355 fiches du top 1000 sans secteur (« Unknown ») = prochaine cible
+d'enrichissement ; 27,9 % non validées.
+
+**Incident environnement** : PATH machine (HKLM) découvert amputé des entrées système
+Windows — entrées restaurées côté utilisateur (HKCU) ; PowerShell de nouveau accessible
+aux nouveaux processus.
+
 ## 2026-12-04 — Toilettage (2) : fragments, ontologie sectorielle, quasi-doublons
 
 **Objet** : base + `public/sector_ontology.csv`
