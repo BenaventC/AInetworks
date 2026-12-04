@@ -4,6 +4,21 @@ Journal de bord du projet *Réseaux d'acteurs IA*. **Toute modification de la ba
 (`database.db`) ou des notebooks d'analyse doit y être consignée** : date, objet,
 script ou méthode, volumes touchés, sauvegarde et commit associés.
 
+## 2026-12-04 — Détection des investisseurs parmi les fiches Not validated
+
+**Objet** : base
+
+**Opération** :
+- détection des investisseurs parmi les 1 269 fiches `is_validated=0` par motifs dans le
+  nom ET la description (venture capital, investment firm, family office, accelerator,
+  portfolio companies, fonds souverain…) : 141 candidats, 10 exclusions après revue
+  (startups opérationnelles aedifion/Birds.ai/Churned…, Custody Bank of Japan, WWF) ;
+- **131 fiches marquées `organization_type='Investor'`** (117 nouvelles + 14 déjà marquées),
+  tracées dans `change_log` (`flag_not_validated_investors`) ; liste de revue dans
+  `exports/not_validated_investor_candidates.csv` ; migration à suivre sur validation.
+
+**Commit** : voir historique du 2026-12-04.
+
 ## 2026-12-03 — Migration des fiches requalifiées Investor (salve 2)
 
 **Objet** : base

@@ -1,0 +1,132 @@
+id,name,country,detection,merge_with_existing,description_extract
+3423,83North,United Kingdom,description,,Global venture capital firm backing consumer and enterprise technology companies across Eu
+3168,Accel.,United States,description,FUSION,"Global venture capital firm partnering with seed, early, and growth-stage technology compa"
+4467,Addition,United States,description,,Venture capital and growth equity firm investing in early and growth-stage technology busi
+4264,Alkeon,United States,description,,Global investment firm managing public and private equity funds focused on technology and 
+4337,AlleyCorp,United States,description,,New York-based venture capital firm and incubator founding and investing in early-stage te
+3072,Alpha Wave Global,United States,description,FUSION,"Global investment firm focusing on growth-stage technology, AI, and biotech companies acro"
+3365,Altaba,United States,description,FUSION,Closed-end investment management company formed from the remaining assets of Yahoo! (liqui
+4629,Amasia,United States,description,,Cross-border venture capital firm investing in climate-conscious and sustainable technolog
+4210,Anamacara,United States,description+org_type,,Early-stage venture firm investing in technology startups and developer tools.
+3082,Andreessen Horowitz,-,org_type,FUSION,
+3328,Andreessen Horowitz (a16z),United States,description+org_type,FUSION,"Prominent Silicon Valley venture capital firm backing software, AI, bio, crypto, and consu"
+4599,Ares Management,United States,description,,"Global alternative investment manager operating across credit, private equity, real estate"
+4340,Arkin Digital Health,Israel,description,,"Venture capital fund investing in early-stage digital health, medical AI, and healthcare I"
+3078,Arthur Mensch,-,org_type,,
+3860,ATHOS KG,Germany,description,,Single-family office of the Strüngmann brothers investing heavily in European biotechnolog
+3875,Atomico,United Kingdom,description+org_type,,European venture capital firm founded by Niklas Zennström investing in Series A to growth-
+3213,Atreides Management,United States,description,,Investment firm managing crossover public and private equity funds focused on technology a
+3398,Baillie Gifford & Co.,United Kingdom,description,FUSION,Independent global investment management partnership known for long-term growth equity inv
+3490,Bayern Kapital,Germany,description+org_type,FUSION,Venture and growth capital firm of the Free State of Bavaria financing innovative Bavarian
+4885,Beringea,United Kingdom,description,,Transatlantic venture capital firm investing in high-growth technology and software busine
+3546,Beteiligungsmanagement Thüringen,Germany,description,FUSION,Public-private venture capital and equity investment firm supporting startups and SMEs in 
+4244,Bloomberg Beta,United States,description+org_type,,Early-stage venture capital fund backed by Bloomberg investing in AI and the future of wor
+3479,BNY,United States,org_type,FUSION,"Global financial services and custody bank providing asset servicing, wealth management, a"
+3441,British Business Bank,United Kingdom,description,FUSION,UK government-owned economic development bank facilitating access to finance and venture c
+3824,Build Collective,United States,description+org_type,,"Early-stage venture capital firm founded by Tony Fadell backing deep tech, climate, and ha"
+4879,BuildGroup,United States,description,,Permanent capital investment firm partnering with high-growth enterprise software and data
+4288,Canvas Prime,United States,description,,"Venture capital fund investing in early-stage enterprise software, fintech, and AI startup"
+3443,Cathay Innovation,France,description,FUSION,"Global venture capital firm affiliated with Cathay Capital investing across Europe, North "
+4262,Chemistry,United States,description,,"Early-stage venture capital firm investing in enterprise software, AI infrastructure, and "
+3531,Chimera.,United Arab Emirates,description,,"Abu Dhabi-based private investment firm managing global venture capital, growth equity, an"
+4823,China Everbright,China,description,,"State-owned financial conglomerate offering banking, securities, insurance, and asset mana"
+4775,CICC,China,description,,"Premier Chinese investment banking and financial services firm providing M&A, equity under"
+3848,CITIC Securities,China,org_type,FUSION,China's largest full-service investment bank and brokerage firm.
+3215,Claure Group,United States,description,,"Global family office and investment firm led by Marcelo Claure focusing on technology, cli"
+3454,Clermont Group,Singapore,description,,"Private investment group founded by Richard Chandler investing in healthcare, financial se"
+4484,Coalition Operators,United States,description,,Operator-led venture capital syndicate and seed fund investing in early-stage B2B and cons
+3229,Coatue,United States,description,,Global technology-focused investment manager operating public and private crossover funds.
+3230,Conviction,United States,description,,AI-native venture capital firm founded by Sarah Guo investing in early-stage Software 3.0 
+3847,CPE,China,description,FUSION,"Chinese alternative asset management firm investing across healthcare, consumer, technolog"
+4358,Creandum,Sweden,description,,"Leading European early-stage venture capital firm backing companies such as Spotify, Klarn"
+4828,Credit Suisse,Switzerland,org_type,,Global investment bank and financial services firm acquired by UBS Group in 2023.
+4218,CRV,United States,description,,"Early-stage venture capital firm investing in enterprise, consumer, and bioengineering tec"
+4292,CyberFund,United States,description,,"Investment firm backing decentralized AI, robotics, and blockchain infrastructure projects"
+4335,Daphni,France,description,,Paris-based venture capital firm investing in user-oriented European startups with a commu
+4664,DFJ,United States,description,,Silicon Valley venture capital firm backing disruptive technology companies (now Threshold
+4385,DFJ Growth,United States,description,,"Growth-stage venture capital firm investing in category-defining enterprise, consumer, and"
+3198,DigitalBridge,United States,description,,"Global digital infrastructure investment firm owning data centers, cell towers, and fiber "
+4897,Dodge & Cox,United States,description,,Employee-owned investment management firm managing actively managed mutual funds and insti
+4716,Dragoneer,United States,description,,Growth-oriented investment firm backing public and private technology businesses globally.
+3085,DST Global.,Hong Kong,description,FUSION,Global internet and technology venture capital firm founded by Yuri Milner backing late-st
+3877,EIFO,Denmark,description,,"Export and Investment Fund of Denmark providing state-backed venture capital, loans, and e"
+4469,Emerson Collective,United States,description,,Social change organization and venture investment firm founded by Laurene Powell Jobs back
+4365,Episode One,United Kingdom,description,,Early-stage UK venture capital firm investing in B2B software and deep tech startups at se
+3833,Eurazeo,France,description,FUSION,"Leading European investment group managing private equity, venture capital, private debt, "
+4307,Fifty Years,United States,description,,"Early-stage venture capital firm backing deep-tech founders solving major global health, c"
+4310,Footwork,United States,description,,Early-stage venture capital firm co-founded by Nikhil Basu Trivedi and Mike Smith backing 
+4623,Founder Collective,United States,description,,Seed-stage venture capital fund run by founders backing early-stage technology companies.
+3083,General Catalyst,United States,description,FUSION,"Global venture capital firm backing early-stage and growth companies across AI, healthcare"
+3814,Georgian,Canada,description,FUSION,Growth-stage investment firm backing B2B software companies leveraging applied AI and trus
+3317,GIC,Singapore,description,FUSION,"Sovereign wealth fund managing Singapore's foreign reserves across global private equity, "
+3444,Greycroft,United States,description,FUSION,Venture capital firm investing in seed-to-growth consumer and enterprise internet companie
+4096,Headline,United States,description,FUSION,"Global venture capital firm investing across the US, Europe, Asia, and Latin America in co"
+3815,Hedosophia,United Kingdom,description,FUSION,"Global venture capital and growth equity firm investing in fintech, enterprise software, a"
+4384,Helena,United States,description,,Global problem-solving organization and venture studio addressing critical societal and te
+3547,High-Tech Gründerfonds (HTGF),Germany,description,FUSION,Germany's most active seed-stage venture capital investor backing high-tech startups in de
+3823,Highland Europe,United Kingdom,description,,"Growth-stage venture capital firm investing in European internet, mobile, and software bus"
+4462,Holtzbrinck Digital,Germany,description,,"Digital investment arm of the Holtzbrinck Publishing Group backing edtech, science, and me"
+3810,iBionext.,France,description,FUSION,Paris-based venture studio and venture capital firm creating and financing disruptive medt
+4779,ICBC International,Hong Kong,description,,Wholly-owned investment banking and asset management subsidiary of Industrial and Commerci
+4413,Illuminate Financial,United Kingdom,description,,Sector-focused venture capital firm investing in enterprise fintech and capital markets in
+3921,Innovacom,France,description,,Pioneer French deep-tech and digital venture capital firm backing industrial and telecom s
+3904,ISAI,France,description,,French tech entrepreneurs' venture capital and growth equity fund backing SaaS and digital
+4356,Kaya,Czech Republic,description,,Central and Eastern European early-stage venture capital firm backing tech founders global
+3228,Kleiner Perkins,United States,description,FUSION,Historic Silicon Valley venture capital firm investing in early-stage and growth enterpris
+3920,Kreaxi,France,description,,Regional venture capital firm based in Lyon financing innovative French startups and SMEs.
+4403,LDVP,United States,description,,"Early-stage venture capital firm (LDV Partners) investing in deep tech, hardware, and AI s"
+4098,Leaps by Bayer,Germany,description,,Impact investment arm of Bayer backing breakthrough biotechnology and agricultural innovat
+4572,LearnStart,United States,description,,Seed-stage venture capital fund affiliated with Learn Capital investing in early-stage EdT
+4837,Legal & General,United Kingdom,description+org_type,,"Multinational financial services and asset management company providing pensions, life ins"
+4338,LionBird,Israel,description,,Early-stage venture capital firm investing in digital health and enterprise software start
+3883,M12,United States,description,,"Microsoft's corporate venture capital fund investing in early-stage enterprise software, A"
+3974,MAIF Avenir,France,description,,"Corporate venture capital fund of French mutual insurer MAIF backing insurtech, mobility, "
+4472,Mark Cuban Companies,United States,description,,"Investment holding firm of entrepreneur Mark Cuban backing early-stage consumer, healthcar"
+3466,Maverick Silicon,United States,description,FUSION,Dedicated semiconductor and AI hardware venture investment fund launched by Maverick Capit
+3528,MedTech Innovator.,United States,description,,"World's largest non-profit accelerator and showcase for medical device, diagnostic, and di"
+4222,Meritech,United States,description,,Late-stage Silicon Valley venture capital firm backing category-leading enterprise softwar
+4249,Millennium New Horizons,United States,description,,Venture and growth equity fund affiliated with Millennium Management investing in technolo
+4663,Morgenthaler,United States,description,,"Venture capital and private equity firm investing in early-stage healthcare, life sciences"
+3273,MUFG,Japan,org_type,FUSION,Japan's largest banking group and one of the world's largest financial institutions across
+4352,Neo,United States,description,,Mentorship-driven venture capital fund and communal startup accelerator led by Ali Partovi
+4416,Neva SGR,Italy,description,,"Venture capital arm of Intesa Sanpaolo investing in global deep tech, fintech, and sustain"
+4347,Nordstar,United Kingdom,description,,Global venture capital firm investing in consumer and B2B technology companies across Euro
+3545,Novalis Biotech,Belgium,description,FUSION,Early-stage venture capital firm investing in enabling technologies for life sciences and 
+4025,Oak HC/FT,United States,description,,Premier venture capital and growth equity firm investing exclusively in healthcare and fin
+4530,Omidyar Network,United States,description,,Philanthropic investment firm founded by Pierre Omidyar backing responsible tech and inclu
+4724,Perceptive Advisors,United States,description,,Life sciences-focused investment firm managing hedge funds and venture funds in biotech an
+4399,Pitango,Israel,description,,"Israel's largest venture capital group investing across early-stage, growth, and health-te"
+4366,Playfair,United Kingdom,description,,Pre-seed venture capital firm backing technical founders across the UK and Europe.
+4370,Plug and Play,United States,description,,"Global startup accelerator, corporate innovation platform, and early-stage venture capital"
+3902,Quantonation,France,description,,First dedicated venture capital fund investing globally in quantum technologies and deep p
+4351,Ridgeline,United States,description,,Provides a cloud-native enterprise operating platform for investment management firms comb
+3283,Samsung NEXT,South Korea,description,,"Global venture capital and innovation arm of Samsung Electronics backing early-stage AI, f"
+3279,Sandwater,Norway,description,FUSION,"Oslo-based venture capital firm investing in climate tech, health, and deep-tech companies"
+4378,SBI,Japan,description,,"Japanese financial services conglomerate operating online securities, digital banking, cry"
+4396,Seedcamp,United Kingdom,description,,"Europe's leading pre-seed and seed venture capital fund backing early-stage software, AI, "
+3584,Seedstars,Switzerland,description,,Global startup ecosystem builder and venture capital investor backing early-stage tech fou
+4285,SEI,United States,description,,"Global provider of investment processing, wealth management platforms, and asset managemen"
+4056,SignalFire,United States,description,,Data-driven venture capital firm utilizing proprietary AI talent and market intelligence t
+4128,Silver Lake,United States,description,FUSION,Global technology-focused private equity firm executing large-scale buyouts and growth inv
+4573,Social Starts,United States,description,,"Early-stage venture capital firm investing in mobile, AI, and health/wellness startups."
+4255,South Park Commons,United States,description,,Technical founder community and pre-seed venture fund helping builders explore ideas from 
+4780,SPDB International,Hong Kong,description,,Investment banking and asset management subsidiary of Shanghai Pudong Development Bank.
+4482,Springbank Collective,United States,description,,"Early-stage venture capital firm investing in infrastructure, fintech, and AI supporting w"
+3094,State Street Corporation,United States,org_type,FUSION,Global financial services and institutional custody bank providing asset servicing and ETF
+3689,Susquehanna International Group (SIG),United States,description,FUSION,"Global quantitative trading, options market-making, and private equity/venture capital fir"
+4665,T. Rowe Price,United States,description,,"Global investment management firm offering actively managed mutual funds, institutional po"
+4270,Tamarack Global,United States,description,,"Venture capital firm investing in early-stage and growth deep-tech, space, AI, and defense"
+4459,Target Global,Germany,description,,"Pan-European venture capital firm investing across seed to growth in fintech, software, an"
+3449,Temasek,Singapore,description,,Global investment company headquartered in Singapore managing a diversified portfolio acro
+3548,TGFS Technologiegründerfonds Sachsen,Germany,description,FUSION,"Regional venture capital fund financing early-stage technology startups in Saxony, Germany"
+3785,The Vanguard Group (9%),United States,description,,One of the world's largest investment management companies pioneering low-cost index funds
+4180,Thoma Bravo,United States,description,,Premier software-focused private equity investment firm executing buyouts across cybersecu
+3789,TPG Growth,United States,description,,Middle-market and growth equity investment platform of global alternative asset manager TP
+4502,Transcend Network,United States,description,,Early-stage venture fund and founder fellowship backing EdTech and future-of-work startups
+4150,Venrock,United States,description,,"Venture capital firm originally founded by the Rockefeller family investing in healthcare,"
+4410,Vermilion Cliffs,United States,description,,Private investment firm and family office backing early-stage technology and life science 
+4729,Viking Global Investors,United States,description,,Global investment management firm operating public equity hedge funds and private crossove
+4361,Village Global,United States,description,,"Early-stage venture capital firm backed by prominent tech founders (Gates, Bezos, Zuckerbe"
+3583,Wayra (Telefónica),Spain,description,,Corporate venture capital and open innovation hub of Telefónica investing in startups acro
+4246,WndrCo,United States,description,,Holding company and investment firm co-founded by Jeffrey Katzenberg backing consumer tech
+3640,xdeck,Germany,description,,Cologne-based startup accelerator and venture builder supporting early-stage European tech
