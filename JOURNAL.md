@@ -4,6 +4,30 @@ Journal de bord du projet *Réseaux d'acteurs IA*. **Toute modification de la ba
 (`database.db`) ou des notebooks d'analyse doit y être consignée** : date, objet,
 script ou méthode, volumes touchés, sauvegarde et commit associés.
 
+## 2026-12-05 — Affectation secteurs/domaines + carte par villes + scatter domaines
+
+**Objet** : base (`enterprises.sector`, `sector_domains`), `scripts/enrich_sectors_tiered.py`
+(nouveau), `analyses/utils/city_geocode.py` (nouveau), notebook 01
+
+**Opération** :
+- **543 fiches sans secteur dotées de 1-2 labels canoniques + domaine** via le nouveau
+  script rejouable à trois étages : règles strictes du script JS historique (64),
+  héritage des labels majoritaires des concurrents en base (172), appariement assoupli
+  description + key_resources (307) ; 877 → **334 fiches sans secteur** ; 0 label hors
+  ontologie ; `sector_domains` régénéré (543) ; attribution `change_log` complète ;
+  dans le top 1000, le domaine Unknown passe de 355 fiches / 14 T$ à **84 / 2 T$** ;
+- **carte mondiale au niveau ville** : géocodage hors-ligne GeoNames
+  (`geonamescache`, nouvelle dépendance venv) avec alias (orthographes FR, typos,
+  districts, suffixes coréens) ; 553 fiches localisées dans 190 villes (SF 55, NYC 35,
+  Londres 29, Paris 29, Tokyo 18) ; garde anti-NaN (bug « Nan, Thaïlande » corrigé) ;
+- **scatter fréquence × masse des domaines** (log, quadrants médians, couleurs
+  ColorBrewer) en remplacement du double diagramme en barres ;
+- analyses chiffrées actualisées dans les cellules markdown ; exécution de bout en bout
+  sans erreur.
+
+**Sauvegarde / audit** : `database_backups/database_before_sector_assignment_20261204_2331.db`,
+`exports/sector_assignment_audit.json`.
+
 ## 2026-12-04 — Palettes standards + lecture par blocs US/Chine/Europe/RdM + carte mondiale
 
 **Objet** : `analyses/utils/country_palette.py` (refonte), `analyses/utils/domain_palette.py`

@@ -15,6 +15,7 @@ analyses/
 ├── 07_evolution_capitalisation_meta_google_nvidia.ipynb
 ├── 08_investor_network_map.ipynb
 ├── utils/                  # modules Python auxiliaires importés par les notebooks
+│   ├── city_geocode.py
 │   ├── country_palette.py
 │   └── domain_palette.py
 ├── latex/                  # livrables LaTeX/PDF (présentations) + logos
