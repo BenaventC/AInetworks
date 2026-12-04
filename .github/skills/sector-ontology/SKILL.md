@@ -26,5 +26,6 @@ domain level rather than merging labels.
   backlog of uncontrolled labels to reconcile with the ontology.
 - When normalizing entity lists with `scripts/normalize_all_entity_lists.js`, check case
   conflicts first: its canonical map picks the first name in binary order.
-- Known open item (2026-12): ~27 legacy labels outside the ontology (e.g. `Communication`,
-  `AI Automation`, `Sport`) await an editorial pass.
+- Legacy labels outside the ontology were reconciled on 2026-12-04 (see
+  `exports/ontology_cleanup_audit.json`): map any new stray label through `alias_terms`
+  rather than reintroducing it.
