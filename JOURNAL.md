@@ -4,6 +4,16 @@ Journal de bord du projet *Réseaux d'acteurs IA*. **Toute modification de la ba
 (`database.db`) ou des notebooks d'analyse doit y être consignée** : date, objet,
 script ou méthode, volumes touchés, sauvegarde et commit associés.
 
+## 2026-12-05 — Présentation Beamer du top 1000
+
+**Objet** : `analyses/latex/stats_top1000_beamer.tex` (+ PDF)
+
+**Opération** : deck Beamer (11 diapositives, Madrid/seahorse, logos Dauphine/ACSS,
+même gabarit que `investor_network_beamer`) synthétisant le notebook 01 : méthode du
+score, distribution, blocs US/Chine/Europe/RdM, détail pays, dynamique bloc × année,
+scatters domaines et secteurs, carte des villes sièges, qualité des données,
+conclusions. Compilé en deux passes pdflatex, auxiliaires supprimés.
+
 ## 2026-12-05 — Affectation secteurs/domaines + carte par villes + scatter domaines
 
 **Objet** : base (`enterprises.sector`, `sector_domains`), `scripts/enrich_sectors_tiered.py`
