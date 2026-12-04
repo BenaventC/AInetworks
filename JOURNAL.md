@@ -4,6 +4,34 @@ Journal de bord du projet *Réseaux d'acteurs IA*. **Toute modification de la ba
 (`database.db`) ou des notebooks d'analyse doit y être consignée** : date, objet,
 script ou méthode, volumes touchés, sauvegarde et commit associés.
 
+## 2026-12-04 — Toilettage (2) : fragments, ontologie sectorielle, quasi-doublons
+
+**Objet** : base + `public/sector_ontology.csv`
+
+**Opération** (trois chantiers) :
+1. **Fragments de parsing** : 8 fusions vers les fiches de base (Microsoft(13300),
+   Bristol Myers Squibb (80), 5 variantes BlackRock (5/6/8/~8/1.92 %), BMW (autonomous
+   driving stack) et 6 renommages propres (NeuroSense, Annapurna Labs, Bit Digital,
+   Sistemi Informativi, ClickHouse, Livongo) — audit `exports/fragment_cleanup_audit.json`.
+2. **Ontologie sectorielle** : les 30 labels hors vocabulaire (Communication ×31,
+   AI Automation, Sport, Search, Meteo…) mappés vers les labels canoniques sur 59 fiches
+   (règle Communication → ICT sauf redondance adtech) ; 27 alias ajoutés à
+   `sector_ontology.csv` ; plus aucun label hors ontologie —
+   audit `exports/ontology_cleanup_audit.json`.
+3. **Quasi-doublons** : 52 fusions (suffixes AI/Inc./GmbH/produit : Harvey, Sierra,
+   Cognition, Poolside, Helsing, SoundHound AI, Midjourney, DeepMind (Veo), Microsoft 365,
+   Lenovo(PC), Zendesk AI…), survivant = fiche validée/la plus riche, noms canoniques,
+   liens réaffectés ; 9 faux positifs conservés (Accent/Accenture/Accentize, Botify ≠
+   Botify AI, Cohere ≠ Coherent, Darwin ≠ DarwinAI, Eviden ≠ Evidencio, Square/Square
+   Enix/SQUAREMIND, Translate. ambigu) — audit `exports/neardup_merge_audit.json`.
+
+`integrity_check` ok ; 0 mojibake ; 0 doublon strict ; `sector_domains` régénéré.
+
+**État de la base** : 3 988 entreprises · 629 investisseurs.
+**Sauvegardes** : `database_before_fragment_cleanup_20261204_2245.db`,
+`database_before_neardup_merge_20261204_2249.db`.
+**Commit** : voir historique du 2026-12-04.
+
 ## 2026-12-04 — Toilettage : fusion de 11 paires de doublons (variantes espaces/casse)
 
 **Objet** : base
