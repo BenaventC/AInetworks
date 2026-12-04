@@ -1,0 +1,4313 @@
+{
+ "source": "enterprises_completed_final.csv",
+ "updated": [
+  {
+   "id": 260,
+   "name": "10AI GmbH",
+   "fields": [
+    "company_status"
+   ]
+  },
+  {
+   "id": 4979,
+   "name": "37 Interactive Entertainment",
+   "fields": [
+    "logo_url",
+    "website"
+   ]
+  },
+  {
+   "id": 264,
+   "name": "3dvisionlabs",
+   "fields": [
+    "company_status",
+    "organization_type"
+   ]
+  },
+  {
+   "id": 2893,
+   "name": "7AI",
+   "fields": [
+    "capitalization",
+    "logo_url",
+    "organization_type"
+   ]
+  },
+  {
+   "id": 268,
+   "name": "8SELECT GmbH",
+   "fields": [
+    "organization_type"
+   ]
+  },
+  {
+   "id": 2940,
+   "name": "Aaru",
+   "fields": [
+    "logo_url"
+   ]
+  },
+  {
+   "id": 269,
+   "name": "abaut GmbH",
+   "fields": [
+    "founded_year",
+    "organization_type"
+   ]
+  },
+  {
+   "id": 2196,
+   "name": "Accentize",
+   "fields": [
+    "logo_url",
+    "website"
+   ]
+  },
+  {
+   "id": 2198,
+   "name": "Ace Studio",
+   "fields": [
+    "country",
+    "founded_year",
+    "headquarter_city",
+    "logo_url",
+    "organization_type",
+    "website"
+   ]
+  },
+  {
+   "id": 273,
+   "name": "Acemate",
+   "fields": [
+    "organization_type"
+   ]
+  },
+  {
+   "id": 239,
+   "name": "Acronis",
+   "fields": [
+    "company_status",
+    "organization_type"
+   ]
+  },
+  {
+   "id": 275,
+   "name": "ACS",
+   "fields": [
+    "organization_type"
+   ]
+  },
+  {
+   "id": 2909,
+   "name": "Actively AI",
+   "fields": [
+    "company_status",
+    "logo_url"
+   ]
+  },
+  {
+   "id": 2136,
+   "name": "Ada Support",
+   "fields": [
+    "headquarter_city",
+    "logo_url",
+    "organization_type",
+    "website"
+   ]
+  },
+  {
+   "id": 278,
+   "name": "Admetrics",
+   "fields": [
+    "organization_type"
+   ]
+  },
+  {
+   "id": 2918,
+   "name": "AgentSmyth",
+   "fields": [
+    "logo_url",
+    "organization_type"
+   ]
+  },
+  {
+   "id": 286,
+   "name": "AgriData Innovations",
+   "fields": [
+    "company_status",
+    "organization_type"
+   ]
+  },
+  {
+   "id": 289,
+   "name": "AI Heroes",
+   "fields": [
+    "company_status",
+    "organization_type"
+   ]
+  },
+  {
+   "id": 294,
+   "name": "ai-omatic",
+   "fields": [
+    "founded_year",
+    "headquarter_city",
+    "organization_type"
+   ]
+  },
+  {
+   "id": 102,
+   "name": "AI21 Labs",
+   "fields": [
+    "company_status",
+    "founded_year",
+    "organization_type"
+   ]
+  },
+  {
+   "id": 2062,
+   "name": "AI6 TECHOLOGIES",
+   "fields": [
+    "founded_year",
+    "logo_url",
+    "website"
+   ]
+  },
+  {
+   "id": 186,
+   "name": "AIAI Holdings Corporation",
+   "fields": [
+    "founded_year",
+    "headquarter_city"
+   ]
+  },
+  {
+   "id": 297,
+   "name": "Aiconix",
+   "fields": [
+    "company_status",
+    "organization_type"
+   ]
+  },
+  {
+   "id": 298,
+   "name": "AICURA medical",
+   "fields": [
+    "founded_year",
+    "headquarter_city",
+    "organization_type"
+   ]
+  },
+  {
+   "id": 301,
+   "name": "Aignostics",
+   "fields": [
+    "organization_type"
+   ]
+  },
+  {
+   "id": 304,
+   "name": "Aiina Robotics",
+   "fields": [
+    "organization_type"
+   ]
+  },
+  {
+   "id": 312,
+   "name": "aioneers",
+   "fields": [
+    "company_status",
+    "organization_type"
+   ]
+  },
+  {
+   "id": 315,
+   "name": "AIRAmed GmbH",
+   "fields": [
+    "organization_type"
+   ]
+  },
+  {
+   "id": 2203,
+   "name": "Airbus",
+   "fields": [
+    "country",
+    "founded_year",
+    "headquarter_city",
+    "logo_url",
+    "organization_type",
+    "website"
+   ]
+  },
+  {
+   "id": 198,
+   "name": "Airship AI",
+   "fields": [
+    "company_status",
+    "organization_type"
+   ]
+  },
+  {
+   "id": 3038,
+   "name": "AISpeech",
+   "fields": [
+    "logo_url"
+   ]
+  },
+  {
+   "id": 254,
+   "name": "Aiven",
+   "fields": [
+    "company_status",
+    "organization_type"
+   ]
+  },
+  {
+   "id": 5097,
+   "name": "AIXTRON",
+   "fields": [
+    "logo_url",
+    "website"
+   ]
+  },
+  {
+   "id": 320,
+   "name": "ai|coustics",
+   "fields": [
+    "company_status",
+    "organization_type"
+   ]
+  },
+  {
+   "id": 2016,
+   "name": "Akeneo",
+   "fields": [
+    "founded_year",
+    "headquarter_city",
+    "logo_url",
+    "organization_type",
+    "website"
+   ]
+  },
+  {
+   "id": 5039,
+   "name": "Akili Interactive",
+   "fields": [
+    "logo_url",
+    "website"
+   ]
+  },
+  {
+   "id": 5178,
+   "name": "Akkodis",
+   "fields": [
+    "headquarter_city",
+    "logo_url",
+    "website"
+   ]
+  },
+  {
+   "id": 2054,
+   "name": "Akur8",
+   "fields": [
+    "logo_url",
+    "website"
+   ]
+  },
+  {
+   "id": 2882,
+   "name": "Alation",
+   "fields": [
+    "logo_url",
+    "website"
+   ]
+  },
+  {
+   "id": 325,
+   "name": "Alcemy",
+   "fields": [
+    "organization_type"
+   ]
+  },
+  {
+   "id": 2899,
+   "name": "Alex",
+   "fields": [
+    "company_status",
+    "logo_url"
+   ]
+  },
+  {
+   "id": 328,
+   "name": "AlgoDx",
+   "fields": [
+    "organization_type"
+   ]
+  },
+  {
+   "id": 2129,
+   "name": "Alibaba Cloud",
+   "fields": [
+    "founded_year",
+    "headquarter_city",
+    "logo_url",
+    "organization_type",
+    "sector",
+    "website"
+   ]
+  },
+  {
+   "id": 2205,
+   "name": "Alibaba Group",
+   "fields": [
+    "country",
+    "founded_year",
+    "headquarter_city",
+    "logo_url",
+    "organization_type",
+    "website"
+   ]
+  },
+  {
+   "id": 2973,
+   "name": "Alice et Bob",
+   "fields": [
+    "employees_count",
+    "headquarter_city",
+    "logo_url",
+    "organization_type",
+    "website"
+   ]
+  },
+  {
+   "id": 1655,
+   "name": "Alpha Star",
+   "fields": [
+    "organization_type"
+   ]
+  },
+  {
+   "id": 2915,
+   "name": "Alta",
+   "fields": [
+    "company_status",
+    "logo_url"
+   ]
+  },
+  {
+   "id": 2096,
+   "name": "ALTA ARES",
+   "fields": [
+    "logo_url",
+    "website"
+   ]
+  },
+  {
+   "id": 2208,
+   "name": "Alteryx",
+   "fields": [
+    "logo_url",
+    "website"
+   ]
+  },
+  {
+   "id": 2081,
+   "name": "AMATERA",
+   "fields": [
+    "founded_year",
+    "headquarter_city",
+    "logo_url",
+    "organization_type",
+    "website"
+   ]
+  },
+  {
+   "id": 5176,
+   "name": "Amazon Mechanical Turk",
+   "fields": [
+    "logo_url",
+    "organization_type",
+    "website"
+   ]
+  },
+  {
+   "id": 2210,
+   "name": "Ambarella",
+   "fields": [
+    "logo_url",
+    "website"
+   ]
+  },
+  {
+   "id": 1763,
+   "name": "Ambyint",
+   "fields": [
+    "country",
+    "founded_year",
+    "headquarter_city",
+    "organization_type",
+    "website"
+   ]
+  },
+  {
+   "id": 2942,
+   "name": "AMESA",
+   "fields": [
+    "logo_url",
+    "organization_type"
+   ]
+  },
+  {
+   "id": 345,
+   "name": "AMEXIS",
+   "fields": [
+    "company_status",
+    "organization_type"
+   ]
+  },
+  {
+   "id": 2212,
+   "name": "Amplitude",
+   "fields": [
+    "logo_url",
+    "website"
+   ]
+  },
+  {
+   "id": 346,
+   "name": "anabrid",
+   "fields": [
+    "company_status",
+    "organization_type"
+   ]
+  },
+  {
+   "id": 2213,
+   "name": "Analog Devices",
+   "fields": [
+    "country",
+    "founded_year",
+    "headquarter_city",
+    "logo_url",
+    "organization_type",
+    "sector",
+    "website"
+   ]
+  },
+  {
+   "id": 2891,
+   "name": "Anam",
+   "fields": [
+    "company_status",
+    "logo_url"
+   ]
+  },
+  {
+   "id": 349,
+   "name": "Anita",
+   "fields": [
+    "organization_type"
+   ]
+  },
+  {
+   "id": 2937,
+   "name": "Ankar",
+   "fields": [
+    "company_status",
+    "logo_url"
+   ]
+  },
+  {
+   "id": 2214,
+   "name": "Annalise.ai",
+   "fields": [
+    "country",
+    "founded_year",
+    "headquarter_city",
+    "logo_url",
+    "website"
+   ]
+  },
+  {
+   "id": 350,
+   "name": "ANNEA",
+   "fields": [
+    "company_status",
+    "organization_type"
+   ]
+  },
+  {
+   "id": 2912,
+   "name": "Antithesis",
+   "fields": [
+    "company_status",
+    "logo_url"
+   ]
+  },
+  {
+   "id": 5172,
+   "name": "Apify",
+   "fields": [
+    "logo_url",
+    "website"
+   ]
+  },
+  {
+   "id": 1563,
+   "name": "Apollo",
+   "fields": [
+    "company_status",
+    "organization_type"
+   ]
+  },
+  {
+   "id": 2943,
+   "name": "Applied Compute",
+   "fields": [
+    "company_status",
+    "logo_url"
+   ]
+  },
+  {
+   "id": 124,
+   "name": "Applied Intuition",
+   "fields": [
+    "organization_type"
+   ]
+  },
+  {
+   "id": 2138,
+   "name": "Apptronik",
+   "fields": [
+    "logo_url",
+    "website"
+   ]
+  },
+  {
+   "id": 359,
+   "name": "Aqarios",
+   "fields": [
+    "organization_type"
+   ]
+  },
+  {
+   "id": 360,
+   "name": "Arbio Group",
+   "fields": [
+    "organization_type"
+   ]
+  },
+  {
+   "id": 1628,
+   "name": "Argilla",
+   "fields": [
+    "headquarter_city",
+    "organization_type",
+    "website"
+   ]
+  },
+  {
+   "id": 2221,
+   "name": "Arista Networks",
+   "fields": [
+    "country",
+    "founded_year",
+    "headquarter_city",
+    "logo_url",
+    "organization_type",
+    "sector",
+    "website"
+   ]
+  },
+  {
+   "id": 1802,
+   "name": "Arm",
+   "fields": [
+    "company_status",
+    "country",
+    "founded_year",
+    "headquarter_city",
+    "organization_type",
+    "website"
+   ]
+  },
+  {
+   "id": 2013,
+   "name": "ARMIS.tech",
+   "fields": [
+    "headquarter_city",
+    "logo_url",
+    "website"
+   ]
+  },
+  {
+   "id": 1860,
+   "name": "Arondite",
+   "fields": [
+    "company_status",
+    "funds_raised"
+   ]
+  },
+  {
+   "id": 210,
+   "name": "Arrive AI",
+   "fields": [
+    "company_status",
+    "organization_type"
+   ]
+  },
+  {
+   "id": 5194,
+   "name": "Artefact",
+   "fields": [
+    "founded_year",
+    "headquarter_city",
+    "logo_url",
+    "organization_type",
+    "website"
+   ]
+  },
+  {
+   "id": 367,
+   "name": "Artificial Pixels",
+   "fields": [
+    "company_status",
+    "organization_type"
+   ]
+  },
+  {
+   "id": 371,
+   "name": "ARX Robotics",
+   "fields": [
+    "organization_type"
+   ]
+  },
+  {
+   "id": 2000,
+   "name": "Ask Mona",
+   "fields": [
+    "logo_url",
+    "organization_type",
+    "website"
+   ]
+  },
+  {
+   "id": 374,
+   "name": "Assemblio",
+   "fields": [
+    "company_status",
+    "founded_year",
+    "headquarter_city",
+    "organization_type"
+   ]
+  },
+  {
+   "id": 2194,
+   "name": "AST SpaceMobile",
+   "fields": [
+    "founded_year",
+    "logo_url",
+    "main_investors",
+    "website"
+   ]
+  },
+  {
+   "id": 2223,
+   "name": "Astera Labs",
+   "fields": [
+    "logo_url",
+    "organization_type",
+    "website"
+   ]
+  },
+  {
+   "id": 2226,
+   "name": "Atom Computing",
+   "fields": [
+    "country",
+    "founded_year",
+    "headquarter_city",
+    "logo_url",
+    "organization_type",
+    "website"
+   ]
+  },
+  {
+   "id": 2933,
+   "name": "Atomic Canyon",
+   "fields": [
+    "company_status",
+    "logo_url"
+   ]
+  },
+  {
+   "id": 4999,
+   "name": "AtScale",
+   "fields": [
+    "logo_url",
+    "website"
+   ]
+  },
+  {
+   "id": 383,
+   "name": "Audavis",
+   "fields": [
+    "company_status",
+    "organization_type"
+   ]
+  },
+  {
+   "id": 2017,
+   "name": "AUDION",
+   "fields": [
+    "logo_url",
+    "organization_type",
+    "website"
+   ]
+  },
+  {
+   "id": 2229,
+   "name": "Augmentus",
+   "fields": [
+    "founded_year",
+    "logo_url",
+    "organization_type",
+    "website"
+   ]
+  },
+  {
+   "id": 2894,
+   "name": "Aurascape",
+   "fields": [
+    "company_status",
+    "logo_url"
+   ]
+  },
+  {
+   "id": 385,
+   "name": "Aurio.ai",
+   "fields": [
+    "company_status",
+    "organization_type"
+   ]
+  },
+  {
+   "id": 212,
+   "name": "authID",
+   "fields": [
+    "company_status",
+    "organization_type"
+   ]
+  },
+  {
+   "id": 2230,
+   "name": "AutogenAI",
+   "fields": [
+    "logo_url",
+    "organization_type",
+    "website"
+   ]
+  },
+  {
+   "id": 388,
+   "name": "Automotive Artificial Intelligence AAI GmbH",
+   "fields": [
+    "organization_type"
+   ]
+  },
+  {
+   "id": 1581,
+   "name": "AutoStore",
+   "fields": [
+    "organization_type",
+    "sector"
+   ]
+  },
+  {
+   "id": 209,
+   "name": "Avant Technologies Inc.",
+   "fields": [
+    "organization_type"
+   ]
+  },
+  {
+   "id": 2919,
+   "name": "Avantos",
+   "fields": [
+    "company_status",
+    "logo_url"
+   ]
+  },
+  {
+   "id": 394,
+   "name": "AVES Reality",
+   "fields": [
+    "organization_type"
+   ]
+  },
+  {
+   "id": 398,
+   "name": "AXOVISION",
+   "fields": [
+    "company_status",
+    "organization_type"
+   ]
+  },
+  {
+   "id": 401,
+   "name": "bAhead GmbH",
+   "fields": [
+    "organization_type"
+   ]
+  },
+  {
+   "id": 2120,
+   "name": "Baidu",
+   "fields": [
+    "country",
+    "founded_year",
+    "headquarter_city",
+    "logo_url",
+    "organization_type",
+    "website"
+   ]
+  },
+  {
+   "id": 404,
+   "name": "Banxware",
+   "fields": [
+    "company_status",
+    "organization_type"
+   ]
+  },
+  {
+   "id": 405,
+   "name": "bao AI",
+   "fields": [
+    "headquarter_city",
+    "organization_type"
+   ]
+  },
+  {
+   "id": 125,
+   "name": "Baseten",
+   "fields": [
+    "organization_type"
+   ]
+  },
+  {
+   "id": 2236,
+   "name": "Basler",
+   "fields": [
+    "country",
+    "founded_year",
+    "headquarter_city",
+    "logo_url",
+    "organization_type",
+    "website"
+   ]
+  },
+  {
+   "id": 413,
+   "name": "Beagle Systems",
+   "fields": [
+    "organization_type"
+   ]
+  },
+  {
+   "id": 2237,
+   "name": "Beatoven.ai",
+   "fields": [
+    "logo_url",
+    "organization_type",
+    "website"
+   ]
+  },
+  {
+   "id": 416,
+   "name": "Beebop",
+   "fields": [
+    "employees_count",
+    "organization_type"
+   ]
+  },
+  {
+   "id": 2238,
+   "name": "Besedo",
+   "fields": [
+    "logo_url",
+    "organization_type",
+    "website"
+   ]
+  },
+  {
+   "id": 2239,
+   "name": "Better Stack",
+   "fields": [
+    "country",
+    "headquarter_city",
+    "logo_url",
+    "organization_type",
+    "website"
+   ]
+  },
+  {
+   "id": 2240,
+   "name": "BetterBot",
+   "fields": [
+    "logo_url",
+    "organization_type",
+    "website"
+   ]
+  },
+  {
+   "id": 2241,
+   "name": "BigCommerce",
+   "fields": [
+    "country",
+    "founded_year",
+    "headquarter_city",
+    "logo_url",
+    "organization_type",
+    "website"
+   ]
+  },
+  {
+   "id": 2242,
+   "name": "BigHat Biosciences",
+   "fields": [
+    "logo_url",
+    "organization_type",
+    "website"
+   ]
+  },
+  {
+   "id": 2244,
+   "name": "BioMap",
+   "fields": [
+    "country",
+    "founded_year",
+    "headquarter_city",
+    "logo_url",
+    "organization_type",
+    "website"
+   ]
+  },
+  {
+   "id": 1896,
+   "name": "Biorce",
+   "fields": [
+    "funds_raised"
+   ]
+  },
+  {
+   "id": 2245,
+   "name": "Biosense Webster",
+   "fields": [
+    "country",
+    "founded_year",
+    "headquarter_city",
+    "logo_url",
+    "organization_type",
+    "website"
+   ]
+  },
+  {
+   "id": 2246,
+   "name": "Biren Technology",
+   "fields": [
+    "logo_url",
+    "website"
+   ]
+  },
+  {
+   "id": 3034,
+   "name": "Black Sesame Technologies",
+   "fields": [
+    "logo_url"
+   ]
+  },
+  {
+   "id": 2248,
+   "name": "Blaize",
+   "fields": [
+    "headquarter_city",
+    "logo_url",
+    "website"
+   ]
+  },
+  {
+   "id": 2249,
+   "name": "Blazy AI",
+   "fields": [
+    "country",
+    "organization_type"
+   ]
+  },
+  {
+   "id": 435,
+   "name": "Blickfeld",
+   "fields": [
+    "company_status",
+    "organization_type"
+   ]
+  },
+  {
+   "id": 440,
+   "name": "Blockbax",
+   "fields": [
+    "company_status",
+    "organization_type"
+   ]
+  },
+  {
+   "id": 14,
+   "name": "Bloomberg",
+   "fields": [
+    "organization_type"
+   ]
+  },
+  {
+   "id": 2966,
+   "name": "Blue Water Autonomy",
+   "fields": [
+    "company_status",
+    "logo_url"
+   ]
+  },
+  {
+   "id": 48,
+   "name": "BlueDot",
+   "fields": [
+    "organization_type"
+   ]
+  },
+  {
+   "id": 2901,
+   "name": "Bluefish",
+   "fields": [
+    "company_status",
+    "logo_url"
+   ]
+  },
+  {
+   "id": 5054,
+   "name": "Bluefish AI",
+   "fields": [
+    "logo_url",
+    "organization_type",
+    "website"
+   ]
+  },
+  {
+   "id": 2131,
+   "name": "Boeing",
+   "fields": [
+    "logo_url",
+    "organization_type",
+    "website"
+   ]
+  },
+  {
+   "id": 443,
+   "name": "Bolesian",
+   "fields": [
+    "company_status",
+    "organization_type"
+   ]
+  },
+  {
+   "id": 244,
+   "name": "Boom",
+   "fields": [
+    "organization_type"
+   ]
+  },
+  {
+   "id": 2251,
+   "name": "Booz Allen Hamilton",
+   "fields": [
+    "logo_url",
+    "organization_type",
+    "website"
+   ]
+  },
+  {
+   "id": 2252,
+   "name": "Bosch",
+   "fields": [
+    "country",
+    "founded_year",
+    "headquarter_city",
+    "logo_url",
+    "organization_type",
+    "website"
+   ]
+  },
+  {
+   "id": 457,
+   "name": "Breeze Technologies",
+   "fields": [
+    "founded_year"
+   ]
+  },
+  {
+   "id": 1987,
+   "name": "BRIGHTHEART",
+   "fields": [
+    "founded_year",
+    "headquarter_city",
+    "logo_url",
+    "organization_type",
+    "website"
+   ]
+  },
+  {
+   "id": 462,
+   "name": "Buildingradar",
+   "fields": [
+    "company_status",
+    "organization_type"
+   ]
+  },
+  {
+   "id": 464,
+   "name": "Buynomics",
+   "fields": [
+    "organization_type"
+   ]
+  },
+  {
+   "id": 472,
+   "name": "Cakewalk",
+   "fields": [
+    "organization_type"
+   ]
+  },
+  {
+   "id": 2263,
+   "name": "Canon",
+   "fields": [
+    "country",
+    "founded_year",
+    "headquarter_city",
+    "logo_url",
+    "organization_type",
+    "website"
+   ]
+  },
+  {
+   "id": 1710,
+   "name": "Canva",
+   "fields": [
+    "company_status",
+    "country",
+    "founded_year",
+    "headquarter_city",
+    "organization_type",
+    "website"
+   ]
+  },
+  {
+   "id": 2264,
+   "name": "Cap Gemini",
+   "fields": [
+    "founded_year",
+    "logo_url",
+    "organization_type",
+    "website"
+   ]
+  },
+  {
+   "id": 478,
+   "name": "Captain AI",
+   "fields": [
+    "organization_type"
+   ]
+  },
+  {
+   "id": 479,
+   "name": "Cara Care",
+   "fields": [
+    "organization_type"
+   ]
+  },
+  {
+   "id": 1983,
+   "name": "Cardiologs",
+   "fields": [
+    "headquarter_city",
+    "logo_url",
+    "website"
+   ]
+  },
+  {
+   "id": 2921,
+   "name": "Casap",
+   "fields": [
+    "logo_url",
+    "organization_type"
+   ]
+  },
+  {
+   "id": 2266,
+   "name": "Centaur Labs",
+   "fields": [
+    "logo_url",
+    "website"
+   ]
+  },
+  {
+   "id": 499,
+   "name": "Certivity",
+   "fields": [
+    "organization_type"
+   ]
+  },
+  {
+   "id": 2267,
+   "name": "ChapsVision",
+   "fields": [
+    "country",
+    "founded_year",
+    "headquarter_city",
+    "logo_url",
+    "website"
+   ]
+  },
+  {
+   "id": 56,
+   "name": "Character.ai",
+   "fields": [
+    "founded_year"
+   ]
+  },
+  {
+   "id": 508,
+   "name": "Circunomics",
+   "fields": [
+    "organization_type"
+   ]
+  },
+  {
+   "id": 4900,
+   "name": "Cisco Systems",
+   "fields": [
+    "logo_url",
+    "website"
+   ]
+  },
+  {
+   "id": 510,
+   "name": "Claimbuddy",
+   "fields": [
+    "organization_type"
+   ]
+  },
+  {
+   "id": 128,
+   "name": "Clay",
+   "fields": [
+    "company_status",
+    "organization_type"
+   ]
+  },
+  {
+   "id": 520,
+   "name": "Climatiq",
+   "fields": [
+    "organization_type"
+   ]
+  },
+  {
+   "id": 2879,
+   "name": "Cogito Tech",
+   "fields": [
+    "employees_count",
+    "logo_url",
+    "website"
+   ]
+  },
+  {
+   "id": 2125,
+   "name": "Cognizant",
+   "fields": [
+    "country",
+    "founded_year",
+    "headquarter_city",
+    "logo_url",
+    "organization_type",
+    "website"
+   ]
+  },
+  {
+   "id": 538,
+   "name": "collect.AI",
+   "fields": [
+    "organization_type"
+   ]
+  },
+  {
+   "id": 2888,
+   "name": "Coursera",
+   "fields": [
+    "founded_year",
+    "headquarter_city",
+    "logo_url",
+    "organization_type",
+    "website"
+   ]
+  },
+  {
+   "id": 2109,
+   "name": "Craft AI",
+   "fields": [
+    "headquarter_city",
+    "logo_url",
+    "organization_type",
+    "website"
+   ]
+  },
+  {
+   "id": 559,
+   "name": "Crafthunt",
+   "fields": [
+    "company_status",
+    "organization_type"
+   ]
+  },
+  {
+   "id": 560,
+   "name": "Crateflow i.G.",
+   "fields": [
+    "company_status",
+    "organization_type"
+   ]
+  },
+  {
+   "id": 561,
+   "name": "CreativeAI International GmbH",
+   "fields": [
+    "company_status",
+    "organization_type"
+   ]
+  },
+  {
+   "id": 3781,
+   "name": "Credo Technology Group",
+   "fields": [
+    "logo_url",
+    "website"
+   ]
+  },
+  {
+   "id": 2143,
+   "name": "Cruise",
+   "fields": [
+    "country",
+    "founded_year",
+    "headquarter_city",
+    "logo_url",
+    "organization_type",
+    "website"
+   ]
+  },
+  {
+   "id": 2287,
+   "name": "Crusoe Energy",
+   "fields": [
+    "country",
+    "founded_year",
+    "headquarter_city",
+    "logo_url",
+    "organization_type",
+    "website"
+   ]
+  },
+  {
+   "id": 574,
+   "name": "CYANITE",
+   "fields": [
+    "organization_type"
+   ]
+  },
+  {
+   "id": 581,
+   "name": "Daedalus",
+   "fields": [
+    "founded_year",
+    "headquarter_city",
+    "organization_type"
+   ]
+  },
+  {
+   "id": 1648,
+   "name": "Dassault Systèmes",
+   "fields": [
+    "company_status",
+    "country",
+    "founded_year",
+    "headquarter_city",
+    "organization_type",
+    "website"
+   ]
+  },
+  {
+   "id": 2145,
+   "name": "Datadog",
+   "fields": [
+    "headquarter_city",
+    "logo_url",
+    "website"
+   ]
+  },
+  {
+   "id": 594,
+   "name": "Dcipher Analytics",
+   "fields": [
+    "company_status",
+    "organization_type"
+   ]
+  },
+  {
+   "id": 597,
+   "name": "Deep Forestry AB",
+   "fields": [
+    "company_status",
+    "organization_type"
+   ]
+  },
+  {
+   "id": 600,
+   "name": "Deepc",
+   "fields": [
+    "organization_type"
+   ]
+  },
+  {
+   "id": 2300,
+   "name": "Deepen AI",
+   "fields": [
+    "logo_url",
+    "website"
+   ]
+  },
+  {
+   "id": 3040,
+   "name": "DeepGlint",
+   "fields": [
+    "logo_url"
+   ]
+  },
+  {
+   "id": 2297,
+   "name": "DeepMind",
+   "fields": [
+    "headquarter_city",
+    "logo_url",
+    "website"
+   ]
+  },
+  {
+   "id": 2303,
+   "name": "Delair",
+   "fields": [
+    "logo_url",
+    "website"
+   ]
+  },
+  {
+   "id": 1989,
+   "name": "DIAPPYMED",
+   "fields": [
+    "founded_year",
+    "headquarter_city",
+    "logo_url",
+    "website"
+   ]
+  },
+  {
+   "id": 1603,
+   "name": "Didi Chuxing",
+   "fields": [
+    "organization_type"
+   ]
+  },
+  {
+   "id": 635,
+   "name": "dive solutions GmbH",
+   "fields": [
+    "organization_type"
+   ]
+  },
+  {
+   "id": 2065,
+   "name": "DocAxess",
+   "fields": [
+    "logo_url",
+    "website"
+   ]
+  },
+  {
+   "id": 2063,
+   "name": "Docloop",
+   "fields": [
+    "founded_year",
+    "logo_url",
+    "organization_type",
+    "website"
+   ]
+  },
+  {
+   "id": 637,
+   "name": "Doctos",
+   "fields": [
+    "organization_type"
+   ]
+  },
+  {
+   "id": 2034,
+   "name": "Doctrine",
+   "fields": [
+    "headquarter_city",
+    "logo_url",
+    "organization_type",
+    "website"
+   ]
+  },
+  {
+   "id": 2313,
+   "name": "Doosan Robotics",
+   "fields": [
+    "logo_url",
+    "website"
+   ]
+  },
+  {
+   "id": 2314,
+   "name": "Douyin",
+   "fields": [
+    "country",
+    "founded_year",
+    "headquarter_city",
+    "logo_url",
+    "website"
+   ]
+  },
+  {
+   "id": 2315,
+   "name": "Dow Jones",
+   "fields": [
+    "country",
+    "founded_year",
+    "headquarter_city",
+    "logo_url",
+    "organization_type",
+    "website"
+   ]
+  },
+  {
+   "id": 648,
+   "name": "dstack.ai",
+   "fields": [
+    "company_status",
+    "organization_type"
+   ]
+  },
+  {
+   "id": 658,
+   "name": "EbenBuild",
+   "fields": [
+    "company_status",
+    "organization_type"
+   ]
+  },
+  {
+   "id": 661,
+   "name": "Economic AI",
+   "fields": [
+    "company_status",
+    "organization_type"
+   ]
+  },
+  {
+   "id": 1825,
+   "name": "Ekimetric",
+   "fields": [
+    "company_status",
+    "organization_type"
+   ]
+  },
+  {
+   "id": 2007,
+   "name": "Eloquant",
+   "fields": [
+    "founded_year",
+    "headquarter_city",
+    "logo_url",
+    "organization_type",
+    "website"
+   ]
+  },
+  {
+   "id": 1772,
+   "name": "ESA",
+   "fields": [
+    "company_status",
+    "country",
+    "founded_year",
+    "headquarter_city",
+    "organization_type",
+    "website"
+   ]
+  },
+  {
+   "id": 2101,
+   "name": "Escape Technologies",
+   "fields": [
+    "founded_year",
+    "logo_url",
+    "website"
+   ]
+  },
+  {
+   "id": 1933,
+   "name": "EthonAI",
+   "fields": [
+    "company_status"
+   ]
+  },
+  {
+   "id": 252,
+   "name": "Exotec",
+   "fields": [
+    "company_status",
+    "organization_type"
+   ]
+  },
+  {
+   "id": 2331,
+   "name": "Fabfilter",
+   "fields": [
+    "founded_year",
+    "logo_url",
+    "website"
+   ]
+  },
+  {
+   "id": 2330,
+   "name": "FARS",
+   "fields": [
+    "country",
+    "organization_type"
+   ]
+  },
+  {
+   "id": 721,
+   "name": "FAST AI Movies",
+   "fields": [
+    "company_status",
+    "organization_type"
+   ]
+  },
+  {
+   "id": 2333,
+   "name": "Fastly",
+   "fields": [
+    "country",
+    "founded_year",
+    "headquarter_city",
+    "logo_url",
+    "organization_type",
+    "website"
+   ]
+  },
+  {
+   "id": 722,
+   "name": "FeedbackFruits",
+   "fields": [
+    "organization_type"
+   ]
+  },
+  {
+   "id": 636,
+   "name": "FELLOWPRO AG",
+   "fields": [
+    "founded_year",
+    "organization_type"
+   ]
+  },
+  {
+   "id": 726,
+   "name": "Fideus",
+   "fields": [
+    "company_status",
+    "founded_year",
+    "organization_type",
+    "sector"
+   ]
+  },
+  {
+   "id": 2335,
+   "name": "Field AI",
+   "fields": [
+    "country",
+    "founded_year",
+    "headquarter_city",
+    "logo_url",
+    "organization_type",
+    "website"
+   ]
+  },
+  {
+   "id": 2067,
+   "name": "FieldBox.ai",
+   "fields": [
+    "company_status",
+    "founded_year",
+    "headquarter_city",
+    "logo_url",
+    "organization_type",
+    "website"
+   ]
+  },
+  {
+   "id": 727,
+   "name": "Fieldstream.ai",
+   "fields": [
+    "company_status",
+    "organization_type"
+   ]
+  },
+  {
+   "id": 1711,
+   "name": "Figma",
+   "fields": [
+    "company_status",
+    "country",
+    "founded_year",
+    "headquarter_city",
+    "organization_type",
+    "website"
+   ]
+  },
+  {
+   "id": 728,
+   "name": "Filestar",
+   "fields": [
+    "company_status",
+    "organization_type"
+   ]
+  },
+  {
+   "id": 2336,
+   "name": "Firefly",
+   "fields": [
+    "country",
+    "founded_year",
+    "headquarter_city",
+    "logo_url",
+    "organization_type",
+    "website"
+   ]
+  },
+  {
+   "id": 67,
+   "name": "Fireworks AI",
+   "fields": [
+    "company_status",
+    "headquarter_city",
+    "organization_type",
+    "sector"
+   ]
+  },
+  {
+   "id": 1749,
+   "name": "Firmus",
+   "fields": [
+    "company_status",
+    "country",
+    "founded_year",
+    "headquarter_city",
+    "organization_type",
+    "website"
+   ]
+  },
+  {
+   "id": 1990,
+   "name": "FIVE LIVES",
+   "fields": [
+    "founded_year",
+    "headquarter_city",
+    "logo_url",
+    "organization_type",
+    "website"
+   ]
+  },
+  {
+   "id": 735,
+   "name": "Fizyr",
+   "fields": [
+    "company_status",
+    "organization_type"
+   ]
+  },
+  {
+   "id": 2337,
+   "name": "Flair.ai",
+   "fields": [
+    "country",
+    "founded_year",
+    "headquarter_city",
+    "logo_url",
+    "organization_type",
+    "website"
+   ]
+  },
+  {
+   "id": 736,
+   "name": "Flank",
+   "fields": [
+    "organization_type"
+   ]
+  },
+  {
+   "id": 1842,
+   "name": "FlexAI",
+   "fields": [
+    "company_status",
+    "funds_raised"
+   ]
+  },
+  {
+   "id": 2338,
+   "name": "Flexbone AI",
+   "fields": [
+    "country",
+    "founded_year",
+    "headquarter_city",
+    "logo_url",
+    "organization_type",
+    "website"
+   ]
+  },
+  {
+   "id": 737,
+   "name": "Floryn",
+   "fields": [
+    "company_status",
+    "organization_type"
+   ]
+  },
+  {
+   "id": 745,
+   "name": "FlyPix AI",
+   "fields": [
+    "organization_type"
+   ]
+  },
+  {
+   "id": 1720,
+   "name": "Fotolia",
+   "fields": [
+    "company_status",
+    "headquarter_city",
+    "organization_type",
+    "sector",
+    "website"
+   ]
+  },
+  {
+   "id": 108,
+   "name": "G42",
+   "fields": [
+    "company_status",
+    "organization_type"
+   ]
+  },
+  {
+   "id": 762,
+   "name": "Gaia",
+   "fields": [
+    "company_status",
+    "organization_type"
+   ]
+  },
+  {
+   "id": 136,
+   "name": "Gamma",
+   "fields": [
+    "company_status",
+    "organization_type"
+   ]
+  },
+  {
+   "id": 2347,
+   "name": "Gatik",
+   "fields": [
+    "country",
+    "founded_year",
+    "headquarter_city",
+    "logo_url",
+    "organization_type",
+    "website"
+   ]
+  },
+  {
+   "id": 763,
+   "name": "GaussML",
+   "fields": [
+    "company_status",
+    "organization_type"
+   ]
+  },
+  {
+   "id": 214,
+   "name": "Gaxos.ai",
+   "fields": [
+    "company_status",
+    "organization_type"
+   ]
+  },
+  {
+   "id": 764,
+   "name": "Gemesys",
+   "fields": [
+    "company_status",
+    "organization_type"
+   ]
+  },
+  {
+   "id": 61,
+   "name": "General Counsel AI",
+   "fields": [
+    "organization_type"
+   ]
+  },
+  {
+   "id": 2964,
+   "name": "Generalist AI",
+   "fields": [
+    "company_status",
+    "logo_url"
+   ]
+  },
+  {
+   "id": 1991,
+   "name": "GENERARE",
+   "fields": [
+    "logo_url",
+    "organization_type",
+    "website"
+   ]
+  },
+  {
+   "id": 2348,
+   "name": "Generate Biomedicines",
+   "fields": [
+    "country",
+    "founded_year",
+    "headquarter_city",
+    "logo_url",
+    "organization_type",
+    "website"
+   ]
+  },
+  {
+   "id": 765,
+   "name": "Generative Ai",
+   "fields": [
+    "company_status",
+    "organization_type"
+   ]
+  },
+  {
+   "id": 766,
+   "name": "Genesis Cloud",
+   "fields": [
+    "company_status",
+    "organization_type"
+   ]
+  },
+  {
+   "id": 767,
+   "name": "Genevention",
+   "fields": [
+    "company_status",
+    "organization_type"
+   ]
+  },
+  {
+   "id": 3790,
+   "name": "Genius",
+   "fields": [
+    "company_status",
+    "headquarter_city",
+    "logo_url",
+    "organization_type",
+    "sector",
+    "website"
+   ]
+  },
+  {
+   "id": 2979,
+   "name": "Genki Robotics",
+   "fields": [
+    "founded_year",
+    "headquarter_city",
+    "logo_url",
+    "organization_type",
+    "website"
+   ]
+  },
+  {
+   "id": 768,
+   "name": "Genow GmbH",
+   "fields": [
+    "company_status",
+    "organization_type"
+   ]
+  },
+  {
+   "id": 769,
+   "name": "Geo Engine GmbH",
+   "fields": [
+    "organization_type"
+   ]
+  },
+  {
+   "id": 770,
+   "name": "Geoinsight.ai",
+   "fields": [
+    "company_status",
+    "organization_type"
+   ]
+  },
+  {
+   "id": 2957,
+   "name": "Geordie AI",
+   "fields": [
+    "logo_url",
+    "organization_type"
+   ]
+  },
+  {
+   "id": 771,
+   "name": "Geospin",
+   "fields": [
+    "company_status",
+    "organization_type"
+   ]
+  },
+  {
+   "id": 2009,
+   "name": "Geotrend",
+   "fields": [
+    "company_status",
+    "founded_year",
+    "headquarter_city",
+    "logo_url",
+    "organization_type",
+    "website"
+   ]
+  },
+  {
+   "id": 772,
+   "name": "German Autolabs",
+   "fields": [
+    "company_status",
+    "organization_type"
+   ]
+  },
+  {
+   "id": 1951,
+   "name": "Gero",
+   "fields": [
+    "company_status"
+   ]
+  },
+  {
+   "id": 773,
+   "name": "Geronimo.AI",
+   "fields": [
+    "company_status",
+    "organization_type"
+   ]
+  },
+  {
+   "id": 774,
+   "name": "Gestalt Robotics",
+   "fields": [
+    "organization_type"
+   ]
+  },
+  {
+   "id": 775,
+   "name": "Get Ikigai",
+   "fields": [
+    "company_status",
+    "organization_type",
+    "sector"
+   ]
+  },
+  {
+   "id": 777,
+   "name": "Gimic AB",
+   "fields": [
+    "company_status",
+    "organization_type"
+   ]
+  },
+  {
+   "id": 2098,
+   "name": "GITGUARDIAN",
+   "fields": [
+    "company_status",
+    "founded_year",
+    "headquarter_city",
+    "logo_url",
+    "organization_type",
+    "website"
+   ]
+  },
+  {
+   "id": 2150,
+   "name": "Gitlab",
+   "fields": [
+    "country",
+    "founded_year",
+    "headquarter_city",
+    "logo_url",
+    "organization_type",
+    "website"
+   ]
+  },
+  {
+   "id": 778,
+   "name": "Gitpod",
+   "fields": [
+    "company_status",
+    "organization_type"
+   ]
+  },
+  {
+   "id": 2350,
+   "name": "Glassbox",
+   "fields": [
+    "country",
+    "founded_year",
+    "headquarter_city",
+    "logo_url",
+    "organization_type",
+    "website"
+   ]
+  },
+  {
+   "id": 780,
+   "name": "GlassFlow GmbH",
+   "fields": [
+    "company_status",
+    "organization_type"
+   ]
+  },
+  {
+   "id": 138,
+   "name": "Glean",
+   "fields": [
+    "headquarter_city",
+    "organization_type",
+    "sector"
+   ]
+  },
+  {
+   "id": 2351,
+   "name": "Global Sources",
+   "fields": [
+    "country",
+    "founded_year",
+    "headquarter_city",
+    "logo_url",
+    "organization_type",
+    "website"
+   ]
+  },
+  {
+   "id": 782,
+   "name": "go AVA GmbH",
+   "fields": [
+    "company_status",
+    "organization_type",
+    "sector"
+   ]
+  },
+  {
+   "id": 783,
+   "name": "Goava Sales Intelligence AB",
+   "fields": [
+    "company_status",
+    "organization_type"
+   ]
+  },
+  {
+   "id": 2085,
+   "name": "GOCANOPY",
+   "fields": [
+    "company_status",
+    "founded_year",
+    "headquarter_city",
+    "logo_url",
+    "organization_type",
+    "website"
+   ]
+  },
+  {
+   "id": 2352,
+   "name": "GoJob",
+   "fields": [
+    "country",
+    "founded_year",
+    "headquarter_city",
+    "logo_url",
+    "organization_type",
+    "website"
+   ]
+  },
+  {
+   "id": 2002,
+   "name": "Golem Ai",
+   "fields": [
+    "company_status",
+    "founded_year",
+    "headquarter_city",
+    "logo_url",
+    "organization_type",
+    "website"
+   ]
+  },
+  {
+   "id": 784,
+   "name": "GoodBytz",
+   "fields": [
+    "company_status",
+    "organization_type"
+   ]
+  },
+  {
+   "id": 1554,
+   "name": "Google Cloud",
+   "fields": [
+    "company_status",
+    "organization_type"
+   ]
+  },
+  {
+   "id": 22,
+   "name": "Google DeepMind",
+   "fields": [
+    "company_status",
+    "organization_type"
+   ]
+  },
+  {
+   "id": 785,
+   "name": "Gordian",
+   "fields": [
+    "company_status",
+    "organization_type"
+   ]
+  },
+  {
+   "id": 2353,
+   "name": "GoTranscript",
+   "fields": [
+    "country",
+    "founded_year",
+    "headquarter_city",
+    "logo_url",
+    "organization_type",
+    "website"
+   ]
+  },
+  {
+   "id": 2356,
+   "name": "Goyo AI",
+   "fields": [
+    "country",
+    "founded_year",
+    "headquarter_city",
+    "logo_url",
+    "organization_type",
+    "website"
+   ]
+  },
+  {
+   "id": 1952,
+   "name": "Graas",
+   "fields": [
+    "company_status"
+   ]
+  },
+  {
+   "id": 1576,
+   "name": "Grab",
+   "fields": [
+    "company_status",
+    "organization_type"
+   ]
+  },
+  {
+   "id": 116,
+   "name": "Gradient Labs",
+   "fields": [
+    "company_status",
+    "organization_type"
+   ]
+  },
+  {
+   "id": 1629,
+   "name": "Gradio",
+   "fields": [
+    "company_status",
+    "headquarter_city",
+    "organization_type",
+    "sector",
+    "website"
+   ]
+  },
+  {
+   "id": 786,
+   "name": "Gradyent",
+   "fields": [
+    "company_status",
+    "organization_type"
+   ]
+  },
+  {
+   "id": 2667,
+   "name": "grandes CRO",
+   "fields": [
+    "country",
+    "organization_type"
+   ]
+  },
+  {
+   "id": 1838,
+   "name": "Granola",
+   "fields": [
+    "company_status",
+    "funds_raised"
+   ]
+  },
+  {
+   "id": 1755,
+   "name": "Grantify",
+   "fields": [
+    "company_status",
+    "country",
+    "founded_year",
+    "headquarter_city",
+    "organization_type",
+    "website"
+   ]
+  },
+  {
+   "id": 787,
+   "name": "Graswald.ai",
+   "fields": [
+    "company_status",
+    "organization_type"
+   ]
+  },
+  {
+   "id": 2969,
+   "name": "Gravis Robotics",
+   "fields": [
+    "company_status",
+    "logo_url"
+   ]
+  },
+  {
+   "id": 788,
+   "name": "Green AI Cloud",
+   "fields": [
+    "company_status",
+    "organization_type",
+    "sector"
+   ]
+  },
+  {
+   "id": 789,
+   "name": "Green Convenience GmbH",
+   "fields": [
+    "company_status",
+    "organization_type"
+   ]
+  },
+  {
+   "id": 790,
+   "name": "Green Fusion",
+   "fields": [
+    "company_status",
+    "organization_type"
+   ]
+  },
+  {
+   "id": 791,
+   "name": "GreenMetrica AB",
+   "fields": [
+    "company_status",
+    "organization_type"
+   ]
+  },
+  {
+   "id": 2668,
+   "name": "gridX",
+   "fields": [
+    "country",
+    "founded_year",
+    "headquarter_city",
+    "logo_url",
+    "organization_type",
+    "website"
+   ]
+  },
+  {
+   "id": 2357,
+   "name": "Grin",
+   "fields": [
+    "country",
+    "founded_year",
+    "headquarter_city",
+    "logo_url",
+    "organization_type",
+    "website"
+   ]
+  },
+  {
+   "id": 792,
+   "name": "Guard Technology",
+   "fields": [
+    "headquarter_city",
+    "organization_type"
+   ]
+  },
+  {
+   "id": 1585,
+   "name": "Guardant Health",
+   "fields": [
+    "organization_type"
+   ]
+  },
+  {
+   "id": 2359,
+   "name": "Guidewire",
+   "fields": [
+    "country",
+    "founded_year",
+    "headquarter_city",
+    "logo_url",
+    "organization_type",
+    "website"
+   ]
+  },
+  {
+   "id": 2360,
+   "name": "Guru",
+   "fields": [
+    "country",
+    "founded_year",
+    "headquarter_city",
+    "logo_url",
+    "organization_type",
+    "sector",
+    "website"
+   ]
+  },
+  {
+   "id": 1566,
+   "name": "Gushwork",
+   "fields": [
+    "company_status",
+    "organization_type"
+   ]
+  },
+  {
+   "id": 794,
+   "name": "Gyre AI",
+   "fields": [
+    "company_status",
+    "organization_type"
+   ]
+  },
+  {
+   "id": 2361,
+   "name": "H2O.AI",
+   "fields": [
+    "logo_url",
+    "organization_type",
+    "website"
+   ]
+  },
+  {
+   "id": 795,
+   "name": "HadbiFY AB",
+   "fields": [
+    "organization_type"
+   ]
+  },
+  {
+   "id": 2039,
+   "name": "HAIKU",
+   "fields": [
+    "founded_year",
+    "headquarter_city",
+    "logo_url",
+    "organization_type",
+    "website"
+   ]
+  },
+  {
+   "id": 2364,
+   "name": "Hailo",
+   "fields": [
+    "logo_url",
+    "website"
+   ]
+  },
+  {
+   "id": 104,
+   "name": "Hailo Technologies",
+   "fields": [
+    "company_status",
+    "organization_type"
+   ]
+  },
+  {
+   "id": 3247,
+   "name": "Hailuo AI",
+   "fields": [
+    "company_status",
+    "headquarter_city",
+    "logo_url",
+    "organization_type",
+    "sector",
+    "website"
+   ]
+  },
+  {
+   "id": 1992,
+   "name": "HAIRDEX",
+   "fields": [
+    "founded_year",
+    "headquarter_city",
+    "logo_url",
+    "organization_type",
+    "website"
+   ]
+  },
+  {
+   "id": 796,
+   "name": "handly",
+   "fields": [
+    "company_status",
+    "founded_year",
+    "headquarter_city",
+    "organization_type",
+    "sector"
+   ]
+  },
+  {
+   "id": 2365,
+   "name": "Happiest Minds Technologies",
+   "fields": [
+    "country",
+    "founded_year",
+    "headquarter_city",
+    "logo_url",
+    "organization_type",
+    "website"
+   ]
+  },
+  {
+   "id": 2366,
+   "name": "Happy Scribe",
+   "fields": [
+    "country",
+    "founded_year",
+    "headquarter_city",
+    "logo_url",
+    "organization_type",
+    "website"
+   ]
+  },
+  {
+   "id": 5242,
+   "name": "HarfangLab",
+   "fields": [
+    "headquarter_city",
+    "logo_url",
+    "website"
+   ]
+  },
+  {
+   "id": 1898,
+   "name": "Harmonic Security",
+   "fields": [
+    "company_status",
+    "funds_raised"
+   ]
+  },
+  {
+   "id": 2878,
+   "name": "Harrison.ai",
+   "fields": [
+    "country",
+    "headquarter_city",
+    "logo_url",
+    "organization_type",
+    "website"
+   ]
+  },
+  {
+   "id": 797,
+   "name": "Harvest AI",
+   "fields": [
+    "organization_type"
+   ]
+  },
+  {
+   "id": 798,
+   "name": "HASE & IGEL",
+   "fields": [
+    "company_status",
+    "organization_type"
+   ]
+  },
+  {
+   "id": 799,
+   "name": "Hasty",
+   "fields": [
+    "company_status",
+    "organization_type"
+   ]
+  },
+  {
+   "id": 800,
+   "name": "Hawkai",
+   "fields": [
+    "organization_type"
+   ]
+  },
+  {
+   "id": 801,
+   "name": "HCP Sense GmbH",
+   "fields": [
+    "company_status",
+    "organization_type"
+   ]
+  },
+  {
+   "id": 802,
+   "name": "Healplay",
+   "fields": [
+    "company_status",
+    "organization_type"
+   ]
+  },
+  {
+   "id": 803,
+   "name": "Healthplus.ai",
+   "fields": [
+    "company_status",
+    "founded_year",
+    "headquarter_city",
+    "organization_type",
+    "sector"
+   ]
+  },
+  {
+   "id": 193,
+   "name": "Healwell AI",
+   "fields": [
+    "company_status",
+    "organization_type"
+   ]
+  },
+  {
+   "id": 804,
+   "name": "Heartspace AI",
+   "fields": [
+    "company_status",
+    "organization_type"
+   ]
+  },
+  {
+   "id": 71,
+   "name": "Hebbia",
+   "fields": [
+    "company_status",
+    "organization_type"
+   ]
+  },
+  {
+   "id": 1930,
+   "name": "Hedera Dx",
+   "fields": [
+    "company_status"
+   ]
+  },
+  {
+   "id": 805,
+   "name": "Heidelberg Epignostix GmbH",
+   "fields": [
+    "organization_type"
+   ]
+  },
+  {
+   "id": 806,
+   "name": "heliopas.ai",
+   "fields": [
+    "company_status",
+    "organization_type"
+   ]
+  },
+  {
+   "id": 811,
+   "name": "HexaFarms",
+   "fields": [
+    "organization_type"
+   ]
+  },
+  {
+   "id": 812,
+   "name": "Heyjobs",
+   "fields": [
+    "headquarter_city",
+    "organization_type"
+   ]
+  },
+  {
+   "id": 818,
+   "name": "HQS Quantum Simulations",
+   "fields": [
+    "organization_type"
+   ]
+  },
+  {
+   "id": 820,
+   "name": "HughGrants",
+   "fields": [
+    "company_status",
+    "organization_type"
+   ]
+  },
+  {
+   "id": 2880,
+   "name": "Human signal",
+   "fields": [
+    "logo_url",
+    "website"
+   ]
+  },
+  {
+   "id": 821,
+   "name": "Hyde",
+   "fields": [
+    "company_status",
+    "organization_type"
+   ]
+  },
+  {
+   "id": 823,
+   "name": "Hypatos",
+   "fields": [
+    "company_status",
+    "organization_type"
+   ]
+  },
+  {
+   "id": 829,
+   "name": "Ikigai",
+   "fields": [
+    "company_status",
+    "organization_type"
+   ]
+  },
+  {
+   "id": 1985,
+   "name": "Implicity",
+   "fields": [
+    "founded_year",
+    "headquarter_city",
+    "logo_url",
+    "organization_type",
+    "website"
+   ]
+  },
+  {
+   "id": 2890,
+   "name": "InOrbit.AI",
+   "fields": [
+    "country",
+    "founded_year",
+    "headquarter_city",
+    "logo_url",
+    "organization_type",
+    "website"
+   ]
+  },
+  {
+   "id": 2154,
+   "name": "Insilico Medicine",
+   "fields": [
+    "country",
+    "founded_year",
+    "headquarter_city",
+    "logo_url",
+    "organization_type",
+    "website"
+   ]
+  },
+  {
+   "id": 3039,
+   "name": "Intellifusion",
+   "fields": [
+    "logo_url"
+   ]
+  },
+  {
+   "id": 2382,
+   "name": "IQM",
+   "fields": [
+    "founded_year",
+    "logo_url",
+    "website"
+   ]
+  },
+  {
+   "id": 1926,
+   "name": "IQM Quantum Computers",
+   "fields": [
+    "organization_type"
+   ]
+  },
+  {
+   "id": 2403,
+   "name": "Jasper",
+   "fields": [
+    "country",
+    "headquarter_city",
+    "logo_url",
+    "organization_type",
+    "website"
+   ]
+  },
+  {
+   "id": 2401,
+   "name": "JD Worldwide",
+   "fields": [
+    "country",
+    "founded_year",
+    "headquarter_city",
+    "logo_url",
+    "website"
+   ]
+  },
+  {
+   "id": 2402,
+   "name": "JD.com",
+   "fields": [
+    "headquarter_city",
+    "logo_url",
+    "organization_type",
+    "website"
+   ]
+  },
+  {
+   "id": 2036,
+   "name": "Jimini",
+   "fields": [
+    "logo_url",
+    "organization_type",
+    "website"
+   ]
+  },
+  {
+   "id": 99,
+   "name": "Jio Haptik",
+   "fields": [
+    "organization_type"
+   ]
+  },
+  {
+   "id": 227,
+   "name": "Job&Talent",
+   "fields": [
+    "organization_type"
+   ]
+  },
+  {
+   "id": 1821,
+   "name": "JPMorgan Chase & Co.",
+   "fields": [
+    "company_status",
+    "headquarter_city",
+    "organization_type",
+    "sector",
+    "website"
+   ]
+  },
+  {
+   "id": 2033,
+   "name": "Jus Mundi",
+   "fields": [
+    "company_status",
+    "founded_year",
+    "headquarter_city",
+    "logo_url",
+    "organization_type",
+    "website"
+   ]
+  },
+  {
+   "id": 1625,
+   "name": "Kaggle",
+   "fields": [
+    "company_status",
+    "country",
+    "founded_year",
+    "headquarter_city",
+    "organization_type",
+    "website"
+   ]
+  },
+  {
+   "id": 2889,
+   "name": "Kahoot!",
+   "fields": [
+    "country",
+    "founded_year",
+    "headquarter_city",
+    "logo_url",
+    "website"
+   ]
+  },
+  {
+   "id": 875,
+   "name": "kaleidemoskop",
+   "fields": [
+    "organization_type"
+   ]
+  },
+  {
+   "id": 1751,
+   "name": "Kandou",
+   "fields": [
+    "website"
+   ]
+  },
+  {
+   "id": 885,
+   "name": "KIMO",
+   "fields": [
+    "founded_year",
+    "organization_type"
+   ]
+  },
+  {
+   "id": 2886,
+   "name": "Kindroid",
+   "fields": [
+    "logo_url",
+    "organization_type",
+    "website"
+   ]
+  },
+  {
+   "id": 2959,
+   "name": "Knostic",
+   "fields": [
+    "company_status",
+    "logo_url"
+   ]
+  },
+  {
+   "id": 2869,
+   "name": "Krutrim AI",
+   "fields": [
+    "logo_url"
+   ]
+  },
+  {
+   "id": 1960,
+   "name": "Kyutai",
+   "fields": [
+    "logo_url",
+    "main_investors",
+    "website"
+   ]
+  },
+  {
+   "id": 1677,
+   "name": "Labelbox",
+   "fields": [
+    "website"
+   ]
+  },
+  {
+   "id": 920,
+   "name": "Lalaland",
+   "fields": [
+    "company_status",
+    "organization_type"
+   ]
+  },
+  {
+   "id": 2941,
+   "name": "LanceDB",
+   "fields": [
+    "company_status",
+    "logo_url"
+   ]
+  },
+  {
+   "id": 2426,
+   "name": "Landing AI",
+   "fields": [
+    "country",
+    "founded_year",
+    "headquarter_city",
+    "logo_url",
+    "organization_type",
+    "website"
+   ]
+  },
+  {
+   "id": 2427,
+   "name": "LangChain",
+   "fields": [
+    "country",
+    "founded_year",
+    "headquarter_city",
+    "logo_url",
+    "organization_type",
+    "website"
+   ]
+  },
+  {
+   "id": 2929,
+   "name": "Layer Health",
+   "fields": [
+    "company_status",
+    "logo_url"
+   ]
+  },
+  {
+   "id": 2874,
+   "name": "LayerX",
+   "fields": [
+    "logo_url"
+   ]
+  },
+  {
+   "id": 930,
+   "name": "LegalAI",
+   "fields": [
+    "company_status",
+    "organization_type"
+   ]
+  },
+  {
+   "id": 931,
+   "name": "LegalMind AI",
+   "fields": [
+    "company_status",
+    "organization_type"
+   ]
+  },
+  {
+   "id": 1687,
+   "name": "Lenovo",
+   "fields": [
+    "company_status",
+    "country",
+    "description",
+    "founded_year",
+    "headquarter_city",
+    "organization_type",
+    "sector",
+    "website"
+   ]
+  },
+  {
+   "id": 936,
+   "name": "Lex AI",
+   "fields": [
+    "company_status",
+    "organization_type"
+   ]
+  },
+  {
+   "id": 2032,
+   "name": "Lexbase",
+   "fields": [
+    "company_status",
+    "founded_year",
+    "headquarter_city",
+    "logo_url",
+    "organization_type",
+    "website"
+   ]
+  },
+  {
+   "id": 2157,
+   "name": "LexisNexis",
+   "fields": [
+    "headquarter_city",
+    "logo_url",
+    "organization_type",
+    "website"
+   ]
+  },
+  {
+   "id": 1650,
+   "name": "LG",
+   "fields": [
+    "company_status",
+    "country",
+    "founded_year",
+    "headquarter_city",
+    "organization_type",
+    "website"
+   ]
+  },
+  {
+   "id": 2419,
+   "name": "LG lectronics",
+   "fields": [
+    "country",
+    "founded_year",
+    "headquarter_city",
+    "logo_url",
+    "organization_type",
+    "website"
+   ]
+  },
+  {
+   "id": 39,
+   "name": "Linagora",
+   "fields": [
+    "organization_type"
+   ]
+  },
+  {
+   "id": 2014,
+   "name": "Linkfluence",
+   "fields": [
+    "logo_url",
+    "website"
+   ]
+  },
+  {
+   "id": 2112,
+   "name": "LINKUP",
+   "fields": [
+    "headquarter_city",
+    "logo_url",
+    "organization_type",
+    "website"
+   ]
+  },
+  {
+   "id": 4804,
+   "name": "Luminar",
+   "fields": [
+    "company_status",
+    "headquarter_city",
+    "logo_url",
+    "organization_type",
+    "sector",
+    "website"
+   ]
+  },
+  {
+   "id": 963,
+   "name": "Luo Automation",
+   "fields": [
+    "company_status",
+    "organization_type"
+   ]
+  },
+  {
+   "id": 1723,
+   "name": "Magento",
+   "fields": [
+    "company_status",
+    "headquarter_city",
+    "organization_type",
+    "sector",
+    "website"
+   ]
+  },
+  {
+   "id": 969,
+   "name": "Maigon AB",
+   "fields": [
+    "organization_type"
+   ]
+  },
+  {
+   "id": 970,
+   "name": "Mainblades",
+   "fields": [
+    "company_status",
+    "organization_type"
+   ]
+  },
+  {
+   "id": 49,
+   "name": "Maluuba",
+   "fields": [
+    "company_status",
+    "organization_type"
+   ]
+  },
+  {
+   "id": 980,
+   "name": "Maple Aviation",
+   "fields": [
+    "company_status",
+    "organization_type"
+   ]
+  },
+  {
+   "id": 40,
+   "name": "Meero",
+   "fields": [
+    "company_status",
+    "organization_type"
+   ]
+  },
+  {
+   "id": 3028,
+   "name": "Megvii",
+   "fields": [
+    "logo_url"
+   ]
+  },
+  {
+   "id": 2461,
+   "name": "Microsoft(Nuance/DAX Epic) & Oracle",
+   "fields": [
+    "country",
+    "founded_year",
+    "headquarter_city",
+    "logo_url",
+    "organization_type",
+    "website"
+   ]
+  },
+  {
+   "id": 143,
+   "name": "Midjourney",
+   "fields": [
+    "company_status",
+    "organization_type"
+   ]
+  },
+  {
+   "id": 2463,
+   "name": "Midjourney / Magnific AI",
+   "fields": [
+    "country",
+    "founded_year",
+    "headquarter_city",
+    "logo_url",
+    "organization_type",
+    "website"
+   ]
+  },
+  {
+   "id": 2465,
+   "name": "MindChip",
+   "fields": [
+    "headquarter_city",
+    "logo_url",
+    "organization_type",
+    "website"
+   ]
+  },
+  {
+   "id": 1010,
+   "name": "Mindpeak",
+   "fields": [
+    "organization_type"
+   ]
+  },
+  {
+   "id": 1031,
+   "name": "Motor Ai",
+   "fields": [
+    "organization_type"
+   ]
+  },
+  {
+   "id": 2471,
+   "name": "Mureka",
+   "fields": [
+    "community_size",
+    "community_unit",
+    "logo_url",
+    "organization_type",
+    "website"
+   ]
+  },
+  {
+   "id": 1809,
+   "name": "Musixmatch",
+   "fields": [
+    "community_size",
+    "community_unit",
+    "website"
+   ]
+  },
+  {
+   "id": 2089,
+   "name": "NABOO",
+   "fields": [
+    "headquarter_city",
+    "logo_url",
+    "organization_type",
+    "website"
+   ]
+  },
+  {
+   "id": 2161,
+   "name": "Nebius Group",
+   "fields": [
+    "logo_url",
+    "organization_type",
+    "strategic_partnerships",
+    "website"
+   ]
+  },
+  {
+   "id": 2477,
+   "name": "Nikon",
+   "fields": [
+    "country",
+    "founded_year",
+    "headquarter_city",
+    "logo_url",
+    "organization_type",
+    "website"
+   ]
+  },
+  {
+   "id": 2480,
+   "name": "Nokia",
+   "fields": [
+    "country",
+    "founded_year",
+    "headquarter_city",
+    "logo_url",
+    "organization_type",
+    "sector",
+    "website"
+   ]
+  },
+  {
+   "id": 2481,
+   "name": "Northrop Grumman",
+   "fields": [
+    "logo_url",
+    "organization_type",
+    "website"
+   ]
+  },
+  {
+   "id": 144,
+   "name": "Notion",
+   "fields": [
+    "company_status",
+    "organization_type"
+   ]
+  },
+  {
+   "id": 2484,
+   "name": "Nuance Communications",
+   "fields": [
+    "country",
+    "founded_year",
+    "headquarter_city",
+    "logo_url",
+    "organization_type",
+    "website"
+   ]
+  },
+  {
+   "id": 185,
+   "name": "ODDITY Tech",
+   "fields": [
+    "founded_year",
+    "organization_type"
+   ]
+  },
+  {
+   "id": 1849,
+   "name": "Omnea",
+   "fields": [
+    "company_status",
+    "funds_raised"
+   ]
+  },
+  {
+   "id": 1111,
+   "name": "OMNIPEAK GmbH",
+   "fields": [
+    "company_status",
+    "organization_type"
+   ]
+  },
+  {
+   "id": 1974,
+   "name": "OMNISCIENT",
+   "fields": [
+    "company_status",
+    "founded_year",
+    "headquarter_city",
+    "logo_url",
+    "organization_type",
+    "website"
+   ]
+  },
+  {
+   "id": 1724,
+   "name": "Omniture",
+   "fields": [
+    "company_status",
+    "country",
+    "founded_year",
+    "headquarter_city",
+    "organization_type",
+    "website"
+   ]
+  },
+  {
+   "id": 1112,
+   "name": "Omnius",
+   "fields": [
+    "company_status",
+    "organization_type"
+   ]
+  },
+  {
+   "id": 2490,
+   "name": "OmniVision Technologies",
+   "fields": [
+    "country",
+    "founded_year",
+    "headquarter_city",
+    "logo_url",
+    "organization_type",
+    "website"
+   ]
+  },
+  {
+   "id": 2501,
+   "name": "Oppo",
+   "fields": [
+    "country",
+    "founded_year",
+    "headquarter_city",
+    "logo_url",
+    "organization_type",
+    "website"
+   ]
+  },
+  {
+   "id": 1121,
+   "name": "Optocycle",
+   "fields": [
+    "company_status",
+    "organization_type"
+   ]
+  },
+  {
+   "id": 216,
+   "name": "Orangekloud Technology",
+   "fields": [
+    "company_status",
+    "organization_type"
+   ]
+  },
+  {
+   "id": 1892,
+   "name": "Orasio",
+   "fields": [
+    "company_status",
+    "funds_raised"
+   ]
+  },
+  {
+   "id": 2876,
+   "name": "Osapiens",
+   "fields": [
+    "founded_year",
+    "headquarter_city",
+    "logo_url",
+    "organization_type",
+    "sector",
+    "website"
+   ]
+  },
+  {
+   "id": 2487,
+   "name": "OVHcloud",
+   "fields": [
+    "country",
+    "founded_year",
+    "headquarter_city",
+    "logo_url",
+    "organization_type",
+    "website"
+   ]
+  },
+  {
+   "id": 1995,
+   "name": "PARALLEL",
+   "fields": [
+    "founded_year",
+    "headquarter_city",
+    "logo_url",
+    "organization_type",
+    "website"
+   ]
+  },
+  {
+   "id": 1155,
+   "name": "Parlametric AB",
+   "fields": [
+    "company_status",
+    "organization_type"
+   ]
+  },
+  {
+   "id": 245,
+   "name": "Parloa",
+   "fields": [
+    "company_status",
+    "organization_type"
+   ]
+  },
+  {
+   "id": 1159,
+   "name": "PATS",
+   "fields": [
+    "company_status",
+    "founded_year",
+    "headquarter_city",
+    "organization_type",
+    "sector"
+   ]
+  },
+  {
+   "id": 1171,
+   "name": "PharmAI",
+   "fields": [
+    "company_status",
+    "organization_type"
+   ]
+  },
+  {
+   "id": 1172,
+   "name": "Pheiron",
+   "fields": [
+    "founded_year",
+    "headquarter_city",
+    "organization_type"
+   ]
+  },
+  {
+   "id": 250,
+   "name": "PhysicsX",
+   "fields": [
+    "company_status"
+   ]
+  },
+  {
+   "id": 2866,
+   "name": "Pinecone",
+   "fields": [
+    "logo_url",
+    "website"
+   ]
+  },
+  {
+   "id": 1561,
+   "name": "Powerplay",
+   "fields": [
+    "organization_type"
+   ]
+  },
+  {
+   "id": 2872,
+   "name": "Preferred Networks",
+   "fields": [
+    "logo_url"
+   ]
+  },
+  {
+   "id": 1981,
+   "name": "Primaa",
+   "fields": [
+    "founded_year",
+    "headquarter_city",
+    "logo_url",
+    "organization_type",
+    "website"
+   ]
+  },
+  {
+   "id": 1202,
+   "name": "Prognostix AB",
+   "fields": [
+    "company_status",
+    "organization_type"
+   ]
+  },
+  {
+   "id": 1213,
+   "name": "Q.ANT",
+   "fields": [
+    "organization_type"
+   ]
+  },
+  {
+   "id": 2936,
+   "name": "Qbiq",
+   "fields": [
+    "company_status",
+    "logo_url"
+   ]
+  },
+  {
+   "id": 2529,
+   "name": "QC Ware",
+   "fields": [
+    "country",
+    "founded_year",
+    "headquarter_city",
+    "logo_url",
+    "organization_type",
+    "website"
+   ]
+  },
+  {
+   "id": 1214,
+   "name": "Qdrant",
+   "fields": [
+    "organization_type"
+   ]
+  },
+  {
+   "id": 2099,
+   "name": "QEVLAR AI",
+   "fields": [
+    "logo_url",
+    "organization_type",
+    "website"
+   ]
+  },
+  {
+   "id": 5269,
+   "name": "QMill",
+   "fields": [
+    "logo_url",
+    "website"
+   ]
+  },
+  {
+   "id": 1218,
+   "name": "Qruise",
+   "fields": [
+    "organization_type"
+   ]
+  },
+  {
+   "id": 2972,
+   "name": "Quandela",
+   "fields": [
+    "headquarter_city",
+    "logo_url",
+    "sector",
+    "website"
+   ]
+  },
+  {
+   "id": 1222,
+   "name": "Quantagonia",
+   "fields": [
+    "organization_type"
+   ]
+  },
+  {
+   "id": 119,
+   "name": "Quantexa",
+   "fields": [
+    "organization_type"
+   ]
+  },
+  {
+   "id": 1226,
+   "name": "Quantum Diamonds",
+   "fields": [
+    "founded_year",
+    "headquarter_city",
+    "organization_type"
+   ]
+  },
+  {
+   "id": 1227,
+   "name": "Quantum Gaming",
+   "fields": [
+    "organization_type"
+   ]
+  },
+  {
+   "id": 1231,
+   "name": "QUINETICS",
+   "fields": [
+    "organization_type"
+   ]
+  },
+  {
+   "id": 2975,
+   "name": "Quobly",
+   "fields": [
+    "country",
+    "founded_year",
+    "headquarter_city",
+    "logo_url",
+    "organization_type",
+    "website"
+   ]
+  },
+  {
+   "id": 2980,
+   "name": "Rebellions",
+   "fields": [
+    "founded_year",
+    "headquarter_city",
+    "logo_url",
+    "organization_type",
+    "sector",
+    "website"
+   ]
+  },
+  {
+   "id": 2885,
+   "name": "Replika",
+   "fields": [
+    "founded_year",
+    "logo_url",
+    "organization_type",
+    "website"
+   ]
+  },
+  {
+   "id": 1254,
+   "name": "Researchable",
+   "fields": [
+    "company_status",
+    "organization_type"
+   ]
+  },
+  {
+   "id": 1260,
+   "name": "Reverse.Fashion",
+   "fields": [
+    "company_status",
+    "organization_type"
+   ]
+  },
+  {
+   "id": 3041,
+   "name": "Rokid",
+   "fields": [
+    "logo_url"
+   ]
+  },
+  {
+   "id": 1279,
+   "name": "Sana",
+   "fields": [
+    "headquarter_city"
+   ]
+  },
+  {
+   "id": 100,
+   "name": "Sarvam AI",
+   "fields": [
+    "company_status"
+   ]
+  },
+  {
+   "id": 1297,
+   "name": "Scriptix",
+   "fields": [
+    "company_status",
+    "founded_year",
+    "headquarter_city",
+    "organization_type",
+    "sector"
+   ]
+  },
+  {
+   "id": 31,
+   "name": "SenseTime",
+   "fields": [
+    "organization_type"
+   ]
+  },
+  {
+   "id": 1609,
+   "name": "Shazam",
+   "fields": [
+    "company_status",
+    "organization_type"
+   ]
+  },
+  {
+   "id": 1324,
+   "name": "Silica Corpora",
+   "fields": [
+    "founded_year",
+    "organization_type"
+   ]
+  },
+  {
+   "id": 2676,
+   "name": "Similarweb",
+   "fields": [
+    "logo_url",
+    "website"
+   ]
+  },
+  {
+   "id": 2881,
+   "name": "Simile AI",
+   "fields": [
+    "headquarter_city",
+    "logo_url",
+    "organization_type",
+    "website"
+   ]
+  },
+  {
+   "id": 1607,
+   "name": "Siri",
+   "fields": [
+    "company_status",
+    "organization_type"
+   ]
+  },
+  {
+   "id": 1336,
+   "name": "Skylab",
+   "fields": [
+    "company_status",
+    "organization_type"
+   ]
+  },
+  {
+   "id": 1584,
+   "name": "Slack",
+   "fields": [
+    "sector"
+   ]
+  },
+  {
+   "id": 2873,
+   "name": "SmartNews",
+   "fields": [
+    "logo_url"
+   ]
+  },
+  {
+   "id": 153,
+   "name": "Speak",
+   "fields": [
+    "organization_type"
+   ]
+  },
+  {
+   "id": 1357,
+   "name": "SpiNNCloud",
+   "fields": [
+    "organization_type"
+   ]
+  },
+  {
+   "id": 1996,
+   "name": "SQUAREMIND",
+   "fields": [
+    "headquarter_city",
+    "logo_url",
+    "organization_type",
+    "website"
+   ]
+  },
+  {
+   "id": 121,
+   "name": "Stability AI",
+   "fields": [
+    "organization_type"
+   ]
+  },
+  {
+   "id": 1400,
+   "name": "Tabular AI",
+   "fields": [
+    "organization_type"
+   ]
+  },
+  {
+   "id": 1744,
+   "name": "Telenav",
+   "fields": [
+    "country",
+    "headquarter_city",
+    "organization_type",
+    "website"
+   ]
+  },
+  {
+   "id": 1420,
+   "name": "Teraki",
+   "fields": [
+    "organization_type"
+   ]
+  },
+  {
+   "id": 1422,
+   "name": "Text",
+   "fields": [
+    "company_status",
+    "organization_type"
+   ]
+  },
+  {
+   "id": 1631,
+   "name": "The Vanguard Group",
+   "fields": [
+    "company_status",
+    "founded_year",
+    "headquarter_city",
+    "organization_type",
+    "sector",
+    "website"
+   ]
+  },
+  {
+   "id": 1688,
+   "name": "Tiger Global",
+   "fields": [
+    "company_status",
+    "headquarter_city",
+    "organization_type",
+    "sector",
+    "website"
+   ]
+  },
+  {
+   "id": 1793,
+   "name": "TikTok",
+   "fields": [
+    "founded_year",
+    "website"
+   ]
+  },
+  {
+   "id": 2984,
+   "name": "Twelve Labs",
+   "fields": [
+    "founded_year",
+    "logo_url",
+    "organization_type",
+    "website"
+   ]
+  },
+  {
+   "id": 1795,
+   "name": "Twitch",
+   "fields": [
+    "company_status",
+    "headquarter_city",
+    "organization_type",
+    "sector",
+    "website"
+   ]
+  },
+  {
+   "id": 3037,
+   "name": "Unisound",
+   "fields": [
+    "logo_url"
+   ]
+  },
+  {
+   "id": 1470,
+   "name": "VAGO Solutions",
+   "fields": [
+    "company_status",
+    "organization_type"
+   ]
+  },
+  {
+   "id": 1701,
+   "name": "Vanguard",
+   "fields": [
+    "company_status",
+    "country",
+    "description",
+    "founded_year",
+    "headquarter_city",
+    "organization_type",
+    "sector",
+    "website"
+   ]
+  },
+  {
+   "id": 1660,
+   "name": "Verisart",
+   "fields": [
+    "company_status",
+    "country",
+    "founded_year",
+    "headquarter_city",
+    "organization_type",
+    "website"
+   ]
+  },
+  {
+   "id": 202,
+   "name": "VIDA Global Inc.",
+   "fields": [
+    "organization_type"
+   ]
+  },
+  {
+   "id": 3046,
+   "name": "VidMob",
+   "fields": [
+    "logo_url"
+   ]
+  },
+  {
+   "id": 1796,
+   "name": "Vimeo",
+   "fields": [
+    "company_status",
+    "headquarter_city",
+    "organization_type",
+    "sector",
+    "website"
+   ]
+  },
+  {
+   "id": 1495,
+   "name": "Virtonomy",
+   "fields": [
+    "organization_type"
+   ]
+  },
+  {
+   "id": 5154,
+   "name": "Voxel51",
+   "fields": [
+    "logo_url",
+    "website"
+   ]
+  },
+  {
+   "id": 1830,
+   "name": "Waiv",
+   "fields": [
+    "company_status"
+   ]
+  },
+  {
+   "id": 5183,
+   "name": "Wiley",
+   "fields": [
+    "logo_url",
+    "website"
+   ]
+  },
+  {
+   "id": 2883,
+   "name": "Wonderful",
+   "fields": [
+    "logo_url",
+    "organization_type",
+    "website"
+   ]
+  },
+  {
+   "id": 1531,
+   "name": "Xayn",
+   "fields": [
+    "organization_type"
+   ]
+  },
+  {
+   "id": 1610,
+   "name": "Xnor.ai",
+   "fields": [
+    "company_status",
+    "organization_type"
+   ]
+  },
+  {
+   "id": 2045,
+   "name": "XXII",
+   "fields": [
+    "founded_year",
+    "headquarter_city",
+    "logo_url",
+    "organization_type",
+    "website"
+   ]
+  },
+  {
+   "id": 1536,
+   "name": "Y.digital",
+   "fields": [
+    "organization_type"
+   ]
+  },
+  {
+   "id": 1537,
+   "name": "Yaak Technologies",
+   "fields": [
+    "founded_year",
+    "organization_type"
+   ]
+  },
+  {
+   "id": 3031,
+   "name": "Yitu Technology",
+   "fields": [
+    "logo_url"
+   ]
+  },
+  {
+   "id": 1999,
+   "name": "ZAION",
+   "fields": [
+    "headquarter_city",
+    "logo_url",
+    "organization_type",
+    "website"
+   ]
+  },
+  {
+   "id": 2658,
+   "name": "Zapata Computing",
+   "fields": [
+    "country",
+    "founded_year",
+    "headquarter_city",
+    "logo_url",
+    "organization_type",
+    "website"
+   ]
+  },
+  {
+   "id": 1959,
+   "name": "Zapia AI",
+   "fields": [
+    "logo_url",
+    "organization_type",
+    "website"
+   ]
+  },
+  {
+   "id": 2659,
+   "name": "Zapier",
+   "fields": [
+    "country",
+    "founded_year",
+    "headquarter_city",
+    "logo_url",
+    "organization_type",
+    "website"
+   ]
+  },
+  {
+   "id": 1826,
+   "name": "Zelros",
+   "fields": [
+    "company_status",
+    "organization_type"
+   ]
+  },
+  {
+   "id": 2662,
+   "name": "Zendesk AI",
+   "fields": [
+    "country",
+    "founded_year",
+    "headquarter_city",
+    "logo_url",
+    "organization_type",
+    "website"
+   ]
+  },
+  {
+   "id": 1547,
+   "name": "ZeroG GmbH",
+   "fields": [
+    "founded_year"
+   ]
+  },
+  {
+   "id": 2884,
+   "name": "ZeroNorth",
+   "fields": [
+    "country",
+    "founded_year",
+    "headquarter_city",
+    "logo_url",
+    "main_acquisitions",
+    "main_investors",
+    "organization_type",
+    "website"
+   ]
+  },
+  {
+   "id": 93,
+   "name": "Zoox",
+   "fields": [
+    "company_status",
+    "organization_type"
+   ]
+  },
+  {
+   "id": 1605,
+   "name": "ZTO Express",
+   "fields": [
+    "organization_type"
+   ]
+  },
+  {
+   "id": 5171,
+   "name": "Zyte",
+   "fields": [
+    "logo_url",
+    "website"
+   ]
+  }
+ ]
+}

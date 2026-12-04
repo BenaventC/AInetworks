@@ -4,6 +4,25 @@ Journal de bord du projet *Réseaux d'acteurs IA*. **Toute modification de la ba
 (`database.db`) ou des notebooks d'analyse doit y être consignée** : date, objet,
 script ou méthode, volumes touchés, sauvegarde et commit associés.
 
+## 2026-12-04 — Validation des 547 fiches partiellement validées
+
+**Objet** : base
+
+**Opération** :
+- intégration du tableau de revue du propriétaire (`enterprises_completed_final.csv`,
+  export des 547 fiches *Partially validated* complété) : **484 fiches mises à jour**
+  (organization_type ×376, logo ×213, site web ×204, statut ×188, ville ×153,
+  année ×134, pays ×81, secteur ×33, finances…), valeurs du propriétaire prioritaires,
+  cases vides sans effet ;
+- **547 fiches passées au statut Validated** (`is_validated=2`) — plus aucune fiche
+  partiellement validée ;
+- `sector_domains` régénéré (33) ; `integrity_check` ok ; 0 mojibake ; écritures tracées
+  (`partial_validation_update`) ; source archivée dans `Archives_Iren/`.
+
+**Sauvegarde / audit** : `database_backups/database_before_partial_validation_update_20261204_0857.db`,
+`exports/partial_validation_update_audit.json`.
+**Commit** : voir historique du 2026-12-04.
+
 ## 2026-12-04 — Migration des 131 fiches marquées Investor
 
 **Objet** : base
