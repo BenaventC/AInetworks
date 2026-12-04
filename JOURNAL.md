@@ -4,6 +4,33 @@ Journal de bord du projet *Réseaux d'acteurs IA*. **Toute modification de la ba
 (`database.db`) ou des notebooks d'analyse doit y être consignée** : date, objet,
 script ou méthode, volumes touchés, sauvegarde et commit associés.
 
+## 2026-12-04 — Import du lot AI_CRM_Network (35 éditeurs CRM/IA)
+
+**Objet** : base
+
+**Opération** :
+- intégration de l'étude « AI CRM Network » (PDF + 3 CSV : 35 fiches très documentées,
+  265 relations sourcées — filings SEC, dates de vérification) via le nouveau script
+  rejouable `scripts/import_crm_network.py` (aperçu par défaut, `--apply`) ;
+- **25 créations** (Freshworks, Zoho, Pipedrive, Klaviyo, Braze, monday.com, Odoo, Sage,
+  Pegasystems, Creatio, SugarCRM, Sprinklr, ActiveCampaign, Brevo, Bitrix24, Efficy,
+  SuperOffice, Insightly, Close, eGain, Act-On Software, LeadSquared, Vtiger,
+  BUSINESSNEXT, Neocrm) avec secteur canonique (Sales/Customer Experience/Marketing/SaaS),
+  pays, ville, année, description EN, financier en M$, `is_validated = 3` ;
+- **10 compléments fill-only** (Salesforce, Oracle, SAP, Adobe, ServiceNow, Zendesk,
+  HubSpot, Genesys, NiCE, Veeva Systems) : unions investisseurs/concurrents/partenariats
+  issues des 265 edges, financiers manquants ; descriptions remplacées uniquement sur
+  ServiceNow et HubSpot (<70 c, source primaire plus fiable) ;
+- 4 points de capitalisation datés ajoutés à `enterprise_metrics_history` ;
+- replay = 0 création / 0 mise à jour ; `sector_domains` régénéré (25) ;
+  `integrity_check` ok ; 0 mojibake ; aucun doublon introduit.
+
+**État de la base** : 4 059 entreprises · 629 investisseurs.
+**Sauvegarde / audit** : `database_backups/database_before_crm_import_20261204_2238.db`,
+`exports/crm_network_import_audit.json` ; source archivée
+`complementIren/Archives_Iren/AI_CRM_Network.zip`.
+**Commit** : voir historique du 2026-12-04.
+
 ## 2026-12-04 — Fusion des doublons « *2 » (convention owner) + éditions manuelles
 
 **Objet** : base
