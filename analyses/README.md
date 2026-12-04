@@ -15,7 +15,8 @@ analyses/
 ├── 07_evolution_capitalisation_meta_google_nvidia.ipynb
 ├── 08_investor_network_map.ipynb
 ├── utils/                  # modules Python auxiliaires importés par les notebooks
-│   └── country_palette.py
+│   ├── country_palette.py
+│   └── domain_palette.py
 ├── latex/                  # livrables LaTeX/PDF (présentations) + logos
 │   ├── investor_network_beamer.tex / .pdf
 │   └── assets/

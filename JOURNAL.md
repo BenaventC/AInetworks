@@ -4,6 +4,33 @@ Journal de bord du projet *Réseaux d'acteurs IA*. **Toute modification de la ba
 (`database.db`) ou des notebooks d'analyse doit y être consignée** : date, objet,
 script ou méthode, volumes touchés, sauvegarde et commit associés.
 
+## 2026-12-04 — Palettes standards + lecture par blocs US/Chine/Europe/RdM + carte mondiale
+
+**Objet** : `analyses/utils/country_palette.py` (refonte), `analyses/utils/domain_palette.py`
+(nouveau), `analyses/01_statistiques_entreprises.ipynb`
+
+**Opération** :
+- **palette régions/pays refondue sur standards** : régions macro (type M49) colorées en
+  **Okabe-Ito** (standard daltonien-sûr), pays = déclinaisons de clarté de la teinte
+  régionale (ancres fixes pour les grands pays, répartition uniforme sans collision —
+  vérifié sur les 56 pays de la base) ;
+- **palette des 12 domaines** : ColorBrewer qualitative « Paired » (12 classes),
+  affectation sémantique fixe + gris Unknown ;
+- **axe analytique du projet matérialisé** : blocs **US / Chine / Europe / Reste du
+  monde** (`country_to_bloc`, `BLOC_COLORS` teintes Okabe-Ito) ; le notebook 01 compare
+  les blocs (effectifs, masse de score, médiane), croise bloc × année de création, et la
+  section secteurs est remplacée par la **répartition des 12 domaines** (effectifs +
+  masse de score) ;
+- **nouvelle section finale : carte mondiale** (bulles par pays, taille = effectif,
+  couleur = bloc, projection Natural Earth) → PNG + HTML interactif ;
+- cellules markdown enrichies d'analyses chiffrées (asymétrie volume/valeur US 51 % des
+  fiches vs 77,8 % de la masse ; Chine médiane 6,5 Md$ ; Europe nombreuse mais légère) ;
+- exécution de bout en bout sans erreur (57 cellules, 993/1000 localisées sur la carte).
+
+**Sorties** : `analyses/images/stats_top1000_{blocs,domains,world_map,bloc_year_*}.png`,
+`analyses/exports/stats_top1000_{summary_by_bloc,domain_counts}.csv`,
+`analyses/exports/stats_top1000_world_map.html`.
+
 ## 2026-12-04 — Notebook 01 recentré sur le top 1000 par score
 
 **Objet** : `analyses/01_statistiques_entreprises.ipynb`
