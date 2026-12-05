@@ -17,7 +17,9 @@ de la masse ; Europe gonflée à 28,3 % des fiches par le critère élargi mais 
 7,5 % de la masse, médiane 0,39 Md$ ; carte : 1 227 fiches dans 323 villes — SF 127,
 NYC 83, Londres 60, Paris 55) ; correction du log10(0) pour les fiches sans score ;
 exécution de bout en bout sans erreur. Le deck Beamer reste sur l'ancien périmètre
-(mise à jour à prévoir).
+(mise à jour à prévoir). Scatters domaines et secteurs : **tous les labels affichés
+avec répulsion automatique** (`adjustText`, nouvelle dépendance venv) et lignes de
+rappel — les 56 labels sectoriels sont désormais lisibles.
 
 ## 2026-12-05 — Notebook 01 réexécuté après l'enrichissement du cœur financier
 
