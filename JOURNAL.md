@@ -4,6 +4,21 @@ Journal de bord du projet *Réseaux d'acteurs IA*. **Toute modification de la ba
 (`database.db`) ou des notebooks d'analyse doit y être consignée** : date, objet,
 script ou méthode, volumes touchés, sauvegarde et commit associés.
 
+## 2026-12-05 — Notebook 01 : nouveau périmètre « cœur financier »
+
+**Objet** : `analyses/01_statistiques_entreprises.ipynb` (+ figures/exports renommés)
+
+**Opération** : le périmètre d'analyse passe du top 1000 par score au **cœur financier** —
+capitalisation > 200 M$ OU levées > 20 M$ OU CA > 50 M$ — soit **1 284 fiches (32,2 % de
+la base)** ; le CA est désormais chargé et 116 fiches entrent par le seul CA (sans score) ;
+sorties renommées `stats_top1000_*` → `stats_core_*` (anciennes supprimées) ; analyses
+markdown réécrites avec les chiffres du nouveau périmètre (US 49,2 % des fiches / 77,8 %
+de la masse ; Europe gonflée à 28,3 % des fiches par le critère élargi mais toujours
+7,5 % de la masse, médiane 0,39 Md$ ; carte : 1 227 fiches dans 323 villes — SF 127,
+NYC 83, Londres 60, Paris 55) ; correction du log10(0) pour les fiches sans score ;
+exécution de bout en bout sans erreur. Le deck Beamer reste sur l'ancien périmètre
+(mise à jour à prévoir).
+
 ## 2026-12-05 — Notebook 01 réexécuté après l'enrichissement du cœur financier
 
 **Objet** : notebook 01 (figures, exports)
