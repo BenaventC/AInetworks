@@ -1,0 +1,204 @@
+% Présentation Beamer — Statistiques du cœur financier de l'IA
+% Générée à partir du notebook analyses/01_statistiques_entreprises.ipynb
+% Compilation : pdflatex stats_core_beamer.tex (×2)
+\documentclass[10pt,aspectratio=169]{beamer}
+\usepackage[utf8]{inputenc}
+\usepackage[T1]{fontenc}
+\usepackage[french]{babel}
+\usepackage{lmodern}
+\usepackage{booktabs}
+\usepackage{graphicx}
+\graphicspath{{../images/}{assets/}}
+
+\usetheme{Madrid}
+\usecolortheme{seahorse}
+\setbeamertemplate{navigation symbols}{}
+
+% Blocs analytiques (teintes Okabe-Ito, palette daltonien-sûre du projet)
+\definecolor{usbloc}{HTML}{0072B2}
+\definecolor{chinabloc}{HTML}{D55E00}
+\definecolor{europebloc}{HTML}{009E73}
+\definecolor{rowbloc}{HTML}{8C8C8C}
+
+\title[Cœur financier de l'IA]{Le cœur financier de l'écosystème IA}
+\subtitle{Capitalisation $>$ 200 M\$, levées $>$ 20 M\$ ou CA $>$ 50 M\$\\ \small US~/ Chine~/ Europe~/ Reste du monde — base \emph{Réseaux d'acteurs IA}}
+\author[C. Benavent]{Christophe Benavent}
+\institute[Dauphine--PSL]{Université Paris Dauphine -- PSL}
+\date{Décembre 2026}
+\titlegraphic{%
+  \includegraphics[height=0.75cm]{logo_dauphine_psl.png}\hspace{2em}%
+  \raisebox{0.05cm}{\includegraphics[height=0.65cm]{logo_acss_psl.pdf}}%
+}
+
+\begin{document}
+
+% ---------------------------------------------------------------- 1
+\begin{frame}
+  \titlepage
+\end{frame}
+
+% ---------------------------------------------------------------- 2
+\begin{frame}{Périmètre et méthode}
+  \begin{columns}[T]
+    \begin{column}{0.56\textwidth}
+      \textbf{Question.} À quoi ressemble le cœur économiquement significatif
+      de l'écosystème mondial de l'IA ?
+      \vspace{0.5em}
+      \begin{itemize}
+        \item Base \emph{Réseaux d'acteurs IA} : 3~986 entreprises ;
+        \item \textbf{cœur financier} : capitalisation $>$ 200 M\$,
+          \emph{ou} levées $>$ 20 M\$, \emph{ou} CA $>$ 50 M\$
+          $\rightarrow$ \textbf{1~284 fiches (32~\% de la base)} ;
+        \item métrique de valeur : score de classement applicatif,
+          $\max(\text{capitalisation},\ \text{levées})$ en M\$ ;
+        \item grille de lecture : quatre blocs —
+          \textcolor{usbloc}{\textbf{États-Unis}},
+          \textcolor{chinabloc}{\textbf{Chine}},
+          \textcolor{europebloc}{\textbf{Europe}},
+          \textcolor{rowbloc}{\textbf{Reste du monde}}.
+      \end{itemize}
+    \end{column}
+    \begin{column}{0.4\textwidth}
+      \begin{block}{Le cœur financier en bref}
+        \begin{tabular}{@{}lr@{}}
+          Entreprises & 1~284 \\
+          \quad par capitalisation & 839 \\
+          \quad par levées & 746 \\
+          \quad par chiffre d'affaires & 763 \\
+          Avec score (capi/levées) & 1~168 \\
+          Entrées par le seul CA & 116 \\
+          Score médian & 1,26 Md\$ \\
+          Masse totale & 59,3 T\$ \\
+          Pays représentés & 43 \\
+          Fondation médiane & 2012 \\
+        \end{tabular}
+      \end{block}
+    \end{column}
+  \end{columns}
+\end{frame}
+
+% ---------------------------------------------------------------- 3
+\begin{frame}{Une distribution de valeurs extrêmes}
+  \begin{center}
+    \includegraphics[width=0.92\textwidth,height=0.72\textheight,keepaspectratio]{stats_core_score_distribution.png}
+  \end{center}
+  \vspace{-0.4em}
+  \small Distribution fortement asymétrique : une poignée de méga-capitalisations
+  concentre l'essentiel de la valeur ; le gros du cœur se situe entre 0,3 et 10 Md\$.
+  Les 116 fiches entrées par le seul CA n'ont pas de score et sortent de l'histogramme.
+\end{frame}
+
+% ---------------------------------------------------------------- 4
+\begin{frame}{Quatre blocs : l'asymétrie volume / valeur}
+  \begin{center}
+    \includegraphics[width=0.9\textwidth,height=0.6\textheight,keepaspectratio]{stats_core_blocs.png}
+  \end{center}
+  \vspace{-0.3em}
+  \small
+  \begin{itemize}
+    \item \textcolor{usbloc}{\textbf{États-Unis}} : 49~\% des entreprises (632) mais
+      \textbf{77,8~\% de la masse de score (46,2 T\$)} ;
+    \item \textcolor{chinabloc}{\textbf{Chine}} : 8~\% des entreprises, 5,4~\% de la masse,
+      mais la \textbf{médiane la plus élevée (4,0 Md\$)} — peu de champions, de gros champions ;
+    \item \textcolor{europebloc}{\textbf{Europe}} : le critère élargi la gonfle à
+      \textbf{28~\% des entreprises (364)} — mais 7,5~\% de la masse et une médiane qui
+      s'effondre à 0,39 Md\$ : la fragmentation, en plus net encore.
+  \end{itemize}
+\end{frame}
+
+% ---------------------------------------------------------------- 5
+\begin{frame}{Détail par pays}
+  \begin{center}
+    \includegraphics[width=0.95\textwidth,height=0.68\textheight,keepaspectratio]{stats_core_countries.png}
+  \end{center}
+  \vspace{-0.4em}
+  \small Palette standardisée : teinte régionale Okabe-Ito, nuance par pays.
+  Derrière les États-Unis : Chine (105), France (87), Allemagne (83), Royaume-Uni (77).
+\end{frame}
+
+% ---------------------------------------------------------------- 6
+\begin{frame}{Dynamique de création par bloc}
+  \begin{center}
+    \includegraphics[width=0.9\textwidth,height=0.68\textheight,keepaspectratio]{stats_core_bloc_year_area.png}
+  \end{center}
+  \vspace{-0.4em}
+  \small Créations cumulées depuis 2010 : l'accélération 2015--2023 est largement
+  américaine ; l'Europe suit à distance régulière, la Chine progresse par paliers.
+\end{frame}
+
+% ---------------------------------------------------------------- 7
+\begin{frame}{Domaines : fréquence vs masse de valeur}
+  \begin{center}
+    \includegraphics[width=0.78\textwidth,height=0.7\textheight,keepaspectratio]{stats_core_domains.png}
+  \end{center}
+  \vspace{-0.4em}
+  \small Quadrants médians : \emph{Artificial Intelligence} (348 fiches, 30,4 T\$) et
+  \emph{Compute \& Infrastructure} (180, 27,2 T\$) forment le cœur technique ;
+  les domaines applicatifs (Software 259, Santé 179) sont peuplés mais dix fois plus légers.
+\end{frame}
+
+% ---------------------------------------------------------------- 8
+\begin{frame}{Secteurs : la vue fine (56 labels)}
+  \begin{center}
+    \includegraphics[width=0.78\textwidth,height=0.7\textheight,keepaspectratio]{stats_core_sectors.png}
+  \end{center}
+  \vspace{-0.4em}
+  \small Tous les labels affichés (répulsion automatique). \emph{AI model} hors catégorie
+  (238 fiches, 29,5 T\$) ; \emph{Hardware} champion de la valeur relative (101, 16,4 T\$) ;
+  \emph{SaaS}, archétype du label fréquent mais léger (117, 0,44 T\$).
+\end{frame}
+
+% ---------------------------------------------------------------- 9
+\begin{frame}{La carte des villes sièges}
+  \begin{center}
+    \includegraphics[width=0.95\textwidth,height=0.7\textheight,keepaspectratio]{stats_core_world_map.png}
+  \end{center}
+  \vspace{-0.4em}
+  \small \textbf{1~227 sièges localisés dans 323 villes} (57 non localisés) :
+  deux corridors côtiers américains (Bay Area : SF 127 ; Boston--New York : 109),
+  tripôle chinois Pékin--Shanghai--Shenzhen, Londres (60) et Paris (55) seuls hubs
+  d'échelle continentale en Europe, arc Asie-Pacifique en gris.
+\end{frame}
+
+% ---------------------------------------------------------------- 10
+\begin{frame}{Qualité des données et limites}
+  \begin{columns}[T]
+    \begin{column}{0.55\textwidth}
+      \includegraphics[width=\textwidth,height=0.72\textheight,keepaspectratio]{stats_core_completeness.png}
+    \end{column}
+    \begin{column}{0.43\textwidth}
+      \textbf{Lecture}
+      \begin{itemize}
+        \item identité (nom, pays, ville, description) très bien couverte après
+          la passe d'enrichissement du 5 décembre ;
+        \item 135 fiches encore sans domaine — surtout des entrants par le CA,
+          moins bien labellisés ;
+        \item 116 fiches sans score (CA seul) : présentes dans les effectifs,
+          absentes des masses de valeur ;
+        \item le score mélange capitalisation (stock) et levées (flux) :
+          ordre de grandeur, pas valorisation comparable.
+      \end{itemize}
+    \end{column}
+  \end{columns}
+\end{frame}
+
+% ---------------------------------------------------------------- 11
+\begin{frame}{Ce qu'il faut retenir}
+  \begin{enumerate}
+    \item \textbf{La valeur est américaine, le nombre est partagé} : 49~\% des
+      entreprises mais 78~\% de la valeur pour les États-Unis ;
+    \item \textbf{trois modèles de bloc} : profondeur américaine, concentration
+      chinoise (médiane 4,0 Md\$), fragmentation européenne (médiane 0,39 Md\$) ;
+    \item \textbf{la valeur exige l'échelle} : le quadrant « rare mais lourd »
+      est vide ; le cœur technique (modèles + compute) capte l'essentiel ;
+    \item \textbf{géographie métropolitaine} : 323 villes, mais l'essentiel tient
+      dans une vingtaine de métropoles ;
+    \item prochaines cibles d'enrichissement : domaines manquants (135),
+      scores des entrants par CA (116), villes restantes (57).
+  \end{enumerate}
+  \vspace{0.6em}
+  \centering\small Reproductibilité : notebook \texttt{analyses/01\_statistiques\_entreprises.ipynb},
+  exports CSV dans \texttt{analyses/exports/}, palettes standards (Okabe-Ito, ColorBrewer).
+\end{frame}
+
+\end{document}

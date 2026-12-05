@@ -4,6 +4,16 @@ Journal de bord du projet *Réseaux d'acteurs IA*. **Toute modification de la ba
 (`database.db`) ou des notebooks d'analyse doit y être consignée** : date, objet,
 script ou méthode, volumes touchés, sauvegarde et commit associés.
 
+## 2026-12-05 — Beamer mis à jour sur le cœur financier
+
+**Objet** : `analyses/latex/stats_core_beamer.tex` (+ PDF ; remplace `stats_top1000_beamer`)
+
+**Opération** : deck renommé et réécrit sur le périmètre cœur financier (cap > 200 M$ ou
+levées > 20 M$ ou CA > 50 M$, 1 284 fiches) : chiffres actualisés (US 49 %/77,8 %, Chine
+médiane 4,0 Md$, Europe 28 %/7,5 % médiane 0,39 Md$, carte 1 227 sièges / 323 villes),
+images `stats_core_*`, mention des 116 entrants par CA sans score. Compilé en deux passes,
+auxiliaires supprimés ; ancien PDF retiré du dépôt.
+
 ## 2026-12-05 — Notebook 01 : nouveau périmètre « cœur financier »
 
 **Objet** : `analyses/01_statistiques_entreprises.ipynb` (+ figures/exports renommés)
