@@ -4,6 +4,25 @@ Journal de bord du projet *Réseaux d'acteurs IA*. **Toute modification de la ba
 (`database.db`) ou des notebooks d'analyse doit y être consignée** : date, objet,
 script ou méthode, volumes touchés, sauvegarde et commit associés.
 
+## 2026-12-05 — Intégration du CSV enrichi du cœur financier (985 fiches)
+
+**Objet** : base
+
+**Opération** : le propriétaire a nettoyé et enrichi l'export des fiches financières
+(`exports/enterprises_cap200_funds20_rev50_enriched_v2.csv`, 1 284 lignes) via son script
+`exports/clean_enterprises.py` ; intégration en base avec priorité aux valeurs curées,
+cellules vides sans effet, correspondance stricte id + nom (0 écart) :
+- **985 fiches mises à jour** — organization_type (666), headquarter_city (545),
+  main_investors (239), strategic_partnerships (234), main_competitors (144),
+  logo_url (94, favicons propres), main_acquisitions (79), website (35, domaines
+  officiels au lieu des agrégateurs), founded_year (2 : Amazon 1994, Meta 2004) ;
+- 1 valeur écartée : URL invalide `stark.def` (#242) ;
+- replay = 0 divergence ; `integrity_check` ok ; 0 mojibake ; attribution `change_log`
+  (`import_financial_core_enriched_v2`).
+
+**Sauvegarde** : `database_backups/database_before_enriched_v2_20261205_1107.db` ;
+audit local `exports/enriched_v2_import_audit.json` (non versionné).
+
 ## 2026-12-05 — Correction d'échelles sur revenue_millions (ARM, Google, Cisco)
 
 **Objet** : base
