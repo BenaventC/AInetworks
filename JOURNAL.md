@@ -4,6 +4,18 @@ Journal de bord du projet *Réseaux d'acteurs IA*. **Toute modification de la ba
 (`database.db`) ou des notebooks d'analyse doit y être consignée** : date, objet,
 script ou méthode, volumes touchés, sauvegarde et commit associés.
 
+## 2026-12-05 — Correction d'échelles sur revenue_millions (ARM, Google, Cisco)
+
+**Objet** : base
+
+**Opération** : scan de cohérence déclenché par l'export des fiches financières
+(cap > 200 M$ ou levées > 20 M$ ou CA > 50 M$, 1 284 fiches) : trois erreurs d'échelle
+(facteur ×1000) corrigées sur `revenue_millions` — ARM Holdings 4 920 000 → 4 920 M$,
+Google 402 → 402 000 M$, Cisco 56,6 → 56 600 M$. Aucune autre anomalie détectée
+(CA > 800 Md$, CA dérisoire vs cap, levées > 150 Md$, cap < 1 M$ vs CA).
+Sauvegarde `database_before_revenue_scale_fix_*.db`, attribution `change_log`,
+export local réémis.
+
 ## 2026-12-05 — Suppression du dossier exports/ (fichiers temporaires)
 
 **Objet** : arborescence, `.gitignore`
