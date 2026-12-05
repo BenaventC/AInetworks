@@ -4,6 +4,16 @@ Journal de bord du projet *Réseaux d'acteurs IA*. **Toute modification de la ba
 (`database.db`) ou des notebooks d'analyse doit y être consignée** : date, objet,
 script ou méthode, volumes touchés, sauvegarde et commit associés.
 
+## 2026-12-05 — Notebook 01 réexécuté après l'enrichissement du cœur financier
+
+**Objet** : notebook 01 (figures, exports)
+
+**Opération** : réexécution complète sans erreur après l'intégration des 985 fiches
+curées ; la carte des villes passe de **553 à 942 fiches localisées (259 villes,
+58 non localisées)** — SF 104, NYC 60, Londres 38, Paris 36, Pékin 31, Shanghai 26,
+Tokyo 26 ; le tripôle chinois Pékin–Shanghai–Shenzhen devient lisible ; analyse
+markdown actualisée ; figures et exports CSV régénérés.
+
 ## 2026-12-05 — Intégration du CSV enrichi du cœur financier (985 fiches)
 
 **Objet** : base

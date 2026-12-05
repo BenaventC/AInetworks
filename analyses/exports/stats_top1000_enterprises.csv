@@ -4,10 +4,10 @@ rank,id,name,ranking_score_musd,capitalization_millions,funds_raised_millions,co
 3,158,Apple,4500000.0,4500000.0,0.0,United States,United States,AI model,Artificial Intelligence,1976.0,2
 4,5,Microsoft,3450000.0,3450000.0,0.0,United States,United States,"AI model, Cloud Provider, Professional Services","Artificial Intelligence, Compute & Infrastructure, Finance & Capital",1975.0,3
 5,3700,Microsoft (Teams),3150000.0,3150000.0,0.0,United States,United States,"AI model, Marketing","Artificial Intelligence, Commercial Functions",1975.0,3
-6,1615,Amazon,2900000.0,2900000.0,0.0,United States,United States,"Cloud Provider, Marketing, Media & Entertainment, Retail & E-commerce, Sales","Commercial Functions, Compute & Infrastructure, Consumer & Society",1997.0,2
+6,1615,Amazon,2900000.0,2900000.0,0.0,United States,United States,"Cloud Provider, Marketing, Media & Entertainment, Retail & E-commerce, Sales","Commercial Functions, Compute & Infrastructure, Consumer & Society",1994.0,2
 7,1967,TSMC,2170000.0,2170000.0,0.0,Taiwan,Rest of World,"Hardware, Industrial & Manufacturing","Compute & Infrastructure, Industry & Manufacturing",1987.0,2
 8,53,Broadcom,1835000.0,1835000.0,0.0,United States,United States,"Hardware, Industrial & Manufacturing, Operations","Compute & Infrastructure, Industry & Manufacturing",1961.0,2
-9,1668,Meta,1503000.0,1503000.0,0.0,United States,United States,"Advertising, AI model, Media & Entertainment","Artificial Intelligence, Commercial Functions, Consumer & Society",2021.0,2
+9,1668,Meta,1503000.0,1503000.0,0.0,United States,United States,"Advertising, AI model, Media & Entertainment","Artificial Intelligence, Commercial Functions, Consumer & Society",2004.0,2
 10,159,SpaceX,1480000.0,1480000.0,9800.0,United States,United States,"Aerospace, AI model, Cloud Provider, Data","Artificial Intelligence, Compute & Infrastructure, Data & Knowledge, Mobility Space & Defence",2002.0,2
 11,9,AWS,1200000.0,1200000.0,0.0,United States,United States,"AI model, Cloud Provider, Hardware, Infrastructure","Artificial Intelligence, Compute & Infrastructure",2006.0,2
 12,160,Tesla,1180000.0,1180000.0,0.0,United States,United States,"Energy & ClimateTech, Mobility & Transport, Robotics","Environment & Resources, Industry & Manufacturing, Mobility Space & Defence",2003.0,2
