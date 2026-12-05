@@ -159,29 +159,37 @@ main(async () => {
 
   if (APPLY) {
     await withTransaction(db, async () => {
-      for (const decision of decisions) {
-        const fields = decision._fields;
-        if (decision.action === 'insert') {
-          const columns = ['name', ...Object.keys(fields), 'is_validated'];
-          const values = [decision.name, ...Object.values(fields), decision._candidate.is_validated ?? 3];
-          await db.run(
-            `INSERT INTO investors (${columns.join(', ')}) VALUES (${columns.map(() => '?').join(', ')})`,
-            values
-          );
-        } else if (Object.keys(fields).length) {
-          const keys = Object.keys(fields);
-          await db.run(
-            `UPDATE investors SET ${keys.map((k) => `${k} = ?`).join(', ')}, updated_at = CURRENT_TIMESTAMP WHERE id = ?`,
-            [...keys.map((k) => fields[k]), decision.investor_id]
-          );
+      await db.run(
+        'UPDATE change_log_context SET source = ?, description = ? WHERE id = 1',
+        ['migrate_investors_from_enterprises', 'Move organization_type=Investor records from enterprises to investors']
+      );
+      try {
+        for (const decision of decisions) {
+          const fields = decision._fields;
+          if (decision.action === 'insert') {
+            const columns = ['name', ...Object.keys(fields), 'is_validated'];
+            const values = [decision.name, ...Object.values(fields), decision._candidate.is_validated ?? 3];
+            await db.run(
+              `INSERT INTO investors (${columns.join(', ')}) VALUES (${columns.map(() => '?').join(', ')})`,
+              values
+            );
+          } else if (Object.keys(fields).length) {
+            const keys = Object.keys(fields);
+            await db.run(
+              `UPDATE investors SET ${keys.map((k) => `${k} = ?`).join(', ')}, updated_at = CURRENT_TIMESTAMP WHERE id = ?`,
+              [...keys.map((k) => fields[k]), decision.investor_id]
+            );
+          }
         }
-      }
 
-      for (const relation of relations) {
-        await db.run('DELETE FROM partnerships WHERE id = ?', [relation.id]);
-      }
-      for (const id of ids) {
-        await db.run('DELETE FROM enterprises WHERE id = ?', [id]);
+        for (const relation of relations) {
+          await db.run('DELETE FROM partnerships WHERE id = ?', [relation.id]);
+        }
+        for (const id of ids) {
+          await db.run('DELETE FROM enterprises WHERE id = ?', [id]);
+        }
+      } finally {
+        await db.run('UPDATE change_log_context SET source = NULL, description = NULL WHERE id = 1');
       }
     });
 

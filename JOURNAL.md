@@ -4,6 +4,21 @@ Journal de bord du projet *Réseaux d'acteurs IA*. **Toute modification de la ba
 (`database.db`) ou des notebooks d'analyse doit y être consignée** : date, objet,
 script ou méthode, volumes touchés, sauvegarde et commit associés.
 
+## 2026-12-05 — Migration des fiches Investor vers la table investors
+
+**Objet** : base (`enterprises` → `investors`)
+
+**Opération** : `scripts/migrate_investors_from_enterprises.js --apply`, après aperçu et
+validation du propriétaire : **25 fiches migrées** (17 créations, 8 fusions), **29 relations
+de partenariat supprimées** et intégrées aux participations ; les types d'investisseur non
+curés restent `NULL`. Le script attribue maintenant les suppressions dans `change_log`.
+Contrôles : intégrité SQLite OK, 0 fiche `Investor` restante dans `enterprises`, aucun
+doublon de nom dans `investors`.
+
+**Sauvegarde** : `database_backups/database_before_investor_migration_20261205_1612.db`
+(`database.db` local, non versionnée). **Audit local** : `exports/investor_migration_audit.json`.
+**Commit** : à enregistrer après validation.
+
 ## 2026-12-05 — Beamer mis à jour sur le cœur financier
 
 **Objet** : `analyses/latex/stats_core_beamer.tex` (+ PDF ; remplace `stats_top1000_beamer`)
