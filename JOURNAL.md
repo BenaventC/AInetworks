@@ -17,7 +17,7 @@ doublon de nom dans `investors`.
 
 **Sauvegarde** : `database_backups/database_before_investor_migration_20261205_1612.db`
 (`database.db` local, non versionnée). **Audit local** : `exports/investor_migration_audit.json`.
-**Commit** : à enregistrer après validation.
+**Commit** : `6e2530e`.
 
 ## 2026-12-05 — Beamer mis à jour sur le cœur financier
 
