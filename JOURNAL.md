@@ -4,6 +4,17 @@ Journal de bord du projet *Réseaux d'acteurs IA*. **Toute modification de la ba
 (`database.db`) ou des notebooks d'analyse doit y être consignée** : date, objet,
 script ou méthode, volumes touchés, sauvegarde et commit associés.
 
+## 2026-12-05 — Suppression du dossier exports/ (fichiers temporaires)
+
+**Objet** : arborescence, `.gitignore`
+
+**Opération** (décision du propriétaire) : le dossier racine `exports/` (audits JSON des
+imports/fusions et CSV de travail) est considéré comme temporaire — supprimé du disque et
+du dépôt, ajouté au `.gitignore` ; les audits futurs y seront toujours écrits mais
+resteront locaux. Les anciens audits restent dans l'historique git ; la traçabilité
+pérenne demeure assurée par `change_log` et `JOURNAL.md`. `analyses/exports/`
+(livrables des notebooks) est conservé.
+
 ## 2026-12-05 — Réorganisation : sources d'import désormais locales (non versionnées)
 
 **Objet** : arborescence, `.gitignore`, scripts d'import, skill data-import

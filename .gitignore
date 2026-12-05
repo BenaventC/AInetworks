@@ -35,3 +35,6 @@ analyses/_latex*
 
 # Donnees sources locales (non versionnees depuis 2026-12-05)
 Complement_data/
+
+# Audits et exports de travail (temporaires, non versionnes depuis 2026-12-05)
+exports/
