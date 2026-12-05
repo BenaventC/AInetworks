@@ -4,6 +4,21 @@ Journal de bord du projet *Réseaux d'acteurs IA*. **Toute modification de la ba
 (`database.db`) ou des notebooks d'analyse doit y être consignée** : date, objet,
 script ou méthode, volumes touchés, sauvegarde et commit associés.
 
+## 2026-12-05 — Réorganisation : sources d'import désormais locales (non versionnées)
+
+**Objet** : arborescence, `.gitignore`, scripts d'import, skill data-import
+
+**Opération** (décision du propriétaire) :
+- les données sources quittent le dépôt : `complementIren/` (31 fichiers archivés) a été
+  déplacé manuellement vers **`Complement_data/complement_Iren/`**, désormais **local et
+  gitignoré** ; les fichiers restent disponibles dans l'historique git jusqu'à ce jour ;
+- nouveau sous-dossier local `Complement_data/complements_MIA_2027/` (5 CSV) : vérifié,
+  **déjà intégré en base** (lots AF/Blagomira/healthtech antérieurs au change_log) à
+  l'exception de WPP et Adthena, volontairement non créés (« on ne fait rien ») ;
+- fallbacks des 7 scripts d'import rejouables et doc (`scripts/README.md`, skill
+  data-import) repointés vers le nouvel emplacement ; replay CRM vérifié : 0 création /
+  0 mise à jour.
+
 ## 2026-12-05 — Présentation Beamer du top 1000
 
 **Objet** : `analyses/latex/stats_top1000_beamer.tex` (+ PDF)

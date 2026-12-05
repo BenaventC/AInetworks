@@ -22,9 +22,9 @@ import sys
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 DB = os.path.join(ROOT, 'database.db')
 FILENAME = 'ISE_bdd_PharmaTech_30_entreprises.csv'
-SRC = os.path.join(ROOT, 'complementIren', FILENAME)
+SRC = os.path.join(ROOT, 'Complement_data', 'complement_Iren', FILENAME)
 if not os.path.exists(SRC):
-    SRC = os.path.join(ROOT, 'complementIren', 'Archives_Iren', FILENAME)
+    SRC = os.path.join(ROOT, 'Complement_data', 'complement_Iren', 'Archives_Iren', FILENAME)
 AUDIT = os.path.join(ROOT, 'exports', 'pharmatech_ise_import_audit.json')
 
 sys.path.insert(0, os.path.join(ROOT, 'scripts'))

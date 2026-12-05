@@ -32,3 +32,6 @@ analyses/*.log
 analyses/_nbconvert*
 analyses/_latex*
 # local database backups
+
+# Donnees sources locales (non versionnees depuis 2026-12-05)
+Complement_data/

@@ -21,9 +21,9 @@ import sys
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 DB = os.path.join(ROOT, 'database.db')
 FILENAME = 'ISE Final Database.csv'
-SRC = os.path.join(ROOT, 'complementIren', FILENAME)
+SRC = os.path.join(ROOT, 'Complement_data', 'complement_Iren', FILENAME)
 if not os.path.exists(SRC):
-    SRC = os.path.join(ROOT, 'complementIren', 'Archives_Iren', FILENAME)
+    SRC = os.path.join(ROOT, 'Complement_data', 'complement_Iren', 'Archives_Iren', FILENAME)
 AUDIT = os.path.join(ROOT, 'exports', 'ise_final_database_import_audit.json')
 
 sys.path.insert(0, os.path.join(ROOT, 'scripts'))

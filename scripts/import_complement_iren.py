@@ -30,7 +30,7 @@ import unicodedata
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 DB = os.path.join(ROOT, 'database.db')
-FOLDER = os.path.join(ROOT, 'complementIren')
+FOLDER = os.path.join(ROOT, 'Complement_data', 'complement_Iren')
 AUDIT_PATH = os.path.join(ROOT, 'exports', 'complement_iren_import_audit.json')
 EUR = 1.13
 SOURCE_TAG = 'scripts/import_complement_iren.py'

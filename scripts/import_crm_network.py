@@ -12,8 +12,8 @@ from datetime import datetime
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 DB = os.path.join(ROOT, 'database.db')
 ZIP_PATHS = [
-    os.path.join(ROOT, 'complementIren', 'AI_CRM_Network.zip'),
-    os.path.join(ROOT, 'complementIren', 'Archives_Iren', 'AI_CRM_Network.zip'),
+    os.path.join(ROOT, 'Complement_data', 'complement_Iren', 'AI_CRM_Network.zip'),
+    os.path.join(ROOT, 'Complement_data', 'complement_Iren', 'Archives_Iren', 'AI_CRM_Network.zip'),
 ]
 AUDIT = os.path.join(ROOT, 'exports', 'crm_network_import_audit.json')
 

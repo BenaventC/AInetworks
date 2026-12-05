@@ -30,9 +30,9 @@ import sys
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 DB = os.path.join(ROOT, 'database.db')
-CSV_PATH = os.path.join(ROOT, 'complementIren', 'investor_complete.csv')
+CSV_PATH = os.path.join(ROOT, 'Complement_data', 'complement_Iren', 'investor_complete.csv')
 if not os.path.exists(CSV_PATH):
-    CSV_PATH = os.path.join(ROOT, 'complementIren', 'Archives_Iren', 'investor_complete.csv')
+    CSV_PATH = os.path.join(ROOT, 'Complement_data', 'complement_Iren', 'Archives_Iren', 'investor_complete.csv')
 AUDIT = os.path.join(ROOT, 'exports', 'investors_completion_audit.json')
 EUR = 1.13
 

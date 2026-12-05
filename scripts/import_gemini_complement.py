@@ -38,9 +38,9 @@ DB = os.path.join(ROOT, 'database.db')
 FILENAME = 'gemini-code-1796288731050.txt'
 if '--file' in sys.argv:
     FILENAME = sys.argv[sys.argv.index('--file') + 1]
-SRC = os.path.join(ROOT, 'complementIren', FILENAME)
+SRC = os.path.join(ROOT, 'Complement_data', 'complement_Iren', FILENAME)
 if not os.path.exists(SRC):
-    SRC = os.path.join(ROOT, 'complementIren', 'Archives_Iren', FILENAME)
+    SRC = os.path.join(ROOT, 'Complement_data', 'complement_Iren', 'Archives_Iren', FILENAME)
 AUDIT = os.path.join(ROOT, 'exports',
                      f"gemini_complement_import_audit_{os.path.splitext(FILENAME)[0].split('-')[-1]}.json")
 

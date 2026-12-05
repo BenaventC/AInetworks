@@ -29,7 +29,10 @@ records) into `enterprises` or `investors`. Cross-cutting invariants live in the
 6. Keep provenance and field-level decisions in an audit file under `exports/`.
 7. Re-run the preview after applying: a replayable import must produce zero new creations
    and zero new updates.
-8. Move applied source files to `complementIren/Archives_Iren/`; import scripts must keep a
+8. Move applied source files to the local archive folder
+   `Complement_data/complement_Iren/Archives_Iren/` (this folder is intentionally
+   **not versioned** — owner decision 2026-12-05; sources remain in git history up to
+   that date); import scripts must keep a
    read fallback to that folder so imports stay replayable after archiving.
 
 ## Tooling
