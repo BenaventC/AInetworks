@@ -17,7 +17,7 @@ Deux relations mises à jour ; les volumes des tables sont inchangés.
 **Audit local** : `exports/partnership_orphan_repair_20261206.json`.
 **Contrôles** : `PRAGMA integrity_check` valide ; violations de clés étrangères ramenées
 de 617 à 615, soit le niveau de la base avant ces changements locaux.
-**Commit** : en cours.
+**Commit** : `7f11730`.
 
 ## 2026-12-05 — Journal des modifications des entreprises
 
@@ -30,7 +30,7 @@ Les fusions identifiées sont un sous-ensemble incomplet des suppressions.
 Le serveur marque les nouvelles écritures entreprises par API `api_enterprises` ;
 les anciennes écritures non attribuées restent d'origine inconnue. Notebook exécuté
 avec le noyau `reseaux-acteurs-venv`.
-**Sauvegarde** : sans objet (nouveau notebook). **Commit** : non publié.
+**Sauvegarde** : sans objet (nouveau notebook). **Commit** : `7f11730`.
 
 ## 2026-12-05 — Fusion Cisco et Cisco Systems
 
@@ -47,7 +47,7 @@ les valeurs alternatives sont conservées dans l'audit.
 **Audit local** : `exports/cisco_merge_20261205.json`. **Contrôles** : intégrité
 SQLite valide, 1 entreprise supprimée, volumes d'investisseurs et relations inchangés,
 aperçu rejoué sans modification ; aucune nouvelle violation de clé étrangère.
-**Commit** : non publié.
+**Commit** : `7f11730`.
 
 ## 2026-12-05 — Vérification d'acquisitions du top 400
 
@@ -65,7 +65,7 @@ Les autres cas n'ont pas été modifiés sans vérification suffisante.
 **Sauvegarde** : `database_backups/database_before_top400_acquisitions_20261205.db`.
 **Contrôles** : intégrité SQLite valide, volumes inchangés, aperçu rejoué sans
 modification ; 615 violations de clés étrangères préexistantes, aucune nouvelle.
-**Commit** : non publié.
+**Commit** : `7f11730`.
 
 ## 2026-12-05 — Migration des fiches Investor vers la table investors
 
