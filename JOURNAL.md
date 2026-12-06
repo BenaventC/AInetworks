@@ -4,6 +4,69 @@ Journal de bord du projet *Réseaux d'acteurs IA*. **Toute modification de la ba
 (`database.db`) ou des notebooks d'analyse doit y être consignée** : date, objet,
 script ou méthode, volumes touchés, sauvegarde et commit associés.
 
+## 2026-12-06 — Réparation de deux relations pendantes
+
+**Objet** : base (`partnerships`)
+
+**Opération** : les relations #2804 (Datadog — Splunk) et #5022 (Zoom — Cisco)
+référençaient des fiches supprimées. Les références ont été corrigées vers Splunk
+(id 4079) et Cisco (id 1686), après vérification des fiches et validation du propriétaire.
+Deux relations mises à jour ; les volumes des tables sont inchangés.
+
+**Sauvegarde** : `database_backups/database_before_orphan_partnership_repair_20261206.db`.
+**Audit local** : `exports/partnership_orphan_repair_20261206.json`.
+**Contrôles** : `PRAGMA integrity_check` valide ; violations de clés étrangères ramenées
+de 617 à 615, soit le niveau de la base avant ces changements locaux.
+**Commit** : en cours.
+
+## 2026-12-05 — Journal des modifications des entreprises
+
+**Objet** : notebook `analyses/09_journal_modifications_entreprises.ipynb`
+
+**Opération** : analyse des modifications de champs, fiches distinctes, suppressions
+et fusions identifiables par jour UTC ; graphique dans `analyses/images/` et tableaux
+agrégés dans `analyses/exports/`, avec panneau interactif de sélection des indicateurs.
+Les fusions identifiées sont un sous-ensemble incomplet des suppressions.
+Le serveur marque les nouvelles écritures entreprises par API `api_enterprises` ;
+les anciennes écritures non attribuées restent d'origine inconnue. Notebook exécuté
+avec le noyau `reseaux-acteurs-venv`.
+**Sauvegarde** : sans objet (nouveau notebook). **Commit** : non publié.
+
+## 2026-12-05 — Fusion Cisco et Cisco Systems
+
+**Objet** : base (`enterprises`, `investors`, `partnerships`)
+
+**Opération** : `archives/manual_ops/merge_cisco_20261205.js --apply` conserve
+Cisco #1686, fusionne Cisco Systems #4900, conserve ses acquisitions et complète les
+champs compatibles ; 13 références dans d'autres entreprises et 3 références dans
+`investors` sont normalisées, et 1 relation est transférée. Les valeurs financières
+contradictoires de la fiche conservée restent inchangées faute d'arbitrage sourcé ;
+les valeurs alternatives sont conservées dans l'audit.
+
+**Sauvegarde** : `database_backups/database_before_cisco_merge_20261205.db`.
+**Audit local** : `exports/cisco_merge_20261205.json`. **Contrôles** : intégrité
+SQLite valide, 1 entreprise supprimée, volumes d'investisseurs et relations inchangés,
+aperçu rejoué sans modification ; aucune nouvelle violation de clé étrangère.
+**Commit** : non publié.
+
+## 2026-12-05 — Vérification d'acquisitions du top 400
+
+**Objet** : base (`enterprises`, `partnerships`)
+
+**Opération** : après les modifications manuelles du propriétaire sur les acquisitions
+d'Apple et Nvidia, `archives/manual_ops/propagate_top_acquisitions_20261205.js --apply`
+a corrigé les dates Beats (2014) et SkyBox Labs (2023), retiré Groq de la liste des
+acquisitions Nvidia et requalifié la relation en licence technologique. Le type
+`Subsidiary` a été renseigné pour **9 fiches** dont le contrôle est documenté : Zoox,
+Splunk, Lazada, Ele.me, UCWeb, Cainiao, Marketo, Annapurna Labs et SkyBox Labs.
+Les autres cas n'ont pas été modifiés sans vérification suffisante.
+
+**Sources et arbitrages** : audit local `exports/top400_acquisitions_propagation_20261205.json`.
+**Sauvegarde** : `database_backups/database_before_top400_acquisitions_20261205.db`.
+**Contrôles** : intégrité SQLite valide, volumes inchangés, aperçu rejoué sans
+modification ; 615 violations de clés étrangères préexistantes, aucune nouvelle.
+**Commit** : non publié.
+
 ## 2026-12-05 — Migration des fiches Investor vers la table investors
 
 **Objet** : base (`enterprises` → `investors`)

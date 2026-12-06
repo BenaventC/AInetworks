@@ -33,6 +33,10 @@ has its own specialized skill.
   to `enterprise_metrics_history` (indicator `capitalization`, unit `usd_m`).
 - Automatically imported records keep `is_validated = 3` until human validation.
 - Preserve existing values by default; replacements follow `source-arbitration`.
+- Acquisition entries may end with a parenthesized date. Match and deduplicate on the
+  entity name while preserving dates and flagging conflicts; non-date parentheses are
+  part of the name. Verify current control and entity status before setting `Subsidiary`;
+  a historical acquisition or licence alone is not proof of an existing subsidiary.
 - Every database or notebook change is journaled (see `traceability`) and published through
   `validation-publication`. The local repository and its `database.db` are the source of
   truth.

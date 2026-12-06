@@ -14,6 +14,7 @@ analyses/
 ├── 06_value_concentration.ipynb
 ├── 07_evolution_capitalisation_meta_google_nvidia.ipynb
 ├── 08_investor_network_map.ipynb
+├── 09_journal_modifications_entreprises.ipynb
 ├── utils/                  # modules Python auxiliaires importés par les notebooks
 │   ├── city_geocode.py
 │   ├── country_palette.py
@@ -35,7 +36,7 @@ ou dans `scripts/` à la racine du dépôt (maintenance de la base).
 - environnement Python avec:
 
 ```bash
-pip install pandas numpy matplotlib seaborn plotly umap-learn requests jupyter
+pip install pandas numpy matplotlib seaborn plotly umap-learn requests jupyter ipywidgets
 ```
 
 ## Notebooks
@@ -50,6 +51,7 @@ Les notebooks sont en anglais pour les titres de graphiques et suivent une struc
 - `06_value_concentration.ipynb` : concentration cumulative de la capitalisation du Top 200.
 - `07_evolution_capitalisation_meta_google_nvidia.ipynb` : évolution de capitalisation des grands acteurs technologiques.
 - `08_investor_network_map.ipynb` : graphe biparti orienté investisseurs → participations/ownership ; cartes PNG (taille = fonds gérés, couleur = zone géopolitique), exports CSV et GEXF. Une présentation Beamer dérivée est maintenue dans `latex/investor_network_beamer.tex` (logos sous `latex/assets/`).
+- `09_journal_modifications_entreprises.ipynb` : évolution quotidienne des modifications de champs, fiches distinctes, suppressions et fusions identifiables dans `change_log` ; panneau interactif de sélection des indicateurs, graphique PNG et tableaux CSV agrégés. Les fusions sont un sous-ensemble incomplet des suppressions. Les modifications `api_enterprises` proviennent de l'API (dont l'interface) ; les autres sources attribuées incluent les lots et la curation ; les sources non attribuées restent inconnues.
 
 Les livrables LaTeX/PDF (présentations, rapports) sont regroupés dans le sous-dossier `latex/` ; compiler avec deux passes `pdflatex` depuis ce dossier (les images sont lues dans `../images/`).
 

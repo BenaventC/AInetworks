@@ -1,0 +1,34 @@
+{
+  "extracted_at_utc": "2026-12-05T16:39:42+00:00",
+  "counts": {
+    "enterprises": 3958,
+    "investors": 646,
+    "partnerships": 3923,
+    "enterprise_metrics_history": 103,
+    "change_log": 16424
+  },
+  "enterprise_nonempty_fields": {
+    "description": 3857,
+    "country": 3436,
+    "sector": 3637,
+    "capitalization": 1034,
+    "funds_raised": 1028,
+    "revenue_millions": 1179,
+    "main_acquisitions": 180
+  },
+  "enterprise_validation": {
+    "0": 939,
+    "1": 12,
+    "2": 766,
+    "3": 2241
+  },
+  "integrity_check": "ok",
+  "foreign_key_violations": 617,
+  "change_log_events_by_operation": {
+    "update": 15057,
+    "delete": 913,
+    "create": 454
+  },
+  "change_log_first_day": "2026-12-01",
+  "change_log_last_day": "2026-12-05"
+}

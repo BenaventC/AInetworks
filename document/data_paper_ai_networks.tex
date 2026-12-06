@@ -1,0 +1,666 @@
+\documentclass[11pt,a4paper]{article}
+
+\usepackage[T1]{fontenc}
+\usepackage[utf8]{inputenc}
+\input{glyphtounicode}
+\pdfgentounicode=1
+\usepackage[french]{babel}
+\usepackage{lmodern}
+\usepackage{geometry}
+\usepackage{microtype}
+\usepackage{amsmath}
+\usepackage{booktabs}
+\usepackage{graphicx}
+\usepackage{longtable}
+\usepackage{array}
+\usepackage{tikz}
+\usetikzlibrary{arrows.meta,positioning,calc}
+\usepackage[hidelinks]{hyperref}
+
+\geometry{margin=2.5cm}
+\graphicspath{{./}{document/}}
+\setlength{\emergencystretch}{2em}
+
+\title{Les réseaux de relation des acteurs de l'AI\\
+\large Une approche agentique de l'OSINT}
+\author{Christophe Benavent\\
+\small Université Paris Dauphine -- PSL
+\and Bruno Chaves\\
+\small Université Paris Dauphine -- PSL}
+\date{5 décembre 2026}
+
+\begin{document}
+\maketitle
+
+\begingroup
+\renewcommand{\thefootnote}{}
+\footnotetext{\textbf{Déclaration d'usage de l'IA.} Aucun humain n'a écrit le
+code de ce projet : il a été généré par des outils d'intelligence artificielle,
+sous supervision humaine. Outils d'IA : GitHub Copilot et Google Gemini.
+Environnement technique : Python et Jupyter (pandas, NumPy, Matplotlib),
+JavaScript et Node.js/Express, SQLite, LaTeX et Beamer.
+\par\textbf{Remerciements.} Les auteurs remercient ACss-psl pour les moyens de
+calcul et l'environnement intellectuel mis à leur disposition.}
+\endgroup
+
+\begin{abstract}
+Ce data paper présente une base en construction consacrée aux acteurs de
+l'intelligence artificielle et aux relations qui les relient. Son objet n'est pas
+de dresser un inventaire exhaustif et parfaitement exact des activités de chaque
+organisation, mais de construire une représentation étayée et révisable du
+système de concurrence, d'intégration, de coopération et de propriété dans lequel
+elles sont insérées. La constitution combine recherche sur sources ouvertes,
+assistance d'agents, apports documentaires, contrôle humain et intégration
+itérative. Nous décrivons le modèle de données, les règles de rapprochement et
+d'arbitrage, les instruments de traçabilité, ainsi que l'état et les limites
+d'un instantané de travail extrait le 5 décembre 2026. Deux graphiques décrivent
+la couverture des champs et l'activité enregistrée dans le journal ; une annexe
+retrace les étapes documentées du projet. Les données constituent un instrument
+d'enquête relationnelle, non une mesure exhaustive ou une preuve indépendante de
+chaque relation.
+\end{abstract}
+
+\noindent\textbf{Mots-clés :} données relationnelles, champs de marché,
+encastrement, intelligence artificielle, agentic search, agentic OSINT,
+traçabilité, données ouvertes.
+
+\section{Introduction : observer un champ de relations}
+
+Le projet part d'une conception relationnelle des marchés. Les organisations
+ne sont pas des unités isolées dont les attributs suffiraient à expliquer les
+positions : elles agissent dans un espace structuré par d'autres acteurs, des
+ressources inégalement distribuées, des règles et des interdépendances. Cette
+perspective s'inscrit dans les travaux sur le champ économique et les marchés
+comme constructions sociales et politiques \cite{bourdieu,fligstein}, ainsi que
+dans la notion d'encastrement de l'action économique dans des relations sociales
+\cite{granovetter}. Le vocabulaire du champ souligne aussi que les positions et
+les frontières du marché sont disputées, plutôt que fixées une fois pour toutes.
+
+Dans le cas de l'intelligence artificielle, une entreprise peut simultanément
+affronter des concurrents, intégrer une autre organisation, coopérer avec des
+partenaires et dépendre d'actionnaires ou de financeurs. Les mêmes acteurs
+peuvent occuper plusieurs positions selon la relation et le moment considérés.
+Ces relations ne sont ni nécessairement symétriques, ni de même nature : une
+licence n'est pas une acquisition, une participation minoritaire n'établit pas à
+elle seule un contrôle, et une acquisition passée ne suffit pas à démontrer
+l'existence actuelle d'une filiale.
+
+La base vise donc moins une description exhaustive des activités des firmes
+qu'une idée solide, documentée et perfectible du \emph{système de relations}
+dans lequel elles sont prises, engluées ou insérées. Le réseau observé est une
+reconstruction à partir d'informations disponibles ; ce n'est ni le champ dans sa
+totalité ni une preuve que les relations non observées n'existent pas. Une
+absence de lien peut refléter un manque de données, un choix de périmètre, ou une
+relation non publique. Cette distinction est essentielle pour éviter de
+confondre l'intensité de la recherche documentaire avec la densité réelle des
+interdépendances.
+
+Le présent article documente le dispositif de production des données, plutôt
+que de défendre des résultats substantiels sur la structure du marché. Il
+précise ce que contient la base, comment elle est construite et contrôlée,
+quelles inférences elle autorise et quelles difficultés restent ouvertes.
+
+\section{Objectif, périmètre et unité d'observation}
+
+Le projet \emph{AI Networks} rassemble des organisations liées à l'écosystème de
+l'IA : producteurs de modèles et de logiciels, fournisseurs d'infrastructure,
+acteurs applicatifs, entreprises d'autres secteurs utilisant ou produisant des
+technologies pertinentes, ainsi qu'investisseurs. Les frontières sont
+pragmatiques et évolutives. Les listes initiales, les corpus thématiques, les
+recherches ciblées et les relations déjà connues ouvrent de nouvelles pistes
+d'identification \cite{repository,sources}.
+
+L'unité de base est une \emph{fiche} d'organisation ; une organisation peut
+représenter un groupe, une filiale ou, selon les conventions de résolution, une
+entité opérationnelle identifiable. Deux tables principales distinguent les
+opérateurs économiques des organisations dont l'activité principale est
+l'investissement. Il s'agit d'une règle de modélisation, non d'une propriété
+universelle : certains groupes opèrent et investissent simultanément, et les
+frontières entre personnes morales, marques et unités d'activité exigent une
+revue au cas par cas \cite{conventions}.
+
+Le corpus est construit par opportunités documentaires et enrichissement en
+boule de neige ; il ne s'agit pas d'un échantillon probabiliste ni d'un
+recensement mondial. Les acteurs visibles, les pays et les secteurs déjà
+documentés sont susceptibles d'être surreprésentés. La présence d'une fiche ou
+son degré de complétude ne prouve pas une importance économique objective.
+
+\section{Recherche agentique et OSINT : un protocole, pas un oracle}
+
+\subsection{De la recherche à la proposition de données}
+
+Nous appelons ici \emph{recherche agentique} une organisation du travail dans
+laquelle un assistant peut décomposer une question documentaire, rechercher des
+sources, proposer des rapprochements ou des valeurs, puis produire un résultat
+structuré que l'on peut examiner. L'\emph{agentic OSINT} désigne son application
+à des sources ouvertes et accessibles dans le respect de leurs conditions
+d'utilisation. Ces expressions décrivent une méthode de travail ; elles ne
+signifient pas que chaque étape est autonome, que tous les lots ont utilisé le
+même modèle ou que l'agent a accès à un registre exhaustif.
+
+La distinction entre recherche d'information et génération peut être éclairée
+par les travaux sur les systèmes combinant accès documentaire et génération
+\cite{lewis}, ainsi que sur l'alternance entre raisonnement et action
+\cite{yao}. Ces références constituent un cadre de comparaison, pas la preuve
+que le projet implémente précisément les architectures RAG ou ReAct. Une
+réponse plausible d'un modèle n'est pas une source : l'affirmation doit être
+rapprochée du document qui l'étaye, de sa date et de l'entité exacte.
+
+Le support pédagogique du projet propose notamment de demander à un agent de
+rechercher les caractéristiques et relations d'un ensemble d'entreprises, de
+produire un CSV, puis de faire corriger manuellement ce fichier avant
+intégration assistée \cite{iren}. Les lots et leurs modes de contrôle ont
+évolué ; il serait excessif d'affirmer que toutes les données ont reçu un
+contrôle humain de même profondeur. Le rôle humain porte sur la définition des
+questions, la correction, l'arbitrage et la validation ; les scripts permettent
+d'exécuter et de vérifier les transformations approuvées.
+
+\subsection{Boucle itérative}
+
+La figure~\ref{fig:cycle} reprend le processus d'enrichissement documenté dans
+le notebook statistique \cite{analyses}. La séquence n'est pas une chaîne
+linéaire unique : les lacunes découvertes après une intégration orientent de
+nouvelles recherches et de nouveaux rapprochements.
+
+\begin{figure}[htbp]
+\centering
+\begin{tikzpicture}[
+  node distance=0.8cm,
+  block/.style={draw=blue!55!black, rounded corners=3pt, fill=blue!5,
+    minimum height=1.15cm, text width=3.8cm, align=center, font=\small},
+  flow/.style={-{Stealth[length=2.4mm]}, thick, draw=blue!55!black}
+]
+  \node[block] (seed) at (0,0) {1. Constitution initiale\\multisource};
+  \node[block] (enrich) at (4.7,0) {2. Enrichissement\\en boule de neige};
+  \node[block] (clean) at (9.4,0) {3. Déduplication et\\normalisation};
+  \node[block] (search) at (9.4,-2.1) {4. Recherche ciblée\\sur les lacunes};
+  \node[block] (review) at (4.7,-2.1) {5. Revue et validation\\humaines};
+  \node[block] (store) at (0,-2.1) {6. Mise à jour\\de la base};
+  \draw[flow] (seed) -- (enrich);
+  \draw[flow] (enrich) -- (clean);
+  \draw[flow] (clean) -- (search);
+  \draw[flow] (search) -- (review);
+  \draw[flow] (review) -- (store);
+  \draw[flow] (store.west) -- ++(-0.75,0) |- ($(enrich.north)+(0,0.65)$)
+    -- (enrich.north);
+\end{tikzpicture}
+\caption{Boucle itérative de constitution et d'enrichissement. La flèche de
+retour traduit la réouverture de la recherche après intégration ; l'ordre
+effectif et le degré de validation peuvent varier selon les lots. Adapté du
+schéma d'enrichissement du notebook~01 \cite{analyses}.}
+\label{fig:cycle}
+\end{figure}
+
+\subsection{Sources et sélection des informations}
+
+Les familles documentées comprennent listes d'acteurs, références
+encyclopédiques et structurées, classements de capitalisation, rapports
+annuels, communications officielles, documents réglementaires et presse
+spécialisée \cite{sources}. Les classements servent notamment à découvrir des
+acteurs : leur inclusion dans une liste ne confirme pas à elle seule chaque
+attribut ou chaque lien de la fiche. La source primaire et datée est recherchée
+en priorité pour les événements sensibles ; des sources secondaires peuvent
+compléter ou contredire l'information.
+
+Les conventions proposent, pour documenter l'arbitrage, un score indicatif
+\(P=0{,}65F+0{,}35R\), où \(F\) représente la fiabilité et \(R\) la récence
+\cite{conventions}. La grille de ces conventions attribue à \(F\) des plages
+indicatives : 0,90--0,93 pour les sites officiels et documents réglementaires,
+0,85--0,90 pour Wikipédia et Wikidata vérifiée, 0,78--0,84 pour certaines bases
+de marché et 0,65--0,77 pour la presse et la recherche secondaire. Pour \(R\),
+elle indique 1,00 jusqu'à trois mois, 0,95 jusqu'à six mois, 0,90 jusqu'à un an,
+0,75 jusqu'à deux ans, 0,55 jusqu'à trois ans et 0,35 au-delà. Les autres cas
+ne sont pas couverts par cette grille et appellent un jugement explicite.
+
+Pour appliquer ces seuils de façon reproductible, il faut consigner la date de
+l'arbitrage, la date retenue pour le document et sa catégorie, la valeur précise
+choisie dans la plage et la raison du choix. Si la date ou la catégorie ne peut
+être établie, le score n'est pas calculé par défaut. La date de publication ne
+doit pas être confondue avec celle du fait : une source ancienne peut rester
+pertinente pour un événement historique. Les poids donnent conventionnellement
+plus de place à la fiabilité qu'à la récence ; aucune calibration empirique de
+ces valeurs n'est documentée. Ce score n'est ni une probabilité de vérité ni une
+règle dont l'application à tous les lots historiques serait attestée.
+Les valeurs existantes sont conservées par défaut ; les remplacements demandent
+une justification documentée. Quand aucune information fiable n'est
+disponible, le protocole privilégie une valeur manquante plutôt qu'une
+inférence non confirmée.
+
+\section{Structure et sémantique des données}
+
+La base est stockée dans SQLite. Le tableau~\ref{tab:schema} présente les
+principales tables et leur rôle effectif. Les listes textuelles et les
+relations structurées coexistent : elles ne constituent pas deux inventaires
+garantis identiques. Un rapprochement par nom, la résolution des variantes et
+une vérification du type de lien sont nécessaires pour reconstruire un réseau.
+
+\begin{table}[htbp]
+\centering
+\small
+\begin{tabular}{@{}p{0.32\linewidth}p{0.61\linewidth}@{}}
+\toprule
+Table & Contenu et unité de stockage \\
+\midrule
+\texttt{enterprises} & Une fiche par entité opérationnelle conservée ; attributs,
+listes de concurrents, investisseurs, acquisitions et partenaires. \\
+\texttt{investors} & Fiches d'investisseurs ; type, propriétaire, participations
+et acquisitions sous forme de champs, notamment textuels. \\
+\texttt{partnerships} & Relations entre deux identifiants d'entreprises, avec
+types, description, dates et source lorsque renseignés. \\
+\texttt{enterprise\_metrics\_history} & Observations datées par nom, indicateur,
+année, valeur et unité. \\
+\texttt{change\_log} & Événements de création et suppression d'entreprises, et
+une ligne par champ métier modifié. \\
+\bottomrule
+\end{tabular}
+\caption{Tables principales ; les champs de relations ne sont pas tous
+normalisés en arêtes.}
+\label{tab:schema}
+\end{table}
+
+\subsection{Une lecture multi-relationnelle}
+
+L'analyse peut représenter les données comme un graphe à relations typées :
+ses sommets correspondent aux entités identifiées et ses liens aux mentions de
+concurrence, de coopération, d'intégration ou de propriété. Cette formulation
+est un \emph{modèle analytique} ; la base actuelle ne fournit pas pour chaque
+arête un identifiant unique, une date, une source et un niveau de preuve
+uniformes. La concurrence et les participations apparaissent notamment dans
+des listes ; la table \texttt{partnerships} peut aussi contenir différents types
+de relation. Il faut donc expliciter les règles d'extraction, de direction et
+de déduplication avant tout calcul.
+
+La distinction entre participation et acquisition suit une convention de
+travail minoritaire/contrôle, à confirmer par les sources ; le contrôle ne doit
+pas être déduit de la seule présence d'un nom dans une liste. Les noms
+d'acquisitions peuvent être suivis d'une date entre parenthèses. Le
+rapprochement compare le nom tout en conservant la date ; des dates
+contradictoires doivent être signalées et non fusionnées silencieusement
+\cite{conventions}. L'état juridique courant et le statut d'activité sont
+distincts de l'événement historique d'acquisition.
+
+\subsection{Variables et conventions}
+
+Les montants sont exprimés en millions de dollars des États-Unis lorsque
+l'information est disponible. Capitalisation boursière, fonds levés, chiffre
+d'affaires et bénéfice ne mesurent pas la même chose et ne sont pas
+interchangeables. Le sens et la date d'observation de chaque valeur doivent
+être vérifiés ; le champ investisseur \texttt{capital\_investi} demande en
+particulier une vérification de la comparabilité entre fonds gérés et capital
+effectivement déployé. Les valeurs historiques disponibles sont séparées dans
+la table des indicateurs, mais ne constituent pas une série complète.
+
+Un vocabulaire contrôlé sectoriel maintient 56 étiquettes fines et 12 domaines
+agrégés dans l'état documenté. Les fiches peuvent porter plusieurs labels ;
+les domaines sont dérivés des labels plutôt que saisis indépendamment
+\cite{conventions}. Le protocole utilise l'anglais pour les pays et les
+descriptions d'entreprises ; les descriptions d'investisseurs font l'objet
+d'une convention distincte en français. Ces règles sont des objectifs de
+curation, non la garantie que toutes les fiches historiques sont déjà
+conformes.
+
+\section{Import, résolution et contrôle}
+
+Les imports reproductibles suivent une procédure \emph{aperçu puis
+application} : inspection de l'encodage et des colonnes ; rapprochement des
+noms et examen des ambiguïtés ; liste des créations, compléments, exclusions et
+conflits ; application transactionnelle après décision ; contrôle et rejeu de
+l'aperçu. Les compléments remplissent en principe les champs vides sans effacer
+les valeurs existantes ; les remplacements motivés suivent un arbitrage
+documenté. Les nouvelles fiches importées automatiquement sont normalement
+marquées pour revue \cite{imports}.
+
+La résolution d'entités combine clés de comparaison, alias et examen humain.
+La normalisation d'une chaîne ne démontre pas à elle seule l'identité de deux
+organisations : marque et filiale, fonds et société de gestion, ou noms voisins
+peuvent correspondre à des entités différentes. Une fusion doit préserver les
+relations, les informations complémentaires et une trace des conflits ; une
+sauvegarde préalable permet de revenir à l'état antérieur.
+
+Les contrôles documentés portent notamment sur la cohérence SQLite, les noms
+dupliqués, les labels sectoriels, les champs requis, l'encodage et le rejeu
+des scripts. Ils ne remplacent pas une validation des faits auprès des
+sources. Les états de validation de l'interface distinguent \emph{non validé},
+\emph{partiellement validé}, \emph{validé} et \emph{à revoir plus tard} ; ce
+statut s'applique à une fiche et ne certifie pas individuellement chaque
+champ.
+
+\subsection{Protocole proposé d'évaluation factuelle}
+\label{sec:audit}
+
+Pour compléter ces contrôles techniques, nous proposons un audit humain
+indépendant sur 100 fiches \emph{entreprises}. Cet audit n'a pas encore été
+réalisé ; aucun taux de précision n'est donc rapporté dans ce papier. Le
+protocole doit être arrêté avant le tirage et exécuté sur la version figée
+destinée à la publication, dont l'empreinte sera conservée.
+
+Le tirage se ferait sans remise, stratifié par les quatre niveaux de validation,
+avec allocation approximativement proportionnelle et au moins deux fiches par
+strate non vide, dans la limite de sa taille. On conserverait la graine
+aléatoire, les effectifs de population \(N_h\), les effectifs tirés \(n_h\), les
+identifiants et les probabilités d'inclusion \(n_h/N_h\). Les fiches
+d'investisseurs sont hors de ce périmètre et nécessitent un audit distinct.
+
+Pour chaque fiche tirée, le contrôle porterait sur le pays lorsqu'il est
+renseigné et sur une relation tirée aléatoirement parmi celles recensées pour
+cette fiche. Avant le tirage, une procédure versionnée devra préciser les
+champs et tables examinés, l'extraction et la déduplication des mentions, les
+relations admissibles et le traitement des références orphelines. Les fiches
+sans pays ou sans relation admissible sont comptées comme \emph{non
+applicables} pour le contrôle correspondant, non comme erreurs. Le type et la
+date du lien, ainsi que l'identité des deux entités, doivent être vérifiés.
+
+Pour chaque assertion admissible, l'évaluateur consigne le verdict
+\emph{confirmée}, \emph{contredite} ou \emph{non vérifiable}, les documents
+consultés, leurs URL ou références, dates de publication et de consultation,
+ainsi que la raison du verdict. Une absence de preuve ne vaut pas
+contradiction. Une seconde personne réexaminerait au moins 20\,\% des fiches,
+sélectionnées aléatoirement dans chaque strate lorsque possible ; les désaccords
+seraient conservés puis arbitrés. Les sources et le codage doivent permettre
+une vérification indépendante, sous réserve de leurs droits de diffusion.
+
+Les résultats seraient présentés séparément pour le pays et les relations :
+effectifs, part non applicable, part non vérifiable et part confirmée parmi les
+assertions évaluables. Les estimations globales utiliseraient les poids
+\(N_h/n_h\) et des intervalles d'incertitude à 95\,\% tenant compte de la
+stratification et du tirage par fiche. Elles décriraient la qualité des
+assertions sélectionnées par ce plan : une relation tirée par fiche ne donne
+pas directement la précision de l'ensemble des liens du réseau. Les résultats
+conditionnels aux cas vérifiables doivent être accompagnés de la part non
+vérifiable et d'une analyse de sensibilité. Comme l'origine agentique des
+valeurs historiques n'est pas toujours identifiable, cet audit ne permettrait
+pas, à lui seul, d'isoler une précision des seules extractions agentiques.
+
+\section{Traçabilité et reproductibilité}
+
+Des triggers enregistrent les créations, suppressions et modifications des
+champs métier surveillés de \texttt{enterprises}. Une modification de plusieurs
+champs produit plusieurs lignes. Le contexte permet à un script d'indiquer sa
+source et une description ; une écriture sans contexte est dite
+\texttt{unattributed}. Le dispositif ne journalise pas de façon équivalente les
+écritures dans \texttt{investors} et \texttt{partnerships} : pour ces tables,
+la traçabilité dépend des audits et du journal de bord. Le nouveau marqueur
+\texttt{api\_enterprises} distingue les écritures effectuées par l'API, y compris
+celles de l'interface ; il ne prouve pas qu'un événement provient exclusivement
+d'une action humaine dans l'interface. L'origine des événements antérieurs
+non attribués ne peut pas être reconstituée automatiquement.
+
+Les journaux, sauvegardes et audits contribuent à la relecture des opérations ;
+ils ne garantissent pas une provenance complète pour chaque valeur de la
+base. Le répertoire des sources de travail et les exports d'audit sont locaux
+et non versionnés dans l'organisation documentée au 5 décembre 2026. Leur
+disponibilité dépend donc de leur conservation séparée \cite{imports,journal}.
+Le dépôt se réclame de la licence CC BY 4.0 pour ses contenus
+\cite{repository} ; les droits et conditions des sources tierces doivent être
+vérifiés séparément avant redistribution.
+
+Le projet se rapproche de l'objectif de données retrouvables, accessibles,
+interopérables et réutilisables formulé par les principes FAIR
+\cite{wilkinson}, sans prétendre le satisfaire intégralement : identifiants
+externes, provenance systématique au niveau du fait, conservation des sources,
+version figée et publication pérenne restent des points à renforcer.
+
+\section{Description de l'instantané de travail}
+
+Les chiffres suivants décrivent l'état local interrogé le 5 décembre 2026 à
+16\,h\,39 UTC. Il comporte des modifications non publiées : ce n'est pas une
+version archivée avec identifiant pérenne. Le fichier
+\path{document/data_paper_snapshot.json} conserve les résultats agrégés de
+l'extraction ; les nombres peuvent changer lors d'une actualisation de la base.
+Ils décrivent des enregistrements et non des organisations ou liens
+indépendamment vérifiés.
+
+\begin{table}[htbp]
+\centering
+\begin{tabular}{@{}lr@{}}
+\toprule
+Table & Nombre de lignes \\
+\midrule
+Entreprises & 3\,958 \\
+Investisseurs & 646 \\
+Relations dans \texttt{partnerships} & 3\,923 \\
+Observations d'indicateurs historiques & 103 \\
+Événements dans \texttt{change\_log} & 16\,424 \\
+\bottomrule
+\end{tabular}
+\caption{Volumes de l'instantané local ; une ligne de journal n'est pas une
+fiche distincte. Les relations textuelles ne sont pas incluses dans le nombre
+de lignes de \texttt{partnerships}.}
+\label{tab:volume}
+\end{table}
+
+La figure~\ref{fig:coverage} mesure la présence des champs dans les
+3\,958 fiches entreprises. La présence signifie \texttt{non NULL} pour les
+champs numériques, et chaîne non vide pour les champs textuels ; elle ne
+garantit ni exactitude, ni fraîcheur, ni absence de valeurs génériques. En
+particulier, 180 fiches ont un champ d'acquisitions non vide, ce qui ne
+signifie pas que les autres n'ont réalisé aucune acquisition.
+
+\begin{figure}[htbp]
+\centering
+\includegraphics[width=0.92\linewidth]{data_paper_couverture.png}
+\caption{Présence de champs dans les fiches entreprises, instantané du
+5 décembre 2026 à 16\,h\,39 UTC. Les nombres au bout des barres sont les
+effectifs renseignés ; dénominateur commun : 3\,958 fiches.}
+\label{fig:coverage}
+\end{figure}
+
+Les niveaux de validation des fiches entreprises se répartissent comme suit :
+939 non validées, 12 partiellement validées, 766 validées et 2\,241 à revoir
+plus tard. Ces catégories rendent visible l'état du processus éditorial, pas
+un taux d'exactitude mesuré.
+
+Le journal contient 15\,057 modifications de champs, 454 créations et
+913 suppressions sur la période enregistrée du 1\textsuperscript{er} au
+5 décembre 2026. La figure~\ref{fig:journal} les présente par jour UTC : le
+nombre de fiches distinctes modifiées diffère du nombre de champs modifiés.
+Les suppressions comprennent notamment des fusions, nettoyages et migrations ;
+elles ne doivent pas être interprétées comme autant de disparitions d'acteurs.
+Les triggers ayant été installés en cours de projet, la série ne couvre pas
+l'ensemble de son histoire.
+
+\begin{figure}[htbp]
+\centering
+\includegraphics[width=0.90\linewidth]{data_paper_journal.png}
+\caption{Activité du journal \texttt{change\_log} : champs modifiés, fiches
+distinctes touchées et suppressions de fiches par jour UTC. Une suppression
+peut correspondre à une migration ou à une fusion ; les créations ne sont pas
+représentées. Dernier jour potentiellement incomplet.}
+\label{fig:journal}
+\end{figure}
+
+\section{Limites d'usage et perspectives}
+
+\paragraph{Intégrité et relations manquantes.}
+Dans cet instantané, \texttt{PRAGMA integrity\_check} renvoie \texttt{ok},
+mais \texttt{PRAGMA foreign\_key\_check} signale 617 violations de références
+concernant \texttt{partnerships}. Un contrôle d'intégrité physique positif ne
+prouve donc pas l'intégrité référentielle. Une vérification complémentaire à
+18\,h\,12 UTC sur la base locale, concordante avec les agrégats de l'instantané,
+dénombre 612 lignes distinctes concernées sur 3\,923, soit environ 15,6\,\%.
+Cinq de ces lignes présentent deux références invalides : les 617 violations
+ne correspondent donc pas à 617 liens distincts. La concordance des agrégats
+ne constitue toutefois pas une preuve d'identité bit à bit avec l'état extrait
+à 16\,h\,39. Les analyses de réseau doivent identifier ces lignes avant
+jointure, indiquer celles qu'elles excluent et ne pas traiter une jointure
+réussie comme une validation du contenu.
+
+La remise en état exige de déterminer, pour chaque référence absente, si
+l'entité a été fusionnée, migrée vers les investisseurs ou supprimée, puis
+d'examiner les sources et journaux avant tout rattachement. Une procédure
+traçable doit distinguer corrections certaines, cas ambigus et relations non
+résolues ; supprimer toutes les lignes orphelines fausserait le réseau. La
+normalisation des listes textuelles appelle également un modèle d'entités et
+de liens typés, des règles de déduplication et la conservation des mentions
+d'origine. Ces traitements ne sont pas encore réalisés dans l'instantané
+présenté.
+
+\paragraph{Qualité des faits.}
+Les noms, types d'entités, dates, montants et liens peuvent être incomplets,
+anciens, contradictoires ou mal rapprochés. Les sources ouvertes et les
+productions assistées par IA peuvent propager des erreurs ou des dépendances
+entre sources. Une information trouvée sur plusieurs pages n'est pas
+indépendamment corroborée si elles reprennent la même origine. Aucune mesure de
+précision, de rappel ou de représentativité n'est revendiquée ici.
+
+\paragraph{Limites analytiques.}
+Les notebooks du dépôt illustrent diverses reconstructions : réseaux de
+concurrence et d'investissement, similarité des descriptions, projections
+sectorielles et statistiques descriptives \cite{analyses}. Leurs périmètres et
+filtres diffèrent ; leurs sorties historiques ne décrivent pas nécessairement
+l'instantané de ce papier. Les positions projetées, communautés et mesures de
+centralité dépendent des choix de normalisation et des liens disponibles ; elles
+ne doivent pas être présentées comme des frontières naturelles du marché ni
+comme des effets causaux.
+
+\paragraph{Conditions de réutilisation.}
+Une réutilisation robuste exige de figer une copie identifiée de la base,
+de préciser les champs et relations retenus, leurs dates, les règles de
+résolution et le traitement des valeurs manquantes. Les extraits publiés et les
+informations personnelles éventuelles appellent une vérification des droits,
+de la nécessité et des conditions de diffusion. Le cadre de gestion des
+risques du NIST offre un point de comparaison général \cite{nist}, sans
+constituer une certification du dispositif.
+
+Les priorités méthodologiques sont la correction des références orphelines,
+la documentation des preuves et dates au niveau des relations, la distinction
+entre changement de fiche et événement économique, la conservation de
+versions figées, et une évaluation indépendante de la qualité sur un
+échantillon explicite. Ces améliorations permettraient de mieux apprécier la
+solidité de la représentation relationnelle, sans lui attribuer une
+exhaustivité qu'elle ne vise pas.
+
+\section{Disponibilité et reproduction}
+
+Le dépôt du projet est accessible à l'adresse indiquée dans la référence
+\cite{repository}. L'extraction descriptive de ce papier est produite en
+lecture seule par \path{document/generate_data_paper_figures.py} à partir de
+\path{database.db} ; elle crée les deux PNG et le fichier de synthèse JSON
+dans \path{document/}, ou dans un autre répertoire existant avec l'option
+\texttt{--output-dir}. L'absence de copie figée identifiée de l'état initial
+empêche actuellement de garantir la reproduction exacte de cet instantané.
+Actualiser les figures sur une base différente impose de réviser les chiffres,
+dates et limites rapportés dans le texte. Les cahiers d'analyse et les
+conventions fournissent des méthodes complémentaires, sous réserve de
+disposer des dépendances et des sources locales concernées.
+
+Avant soumission, le paquet de données devra comprendre une copie cohérente de
+la base, son empreinte cryptographique SHA-256, sa date d'extraction UTC, le
+schéma et le dictionnaire des variables, les scripts, les versions de leurs
+dépendances et les résultats des contrôles. Les droits de diffusion des
+documents sources et audits devront être examinés séparément. Après correction
+et documentation des références orphelines, l'audit de la
+section~\ref{sec:audit} sera réalisé sur la version retenue ; ses résultats,
+ses limites et la méthode de tirage accompagneront les données. Un dépôt
+pérenne tel que Zenodo ou Nakala pourrait alors recevoir le paquet vérifié et
+lui attribuer un identifiant citable dans une version révisée du papier. Aucun
+DOI ni dépôt pérenne n'est revendiqué à ce stade.
+
+\appendix
+\section{Chronologie documentée du projet}
+
+La chronologie ci-dessous rapproche l'historique Git disponible et le
+\path{JOURNAL.md} \cite{journal}. Elle décrit les étapes attestées, sans
+supposer que les périodes sans entrée correspondent à une absence de travail.
+Les volumes associés à des lots historiques ne sont pas ceux de l'instantané
+courant.
+
+\begin{longtable}{@{}p{0.20\linewidth}p{0.73\linewidth}@{}}
+\toprule
+Date & Étape documentée \\
+\midrule
+\endhead
+3--4 août 2026 & Initialisation du dépôt ; premières documentations de la
+méthode et de la normalisation ; ajout des analyses de similarité sémantique
+et d'alignement Procruste. \\
+\addlinespace[0.4em]
+6--14 août 2026 & Développement des cartes de concurrence et des communautés,
+normalisation sectorielle, mise en place d'une ontologie puis d'une projection
+sectorielle UMAP ; enrichissement des notebooks et des historiques de
+métriques. \\
+\addlinespace[0.4em]
+23 août--10 septembre 2026 & Ajout du niveau domaine de l'ontologie, imports
+thématiques, séparation progressive d'investisseurs et d'entreprises,
+enrichissements documentaires et contrôles de santé. \\
+\addlinespace[0.4em]
+1\textsuperscript{er}--2 décembre 2026 & Imports thématiques ; installation du
+journal SQLite ; traitement des investisseurs ; consolidation des notebooks,
+du réseau investisseurs et du journal de bord. \\
+\addlinespace[0.4em]
+2 décembre 2026 & Recalcul de la carte concurrentielle sur un corpus alors
+actualisé, réorganisation des analyses et spécialisation des règles
+opérationnelles. \\
+\addlinespace[0.4em]
+3 décembre 2026 & Compléments assistés par IA sur des fiches incomplètes,
+imports PharmaTech et défense, nouvelles migrations et qualifications
+d'investisseurs. \\
+\addlinespace[0.4em]
+4 décembre 2026 & Revue de fiches, compléments concurrentiels, import CRM,
+migrations d'investisseurs et opérations de déduplication et de normalisation
+sectorielle. \\
+\addlinespace[0.4em]
+5 décembre 2026 & Enrichissement du cœur financier, évolution des analyses
+descriptives, réorganisation locale des sources et audits ; nouvelle migration
+d'investisseurs ; revue ciblée des acquisitions, puis fusion Cisco et Cisco
+Systems. Ajout d'une analyse du journal. \\
+\bottomrule
+\end{longtable}
+
+\begin{thebibliography}{99}
+\bibitem{bourdieu} Bourdieu, P. (1997).
+« Le champ économique ». \emph{Actes de la recherche en sciences sociales},
+119, 48--66. \url{https://www.persee.fr/doc/arss_0335-5322_1997_num_119_1_3229}.
+
+\bibitem{granovetter} Granovetter, M. (1985).
+« Economic Action and Social Structure: The Problem of Embeddedness ».
+\emph{American Journal of Sociology}, 91(3), 481--510.
+\url{https://doi.org/10.1086/228311}.
+
+\bibitem{fligstein} Fligstein, N. (1996).
+« Markets as Politics: A Political-Cultural Approach to Market Institutions ».
+\emph{American Sociological Review}, 61(4), 656--673.
+\url{https://doi.org/10.2307/2096398}.
+
+\bibitem{yao} Yao, S. et al. (2023).
+« ReAct: Synergizing Reasoning and Acting in Language Models ».
+\emph{International Conference on Learning Representations}.
+\url{https://arxiv.org/abs/2210.03629}.
+
+\bibitem{lewis} Lewis, P. et al. (2020).
+« Retrieval-Augmented Generation for Knowledge-Intensive NLP Tasks ».
+\emph{Advances in Neural Information Processing Systems}.
+\url{https://arxiv.org/abs/2005.11401}.
+
+\bibitem{wilkinson} Wilkinson, M. D. et al. (2016).
+« The FAIR Guiding Principles for scientific data management and stewardship ».
+\emph{Scientific Data}, 3, 160018.
+\url{https://doi.org/10.1038/sdata.2016.18}.
+
+\bibitem{nist} NIST (2023). \emph{Artificial Intelligence Risk Management
+Framework (AI RMF 1.0)}. \url{https://doi.org/10.6028/NIST.AI.100-1}.
+
+\bibitem{repository} Projet AI Networks. Dépôt, README et licence CC BY 4.0.
+\url{https://github.com/BenaventC/AInetworks}. État local consulté le
+5 décembre 2026 ; les changements en cours ne sont pas nécessairement publiés.
+
+\bibitem{sources} Projet AI Networks. \path{SOURCES.md}, état local du
+5 décembre 2026.
+
+\bibitem{conventions} Projet AI Networks. \path{conventions.md} et
+\path{public/sector_ontology.csv}, état local du 5 décembre 2026.
+
+\bibitem{imports} Projet AI Networks. \path{scripts/README.md} et règles
+\path{.github/skills/data-import/SKILL.md}, état local du 5 décembre 2026.
+
+\bibitem{analyses} Projet AI Networks. \path{analyses/README.md} et
+\path{analyses/01_statistiques_entreprises.ipynb}, état local du
+5 décembre 2026.
+
+\bibitem{journal} Projet AI Networks. \path{JOURNAL.md} et historique Git,
+état local du 5 décembre 2026.
+
+\bibitem{iren} Benavent. \emph{AI Networks, IREN 2027}, support pédagogique,
+\path{document/Iren 2027 ai networks.pdf}, pages 3--6.
+\end{thebibliography}
+
+\end{document}

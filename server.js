@@ -4,6 +4,7 @@ const cors = require('cors');
 const bodyParser = require('body-parser');
 const path = require('path');
 const fs = require('fs');
+const { runAttributed } = require('./scripts/lib/attributed_write');
 
 const app = express();
 const dbPath = path.join(__dirname, 'database.db');
@@ -1826,7 +1827,7 @@ app.post('/api/enterprises', (req, res) => {
     return res.status(400).json({ error: 'Le nom est requis' });
   }
 
-  db.run(
+  runAttributed(dbPath,
     `INSERT INTO enterprises (name, sector, sector_domains, organization_type, country, headquarter_city, founded_year, company_status, end_year, end_reason, description, website, logo_url, capitalization, funds_raised, revenue_millions, profit_millions, rd_expenses_millions, capex_millions, employees_count, community_size, community_unit, main_investors, main_competitors, participation, main_acquisitions, key_resources, strategic_partnerships, is_validated) 
      VALUES (?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?)`,
     [
@@ -1926,7 +1927,7 @@ app.put('/api/enterprises/:id', (req, res) => {
       return res.status(404).json({ error: 'Entreprise non trouvée' });
     }
 
-    db.run(
+    runAttributed(dbPath,
       `UPDATE enterprises 
       SET name = ?, sector = ?, sector_domains = ?, organization_type = ?, country = ?, headquarter_city = ?, founded_year = ?, company_status = ?, end_year = ?, end_reason = ?, description = ?, website = ?, logo_url = ?, capitalization = ?, funds_raised = ?, revenue_millions = ?, profit_millions = ?, rd_expenses_millions = ?, capex_millions = ?, employees_count = ?, community_size = ?, community_unit = ?, main_investors = ?, main_competitors = ?, participation = ?, main_acquisitions = ?, key_resources = ?, strategic_partnerships = ?, is_validated = ?, updated_at = CURRENT_TIMESTAMP
        WHERE id = ?`,
@@ -2003,7 +2004,7 @@ app.patch('/api/enterprises/:id/validation', (req, res) => {
     return res.status(400).json({ error: 'Le champ is_validated doit etre un niveau 0, 1, 2 ou 3' });
   }
 
-  db.run(
+  runAttributed(dbPath,
     `UPDATE enterprises
      SET is_validated = ?, updated_at = CURRENT_TIMESTAMP
      WHERE id = ?`,
@@ -2022,7 +2023,7 @@ app.patch('/api/enterprises/:id/validation', (req, res) => {
 
 // Supprimer une entreprise
 app.delete('/api/enterprises/:id', (req, res) => {
-  db.run('DELETE FROM enterprises WHERE id = ?', [req.params.id], function(err) {
+  runAttributed(dbPath, 'DELETE FROM enterprises WHERE id = ?', [req.params.id], function(err) {
     if (err) {
       res.status(500).json({ error: err.message });
     } else if (this.changes === 0) {

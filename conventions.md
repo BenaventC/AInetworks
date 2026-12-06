@@ -51,6 +51,20 @@ Le projet distingue deux tables distinctes :
 
 - `Z.AI` est l'entité de référence pour `Zhipu AI`, `Zhipu`, `Z.ai`, `Z AI` et variantes orthographiques.
 
+### 1.7 Acquisitions : noms, dates et statut des cibles
+
+- Dans `enterprises.main_acquisitions` et `investors.acquisitions`, une acquisition
+  peut être suivie de sa date entre parenthèses, par exemple `Shazam (2018)` ou
+  `WaveOne (Mars 2023)`. La date fait partie de l'information à conserver.
+- Pour la recherche de correspondances et la déduplication, comparer le nom séparément
+  de la date, sans confondre une parenthèse non datée avec une date. Garder la date
+  lors de la normalisation ; conserver et signaler les dates contradictoires pour revue.
+- Une acquisition historique ne prouve pas à elle seule qu'une société est toujours
+  une filiale. Ne passer `organization_type` à `Subsidiary` qu'après vérification du
+  contrôle et du statut actuel ; distinguer filiale, absorption, licence et participation.
+- Le statut de cycle de vie (`company_status`, `end_year`, `end_reason`) est distinct
+  de `organization_type` : ne pas déduire une date de fin de la seule date d'acquisition.
+
 ---
 
 ## 2. Table `investors` — Définitions et Champs

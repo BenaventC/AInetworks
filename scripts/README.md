@@ -4,7 +4,7 @@ Outils récurrents et maintenus. Toute opération ponctuelle déjà exécutée e
 
 ## Module partagé `lib/`
 
-Les scripts s'appuient sur quatre modules communs plutôt que de redupliquer leur socle technique :
+Les scripts et le serveur s'appuient sur des modules communs plutôt que de redupliquer leur socle technique :
 
 | Module | Rôle |
 |--------|------|
@@ -12,6 +12,11 @@ Les scripts s'appuient sur quatre modules communs plutôt que de redupliquer leu
 | `lib/ontology.js` | Lecture unique de `public/sector_ontology.csv` avec parseur CSV gérant les champs entre guillemets, validation de l'en-tête, dérivation des domaines |
 | `lib/text.js` | Clés de comparaison de noms, suppression des diacritiques, découpage et recomposition des listes séparées par virgules |
 | `lib/report.js` | Affichage uniforme aperçu / application et écriture des audits JSON sous `exports/` |
+| `lib/attributed_write.js` | Écritures entreprises de l'API en transaction, attribuées à `api_enterprises` dans le journal ; nécessite `change_log_context` installé par `setup_change_log.py` |
+
+Le marqueur `api_enterprises` inclut les écritures depuis l'interface et celles d'autres
+clients de l'API. Les anciens événements `unattributed` ne peuvent pas être attribués
+rétroactivement ; les scripts de traitement renseignent leur propre contexte.
 
 ## Scripts disponibles
 
@@ -31,6 +36,7 @@ Les scripts s'appuient sur quatre modules communs plutôt que de redupliquer leu
 | `normalize_geo_english.js` | oui | Harmonise `country` et `headquarter_city` en anglais, convertit les placeholders en `NULL`. |
 | `infer_country_from_description.js` | oui | Déduit le pays manquant à partir de la description et de la ville. |
 | `normalize_all_entity_lists.js` | oui | Aligne les listes d'entités sur les noms canoniques de la table `enterprises`. |
+| `audit_top_acquisitions.js` | non | Audite les acquisitions renseignées des 400 premières entreprises selon le score de l'interface ; correspondances et dates contradictoires dans `exports/top400_acquisitions_audit.json` et `.csv`. |
 | `normalize_competitor_names.js` | oui | Déduplique et normalise `main_competitors`. |
 | `migrate_investors_from_enterprises.js` | oui | Déplace vers `investors` les fiches dont l'activité principale est de déployer du capital, en reportant les citations dans `participations`. Option `--ids` pour les cas hors `organization_type = 'Investor'`. |
 | `import_af_complements.js` | oui | Importe un ou plusieurs CSV passés avec `--source`, ignore les sources identiques et écrit un audit sous `exports/`. |

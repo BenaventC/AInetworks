@@ -1,4 +1,5 @@
 const sqlite3 = require('sqlite3').verbose();
+const { acquisitionKey, normalizeAcquisitions } = require('./lib/acquisitions');
 
 const APPLY = process.argv.includes('--apply');
 const DB_PATH = require('./lib/db').DB_PATH;
@@ -31,15 +32,22 @@ function buildCanonicalMap(db) {
       }
 
       const map = new Map();
+      const acquisitionMap = new Map();
       rows.forEach((row) => {
         const key = normalizeKey(row.name);
         const baseName = row.name.replace(/\s*\([^)]*\)/g, '').trim();
         if (!map.has(key)) {
           map.set(key, baseName);
         }
+        const acquisitionNameKey = acquisitionKey(row.name);
+        if (acquisitionMap.has(acquisitionNameKey)) {
+          acquisitionMap.set(acquisitionNameKey, null);
+        } else {
+          acquisitionMap.set(acquisitionNameKey, row.name);
+        }
       });
 
-      resolve(map);
+      resolve({ map, acquisitionMap });
     });
   });
 }
@@ -72,7 +80,7 @@ async function main() {
   const db = new sqlite3.Database(DB_PATH);
 
   console.log('Building canonical name map from enterprises table...');
-  const canonicalMap = await buildCanonicalMap(db);
+  const { map: canonicalMap, acquisitionMap } = await buildCanonicalMap(db);
   console.log(`Canonical names: ${canonicalMap.size}`);
 
   const fieldSelectClauses = FIELDS_TO_NORMALIZE.map(field => field).join(', ');
@@ -95,7 +103,9 @@ async function main() {
         FIELDS_TO_NORMALIZE.forEach((field) => {
           const original = row[field];
           if (original && original.trim() !== '') {
-            const normalized = normalizeEntityList(original, canonicalMap);
+            const normalized = field === 'main_acquisitions'
+              ? normalizeAcquisitions(original, acquisitionMap)
+              : normalizeEntityList(original, canonicalMap);
             if (normalized !== original) {
               changes[field] = { from: original, to: normalized };
               hasChanges = true;

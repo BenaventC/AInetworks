@@ -22,6 +22,9 @@ cases with `conventions.md` before writing.
 - Language exception: `investors.description` is maintained in **French** (owner decision,
   2026-12). All other fields follow the English convention.
 - Record `capitalization` only for listed entities.
+- In `acquisitions`, preserve parenthesized dates when normalizing or deduplicating
+  names; flag conflicting dates. A historical acquisition alone does not establish
+  that an enterprise is currently a subsidiary: verify current control and status.
 
 ## Migration and Merging
 
