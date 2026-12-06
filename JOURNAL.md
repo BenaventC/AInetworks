@@ -4,6 +4,43 @@ Journal de bord du projet *Réseaux d'acteurs IA*. **Toute modification de la ba
 (`database.db`) ou des notebooks d'analyse doit y être consignée** : date, objet,
 script ou méthode, volumes touchés, sauvegarde et commit associés.
 
+## 2026-12-06 — Triage en lecture seule des références orphelines
+
+**Objet** : clés étrangères de `partnerships` vers `enterprises`.
+
+**Opération** : examen de 615 références manquantes réparties sur 610 lignes de
+partenariat et 432 IDs distincts. Six correspondances exactes ou normalisées
+avec des fiches actuelles restent des candidates, mais leurs suppressions sont
+journalisées comme `unattributed` et les relations ne portent pas de source
+suffisante pour justifier une réaffectation. Les neuf lignes orphelines avec
+description ou source ont également été examinées ; aucune ne permet une
+correction univoque et fiable. Aucune écriture n'a été effectuée ; les
+violations préexistantes sont conservées.
+
+**Sauvegarde** : sans objet (audit en lecture seule).
+**Commit** : publication de cette entrée sous le message
+`Record v0.1 audit sample preparation`.
+
+## 2026-12-06 — Tirage préparatoire de l'audit factuel v0.1
+
+**Objet** : échantillon de 100 fiches entreprises pour l'audit factuel.
+
+**Opération** : tirage sans remise, stratifié par `is_validated`, graine
+`20261206` et allocation 24/2/19/55 pour les strates 0/1/2/3. Le périmètre
+retenu couvre le pays renseigné et une relation aléatoire de la table
+`partnerships` ; les listes relationnelles textuelles sont exclues. L'échantillon
+contient 90 pays renseignés, 52 relations admissibles et 4 relations à
+extrémité orpheline. La vérification factuelle reste à faire ; aucun taux de
+précision n'est rapporté. La base n'a pas été modifiée.
+
+**Snapshot** : tag `data-paper-v0.1`, empreinte SHA-256
+`e8136cd9f4110097460e90e7cc434c728eb6af68525d6aaaf183593d37e32571`.
+**Fichiers locaux non versionnés** :
+`exports/audit_100_fiches_v0.1_20261206.csv` et
+`exports/audit_100_fiches_v0.1_manifest_20261206.json`.
+**Commit** : publication de cette entrée sous le message
+`Record v0.1 audit sample preparation`.
+
 ## 2026-12-06 — Empreinte et gel Git du data paper 0.1
 
 **Objet** : `database.db`, `document/data_paper_ai_networks.tex` et livrables.
@@ -18,7 +55,7 @@ valide ; les 615 violations de clés étrangères préexistantes demeurent.
 **Sauvegarde** : sans objet (aucune écriture dans la base).
 **Fichiers** : script de génération, source et PDF du papier, snapshot JSON et
 deux figures.
-**Commit** : à publier avec le tag `data-paper-v0.1`.
+**Commit** : `320333b`, identifié par le tag `data-paper-v0.1`.
 
 ## 2026-12-06 — Data paper, version 0.1
 
@@ -37,7 +74,8 @@ après la section 3 ; la version reste 0.1. PDF compilé deux fois avec
 `document/data_paper_snapshot.json`, `document/data_paper_couverture.png` et
 `document/data_paper_journal.png`.
 **Sauvegarde** : sans objet (document et figures).
-**Commit** : non committé.
+**Commits** : `76d565f` (publication initiale) et `f6745f2` (transition après
+la section 3).
 
 ## 2026-12-06 — Import complémentaire des entreprises allemandes
 
