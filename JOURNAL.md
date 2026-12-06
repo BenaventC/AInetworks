@@ -4,6 +4,15 @@ Journal de bord du projet *Réseaux d'acteurs IA*. **Toute modification de la ba
 (`database.db`) ou des notebooks d'analyse doit y être consignée** : date, objet,
 script ou méthode, volumes touchés, sauvegarde et commit associés.
 
+## 2026-12-06 — Exécution manuelle de la carte investisseurs
+
+**Objet** : notebook `analyses/08_investor_network_map.ipynb`
+
+**Opération** : exécution manuelle des 17 cellules de code, sans erreur. Aucun code ni
+résultat n'a changé ; le nom d'affichage du noyau a été actualisé de `Python 3` vers
+`.venv (3.12.1)`.
+**Sauvegarde** : sans objet. **Commit** : en cours.
+
 ## 2026-12-06 — Réparation de deux relations pendantes
 
 **Objet** : base (`partnerships`)
