@@ -11,7 +11,7 @@ script ou méthode, volumes touchés, sauvegarde et commit associés.
 **Opération** : exécution manuelle des 17 cellules de code, sans erreur. Aucun code ni
 résultat n'a changé ; le nom d'affichage du noyau a été actualisé de `Python 3` vers
 `.venv (3.12.1)`.
-**Sauvegarde** : sans objet. **Commit** : en cours.
+**Sauvegarde** : sans objet. **Commit** : `4772a54`.
 
 ## 2026-12-06 — Réparation de deux relations pendantes
 
