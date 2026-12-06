@@ -13,8 +13,9 @@ actualisés depuis l'extraction en lecture seule de
 `document/generate_data_paper_figures.py` à 17:49 UTC. L'instantané comprend
 3 969 entreprises, 646 investisseurs, 3 923 partenariats et 17 386 événements
 de journal. Le contrôle compte 615 violations de clés étrangères touchant
-610 lignes distinctes. PDF compilé deux fois avec `pdflatex` (10 pages, sans
-erreur ni référence non résolue).
+610 lignes distinctes. Une transition de deux phrases a ensuite été ajoutée
+après la section 3 ; la version reste 0.1. PDF compilé deux fois avec
+`pdflatex` (10 pages, sans erreur ni référence non résolue).
 
 **Fichiers générés** : `document/data_paper_ai_networks.pdf`,
 `document/data_paper_snapshot.json`, `document/data_paper_couverture.png` et
