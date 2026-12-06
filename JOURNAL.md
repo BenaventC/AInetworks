@@ -4,6 +4,20 @@ Journal de bord du projet *Réseaux d'acteurs IA*. **Toute modification de la ba
 (`database.db`), des notebooks d'analyse ou du data paper doit y être consignée** :
 date, objet, script ou méthode, volumes touchés, sauvegarde et commit associés.
 
+## 2026-12-06 — Références aux sciences des réseaux
+
+**Objet** : fondements de la représentation relationnelle.
+
+**Opération** : ajout, dans l'introduction théorique, d'un paragraphe sur
+l'apport de Watts (2004) aux concepts de structure et de dynamique des réseaux,
+et de Snijders (2011) aux modèles statistiques des dépendances entre liens
+(réciprocité, homophilie, transitivité). Les références vérifiées sont
+reproduites dans les versions française et anglaise ; les deux PDF ont été
+recompilés en deux passes. La base n'a pas été modifiée.
+
+**Sauvegarde** : sans objet (aucune écriture en base).
+**Commit** : publication sous le message `Add Watts and Snijders citations`.
+
 ## 2026-12-06 — Clarification de l'approche OSINT récursive
 
 **Objet** : titre et introduction de la section OSINT du data paper.
