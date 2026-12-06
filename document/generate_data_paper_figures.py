@@ -86,49 +86,95 @@ daily = daily.join(deletions, how="outer").fillna(0).sort_index()
 if not log.empty:
     daily = daily.reindex(pd.date_range(log["day"].min(), log["day"].max(), freq="D"), fill_value=0)
 
-labels = {
-    "description": "Description",
-    "country": "Pays",
-    "sector": "Secteur",
-    "capitalization": "Capitalisation",
-    "funds_raised": "Fonds levés",
-    "revenue_millions": "Chiffre d'affaires",
-    "main_acquisitions": "Acquisitions",
+figure_text = {
+    "fr": {
+        "coverage_labels": {
+            "description": "Description",
+            "country": "Pays",
+            "sector": "Secteur",
+            "capitalization": "Capitalisation",
+            "funds_raised": "Fonds levés",
+            "revenue_millions": "Chiffre d'affaires",
+            "main_acquisitions": "Acquisitions",
+        },
+        "coverage_axis": "Fiches renseignées (%)",
+        "coverage_title": "Couverture des fiches entreprises",
+        "empty_log": "Aucun événement enregistré",
+        "field_updates": "Modifications de champs",
+        "distinct_updates": "Fiches distinctes modifiées",
+        "deletions": "Suppressions de fiches",
+        "log_title": "Activité du journal des entreprises",
+        "count": "Nombre",
+        "date": "Date (UTC)",
+        "date_format": "%d/%m/%Y",
+        "coverage_file": "data_paper_couverture.png",
+        "log_file": "data_paper_journal.png",
+    },
+    "en": {
+        "coverage_labels": {
+            "description": "Description",
+            "country": "Country",
+            "sector": "Sector",
+            "capitalization": "Market capitalization",
+            "funds_raised": "Funds raised",
+            "revenue_millions": "Revenue",
+            "main_acquisitions": "Acquisitions",
+        },
+        "coverage_axis": "Records with data (%)",
+        "coverage_title": "Enterprise record coverage",
+        "empty_log": "No events recorded",
+        "field_updates": "Field updates",
+        "distinct_updates": "Distinct enterprises updated",
+        "deletions": "Enterprise deletions",
+        "log_title": "Enterprise change-log activity",
+        "count": "Count",
+        "date": "Date (UTC)",
+        "date_format": "%Y-%m-%d",
+        "coverage_file": "data_paper_coverage_en.png",
+        "log_file": "data_paper_journal_en.png",
+    },
 }
-fig, ax = plt.subplots(figsize=(8, 4.7), layout="constrained")
-values = [coverage[key] for key in labels]
-percentages = [value * 100 / counts["enterprises"] for value in values]
-bars = ax.barh(list(labels.values()), percentages, color="#3574a3")
-ax.bar_label(bars, labels=[f"{value:,}".replace(",", " ") for value in values], padding=3)
-ax.set(xlabel="Fiches renseignées (%)", xlim=(0, 110), title="Couverture des fiches entreprises")
-ax.invert_yaxis()
-ax.grid(axis="x", alpha=0.25)
-ax.set_axisbelow(True)
-fig.savefig(DOCUMENT / "data_paper_couverture.png", dpi=180)
-plt.close(fig)
 
-fig, (ax_updates, ax_deletions) = plt.subplots(
-    2, 1, figsize=(8, 5.5), sharex=True, layout="constrained"
-)
-if daily.empty:
-    ax_updates.text(0.5, 0.5, "Aucun événement enregistré", ha="center", transform=ax_updates.transAxes)
-else:
-    ax_updates.plot(daily.index, daily["field_changes"], label="Modifications de champs", color="#2563eb")
-    ax_updates.plot(daily.index, daily["modified_enterprises"], label="Fiches distinctes modifiées", color="#ea580c")
-    ax_deletions.plot(daily.index, daily["deletions"], label="Suppressions de fiches", color="#dc2626")
-    locator = mdates.AutoDateLocator(minticks=3, maxticks=8)
-    ax_deletions.xaxis.set_major_locator(locator)
-    ax_deletions.xaxis.set_major_formatter(mdates.DateFormatter("%d/%m/%Y", tz=timezone.utc))
-    ax_deletions.tick_params(axis="x", labelrotation=25)
-    ax_updates.legend()
-    ax_deletions.legend()
-ax_updates.set(title="Activité du journal des entreprises", ylabel="Nombre")
-ax_deletions.set(xlabel="Date (UTC)", ylabel="Nombre")
-for ax in (ax_updates, ax_deletions):
-    ax.set_ylim(bottom=0)
-    ax.grid(axis="y", alpha=0.25)
-fig.savefig(DOCUMENT / "data_paper_journal.png", dpi=180)
-plt.close(fig)
+for text in figure_text.values():
+    labels = text["coverage_labels"]
+    values = [coverage[key] for key in labels]
+    percentages = [value * 100 / counts["enterprises"] for value in values]
+    fig, ax = plt.subplots(figsize=(8, 4.7), layout="constrained")
+    bars = ax.barh(list(labels.values()), percentages, color="#3574a3")
+    ax.bar_label(bars, labels=[f"{value:,}".replace(",", " ") for value in values], padding=3)
+    ax.set(xlabel=text["coverage_axis"], xlim=(0, 110), title=text["coverage_title"])
+    ax.invert_yaxis()
+    ax.grid(axis="x", alpha=0.25)
+    ax.set_axisbelow(True)
+    fig.savefig(DOCUMENT / text["coverage_file"], dpi=180)
+    plt.close(fig)
+
+    fig, (ax_updates, ax_deletions) = plt.subplots(
+        2, 1, figsize=(8, 5.5), sharex=True, layout="constrained"
+    )
+    if daily.empty:
+        ax_updates.text(0.5, 0.5, text["empty_log"], ha="center", transform=ax_updates.transAxes)
+    else:
+        ax_updates.plot(daily.index, daily["field_changes"], label=text["field_updates"], color="#2563eb")
+        ax_updates.plot(
+            daily.index, daily["modified_enterprises"], label=text["distinct_updates"], color="#ea580c"
+        )
+        ax_deletions.plot(daily.index, daily["deletions"], label=text["deletions"], color="#dc2626")
+        locator = mdates.AutoDateLocator(minticks=3, maxticks=8)
+        ax_deletions.xaxis.set_major_locator(locator)
+        ax_deletions.xaxis.set_major_formatter(
+            mdates.DateFormatter(text["date_format"], tz=timezone.utc)
+        )
+        ax_deletions.tick_params(axis="x", labelrotation=25)
+        ax_updates.legend()
+        ax_deletions.legend()
+    ax_updates.set(title=text["log_title"], ylabel=text["count"])
+    ax_deletions.set(xlabel=text["date"], ylabel=text["count"])
+    for ax in (ax_updates, ax_deletions):
+        ax.set_ylim(bottom=0)
+        ax.grid(axis="y", alpha=0.25)
+    fig.savefig(DOCUMENT / text["log_file"], dpi=180)
+    plt.close(fig)
 
 snapshot = {
     "paper_version": PAPER_VERSION,

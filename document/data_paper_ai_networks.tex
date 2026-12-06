@@ -15,13 +15,15 @@
 \usepackage{array}
 \usepackage{tikz}
 \usetikzlibrary{arrows.meta,positioning,calc}
+\usepackage[round,authoryear,sort]{natbib}
 \usepackage[hidelinks]{hyperref}
 
 \geometry{margin=2.5cm}
 \graphicspath{{./}{document/}}
 \setlength{\emergencystretch}{2em}
+\setlength{\bibhang}{1.27cm}
 
-\title{Les réseaux de relation des acteurs de l'AI\\
+\title{Les réseaux relationnels des acteurs de l'IA\\
 \large Une approche agentique de l'OSINT}
 \author{Christophe Benavent\\
 \small Université Paris Dauphine -- PSL
@@ -71,9 +73,9 @@ ne sont pas des unités isolées dont les attributs suffiraient à expliquer les
 positions : elles agissent dans un espace structuré par d'autres acteurs, des
 ressources inégalement distribuées, des règles et des interdépendances. Cette
 perspective s'inscrit dans les travaux sur le champ économique et les marchés
-comme constructions sociales et politiques \cite{bourdieu,fligstein}, ainsi que
+comme constructions sociales et politiques \citep{bourdieu,fligstein}, ainsi que
 dans la notion d'encastrement de l'action économique dans des relations sociales
-\cite{granovetter}. Le vocabulaire du champ souligne aussi que les positions et
+\citep{granovetter}. Le vocabulaire du champ souligne aussi que les positions et
 les frontières du marché sont disputées, plutôt que fixées une fois pour toutes.
 
 Dans le cas de l'intelligence artificielle, une entreprise peut simultanément
@@ -108,7 +110,7 @@ acteurs applicatifs, entreprises d'autres secteurs utilisant ou produisant des
 technologies pertinentes, ainsi qu'investisseurs. Les frontières sont
 pragmatiques et évolutives. Les listes initiales, les corpus thématiques, les
 recherches ciblées et les relations déjà connues ouvrent de nouvelles pistes
-d'identification \cite{repository,sources}.
+d'identification \citep{repository,sources}.
 
 L'unité de base est une \emph{fiche} d'organisation ; une organisation peut
 représenter un groupe, une filiale ou, selon les conventions de résolution, une
@@ -117,7 +119,7 @@ opérateurs économiques des organisations dont l'activité principale est
 l'investissement. Il s'agit d'une règle de modélisation, non d'une propriété
 universelle : certains groupes opèrent et investissent simultanément, et les
 frontières entre personnes morales, marques et unités d'activité exigent une
-revue au cas par cas \cite{conventions}.
+revue au cas par cas \citep{conventions}.
 
 Le corpus est construit par opportunités documentaires et enrichissement en
 boule de neige ; il ne s'agit pas d'un échantillon probabiliste ni d'un
@@ -126,6 +128,15 @@ documentés sont susceptibles d'être surreprésentés. La présence d'une fiche
 son degré de complétude ne prouve pas une importance économique objective.
 
 \section{Recherche agentique et OSINT : un protocole, pas un oracle}
+
+Cette section situe l'OSINT dans le prolongement de l'intelligence économique
+et décrit la recherche sur sources ouvertes comme un processus structuré
+\citep{martre,williamsblum}. Le support pédagogique du projet présente
+l'approche initiale. À la date de cet instantané, le traitement est davantage
+systématisé ; le porteur du projet estime que l'échelle de traitement par lot
+a été multipliée par environ 30. Les valeurs de référence nécessaires au
+recalcul de ce facteur ne sont pas conservées : il s'agit d'une estimation
+d'auteur, non d'un résultat mesuré dans cet article.
 
 \subsection{De la recherche à la proposition de données}
 
@@ -140,25 +151,25 @@ même modèle ou que l'agent a accès à un registre exhaustif.
 
 La distinction entre recherche d'information et génération peut être éclairée
 par les travaux sur les systèmes combinant accès documentaire et génération
-\cite{lewis}, ainsi que sur l'alternance entre raisonnement et action
-\cite{yao}. Ces références constituent un cadre de comparaison, pas la preuve
+\citep{lewis}, ainsi que sur l'alternance entre raisonnement et action
+\citep{yao}. Ces références constituent un cadre de comparaison, pas la preuve
 que le projet implémente précisément les architectures RAG ou ReAct. Une
 réponse plausible d'un modèle n'est pas une source : l'affirmation doit être
 rapprochée du document qui l'étaye, de sa date et de l'entité exacte.
 
-Le support pédagogique du projet propose notamment de demander à un agent de
-rechercher les caractéristiques et relations d'un ensemble d'entreprises, de
-produire un CSV, puis de faire corriger manuellement ce fichier avant
-intégration assistée \cite{iren}. Les lots et leurs modes de contrôle ont
-évolué ; il serait excessif d'affirmer que toutes les données ont reçu un
-contrôle humain de même profondeur. Le rôle humain porte sur la définition des
-questions, la correction, l'arbitrage et la validation ; les scripts permettent
-d'exécuter et de vérifier les transformations approuvées.
+Le support pédagogique décrit notamment la démarche initiale : demander à un
+agent de rechercher des caractéristiques et relations, puis faire corriger un
+CSV avant intégration assistée \citep[pp. 3--6]{iren}. Il ne décrit pas à lui
+seul le processus actuel. Les lots et leurs modes de contrôle ont évolué ; il
+serait excessif d'affirmer que toutes les données ont reçu un contrôle humain
+de même profondeur. Le rôle humain porte sur la définition des questions, la
+correction, l'arbitrage et la validation ; les scripts permettent d'exécuter
+et de vérifier les transformations approuvées.
 
 \subsection{Boucle itérative}
 
 La figure~\ref{fig:cycle} reprend le processus d'enrichissement documenté dans
-le notebook statistique \cite{analyses}. La séquence n'est pas une chaîne
+le notebook statistique \citep{analysisnotebook}. La séquence n'est pas une chaîne
 linéaire unique : les lacunes découvertes après une intégration orientent de
 nouvelles recherches et de nouveaux rapprochements.
 
@@ -187,7 +198,7 @@ nouvelles recherches et de nouveaux rapprochements.
 \caption{Boucle itérative de constitution et d'enrichissement. La flèche de
 retour traduit la réouverture de la recherche après intégration ; l'ordre
 effectif et le degré de validation peuvent varier selon les lots. Adapté du
-schéma d'enrichissement du notebook~01 \cite{analyses}.}
+schéma d'enrichissement du notebook~01 \citep{analysisnotebook}.}
 \label{fig:cycle}
 \end{figure}
 
@@ -196,7 +207,7 @@ schéma d'enrichissement du notebook~01 \cite{analyses}.}
 Les familles documentées comprennent listes d'acteurs, références
 encyclopédiques et structurées, classements de capitalisation, rapports
 annuels, communications officielles, documents réglementaires et presse
-spécialisée \cite{sources}. Les classements servent notamment à découvrir des
+spécialisée \citep{sources}. Les classements servent notamment à découvrir des
 acteurs : leur inclusion dans une liste ne confirme pas à elle seule chaque
 attribut ou chaque lien de la fiche. La source primaire et datée est recherchée
 en priorité pour les événements sensibles ; des sources secondaires peuvent
@@ -204,7 +215,7 @@ compléter ou contredire l'information.
 
 Les conventions proposent, pour documenter l'arbitrage, un score indicatif
 \(P=0{,}65F+0{,}35R\), où \(F\) représente la fiabilité et \(R\) la récence
-\cite{conventions}. La grille de ces conventions attribue à \(F\) des plages
+\citep{conventions}. La grille de ces conventions attribue à \(F\) des plages
 indicatives : 0,90--0,93 pour les sites officiels et documents réglementaires,
 0,85--0,90 pour Wikipédia et Wikidata vérifiée, 0,78--0,84 pour certaines bases
 de marché et 0,65--0,77 pour la presse et la recherche secondaire. Pour \(R\),
@@ -281,7 +292,7 @@ pas être déduit de la seule présence d'un nom dans une liste. Les noms
 d'acquisitions peuvent être suivis d'une date entre parenthèses. Le
 rapprochement compare le nom tout en conservant la date ; des dates
 contradictoires doivent être signalées et non fusionnées silencieusement
-\cite{conventions}. L'état juridique courant et le statut d'activité sont
+\citep{conventions}. L'état juridique courant et le statut d'activité sont
 distincts de l'événement historique d'acquisition.
 
 \subsection{Variables et conventions}
@@ -298,7 +309,7 @@ la table des indicateurs, mais ne constituent pas une série complète.
 Un vocabulaire contrôlé sectoriel maintient 56 étiquettes fines et 12 domaines
 agrégés dans l'état documenté. Les fiches peuvent porter plusieurs labels ;
 les domaines sont dérivés des labels plutôt que saisis indépendamment
-\cite{conventions}. Le protocole utilise l'anglais pour les pays et les
+\citep{conventions,ontology}. Le protocole utilise l'anglais pour les pays et les
 descriptions d'entreprises ; les descriptions d'investisseurs font l'objet
 d'une convention distincte en français. Ces règles sont des objectifs de
 curation, non la garantie que toutes les fiches historiques sont déjà
@@ -313,7 +324,7 @@ conflits ; application transactionnelle après décision ; contrôle et rejeu de
 l'aperçu. Les compléments remplissent en principe les champs vides sans effacer
 les valeurs existantes ; les remplacements motivés suivent un arbitrage
 documenté. Les nouvelles fiches importées automatiquement sont normalement
-marquées pour revue \cite{imports}.
+marquées pour revue \citep{scriptsreadme,dataimport}.
 
 La résolution d'entités combine clés de comparaison, alias et examen humain.
 La normalisation d'une chaîne ne démontre pas à elle seule l'identité de deux
@@ -394,21 +405,21 @@ Les journaux, sauvegardes et audits contribuent à la relecture des opérations 
 ils ne garantissent pas une provenance complète pour chaque valeur de la
 base. Le répertoire des sources de travail et les exports d'audit sont locaux
 et non versionnés dans l'organisation documentée au 6 décembre 2026. Leur
-disponibilité dépend donc de leur conservation séparée \cite{imports,journal}.
+disponibilité dépend donc de leur conservation séparée \citep{dataimport,journal}.
 Le dépôt se réclame de la licence CC BY 4.0 pour ses contenus
-\cite{repository} ; les droits et conditions des sources tierces doivent être
+\citep{license} ; les droits et conditions des sources tierces doivent être
 vérifiés séparément avant redistribution.
 
 Le projet se rapproche de l'objectif de données retrouvables, accessibles,
 interopérables et réutilisables formulé par les principes FAIR
-\cite{wilkinson}, sans prétendre le satisfaire intégralement : identifiants
+\citep{wilkinson}, sans prétendre le satisfaire intégralement : identifiants
 externes, provenance systématique au niveau du fait, conservation des sources,
 version figée et publication pérenne restent des points à renforcer.
 
 \section{Description de l'instantané de travail}
 
 Le présent papier est la version 0.1. Les chiffres suivants décrivent l'état
-interrogé le 6 décembre 2026 à 18\,h\,09 UTC, figé dans Git sous le tag
+interrogé le 6 décembre 2026 à 19\,h\,20 UTC, figé dans Git sous le tag
 \texttt{data-paper-v0.1}. Le fichier
 \path{document/data_paper_snapshot.json} conserve les résultats agrégés et
 l'empreinte SHA-256 de \path{database.db}. Les nombres peuvent changer lors
@@ -445,7 +456,7 @@ signifie pas que les autres n'ont réalisé aucune acquisition.
 \centering
 \includegraphics[width=0.92\linewidth]{data_paper_couverture.png}
 \caption{Présence de champs dans les fiches entreprises, instantané du
-6 décembre 2026 à 17\,h\,49 UTC. Les nombres au bout des barres sont les
+6 décembre 2026 à 19\,h\,20 UTC. Les nombres au bout des barres sont les
 effectifs renseignés ; dénominateur commun : 3\,969 fiches.}
 \label{fig:coverage}
 \end{figure}
@@ -508,7 +519,7 @@ précision, de rappel ou de représentativité n'est revendiquée ici.
 \paragraph{Limites analytiques.}
 Les notebooks du dépôt illustrent diverses reconstructions : réseaux de
 concurrence et d'investissement, similarité des descriptions, projections
-sectorielles et statistiques descriptives \cite{analyses}. Leurs périmètres et
+sectorielles et statistiques descriptives \citep{analysesreadme,analysisnotebook}. Leurs périmètres et
 filtres diffèrent ; leurs sorties historiques ne décrivent pas nécessairement
 l'instantané de ce papier. Les positions projetées, communautés et mesures de
 centralité dépendent des choix de normalisation et des liens disponibles ; elles
@@ -521,7 +532,7 @@ de préciser les champs et relations retenus, leurs dates, les règles de
 résolution et le traitement des valeurs manquantes. Les extraits publiés et les
 informations personnelles éventuelles appellent une vérification des droits,
 de la nécessité et des conditions de diffusion. Le cadre de gestion des
-risques du NIST offre un point de comparaison général \cite{nist}, sans
+risques du NIST offre un point de comparaison général \citep{nist}, sans
 constituer une certification du dispositif.
 
 Les priorités méthodologiques sont la correction des références orphelines,
@@ -535,7 +546,7 @@ exhaustivité qu'elle ne vise pas.
 \section{Disponibilité et reproduction}
 
 Le dépôt du projet est accessible à l'adresse indiquée dans la référence
-\cite{repository}. L'extraction descriptive de ce papier est produite en
+\citep{repository,readme}. L'extraction descriptive de ce papier est produite en
 lecture seule par \path{document/generate_data_paper_figures.py} à partir de
 \path{database.db} ; elle crée les deux PNG et le fichier de synthèse JSON
 dans \path{document/}, ou dans un autre répertoire existant avec l'option
@@ -563,7 +574,7 @@ DOI ni dépôt pérenne n'est revendiqué à ce stade.
 \section{Chronologie documentée du projet}
 
 La chronologie ci-dessous rapproche l'historique Git disponible et le
-\path{JOURNAL.md} \cite{journal}. Elle décrit les étapes attestées, sans
+\path{JOURNAL.md} \citep{journal,githistory}. Elle décrit les étapes attestées, sans
 supposer que les périodes sans entrée correspondent à une absence de travail.
 Les volumes associés à des lots historiques ne sont pas ceux de l'instantané
 courant.
@@ -614,60 +625,117 @@ publication de la version 0.1 du data paper. \\
 \end{longtable}
 
 \begin{thebibliography}{99}
-\bibitem{bourdieu} Bourdieu, P. (1997).
-« Le champ économique ». \emph{Actes de la recherche en sciences sociales},
-119, 48--66. \url{https://www.persee.fr/doc/arss_0335-5322_1997_num_119_1_3229}.
+\bibitem[Bourdieu(1997)]{bourdieu}
+Bourdieu, P. (1997). Le champ économique. \emph{Actes de la recherche en
+sciences sociales, 119}, 48--66.
+\url{https://www.persee.fr/doc/arss_0335-5322_1997_num_119_1_3229}.
 
-\bibitem{granovetter} Granovetter, M. (1985).
-« Economic Action and Social Structure: The Problem of Embeddedness ».
-\emph{American Journal of Sociology}, 91(3), 481--510.
-\url{https://doi.org/10.1086/228311}.
+\bibitem[Commissariat général du Plan(1994)]{martre}
+Commissariat général du Plan. (1994). \emph{Intelligence économique et
+stratégie des entreprises} (rapport du groupe présidé par Henri Martre).
+La Documentation française.
+\url{https://www.vie-publique.fr/rapport/24400-intelligence-economique-et-strategie-des-entreprises}.
 
-\bibitem{fligstein} Fligstein, N. (1996).
-« Markets as Politics: A Political-Cultural Approach to Market Institutions ».
-\emph{American Sociological Review}, 61(4), 656--673.
+\bibitem[Fligstein(1996)]{fligstein}
+Fligstein, N. (1996). Markets as politics: A political-cultural approach to
+market institutions. \emph{American Sociological Review, 61}(4), 656--673.
 \url{https://doi.org/10.2307/2096398}.
 
-\bibitem{yao} Yao, S. et al. (2023).
-« ReAct: Synergizing Reasoning and Acting in Language Models ».
-\emph{International Conference on Learning Representations}.
-\url{https://arxiv.org/abs/2210.03629}.
+\bibitem[Granovetter(1985)]{granovetter}
+Granovetter, M. (1985). Economic action and social structure: The problem of
+embeddedness. \emph{American Journal of Sociology, 91}(3), 481--510.
+\url{https://doi.org/10.1086/228311}.
 
-\bibitem{lewis} Lewis, P. et al. (2020).
-« Retrieval-Augmented Generation for Knowledge-Intensive NLP Tasks ».
-\emph{Advances in Neural Information Processing Systems}.
+\bibitem[Lewis et al.(2020)]{lewis}
+Lewis, P., Perez, E., Piktus, A., Petroni, F., Karpukhin, V., Goyal, N.,
+Küttler, H., Lewis, M., Yih, W.-t., Rocktäschel, T., Riedel, S., \& Kiela, D.
+(2020). Retrieval-augmented generation for knowledge-intensive NLP tasks.
+\emph{Advances in Neural Information Processing Systems, 33}, 9459--9474.
 \url{https://arxiv.org/abs/2005.11401}.
 
-\bibitem{wilkinson} Wilkinson, M. D. et al. (2016).
-« The FAIR Guiding Principles for scientific data management and stewardship ».
-\emph{Scientific Data}, 3, 160018.
+\bibitem[Tabassi(2023)]{nist}
+Tabassi, E. (2023). \emph{Artificial intelligence risk management framework
+(AI RMF 1.0)} (NIST AI 100-1). National Institute of Standards and Technology.
+\url{https://doi.org/10.6028/NIST.AI.100-1}.
+
+\bibitem[Wilkinson et al.(2016)]{wilkinson}
+Wilkinson, M. D., Dumontier, M., Aalbersberg, I. J., Appleton, G., Axton, M.,
+Baak, A., Blomberg, N., Boiten, J.-W., da Silva Santos, L. B., Bourne, P. E.,
+Bouwman, J., Brookes, A. J., Clark, T., Crosas, M., Dillo, I., Dumon, O.,
+Edmunds, S., Evelo, C. T., Finkers, R., \ldots Mons, B. (2016). The FAIR
+guiding principles for scientific data management and stewardship.
+\emph{Scientific Data, 3}, Article 160018.
 \url{https://doi.org/10.1038/sdata.2016.18}.
 
-\bibitem{nist} NIST (2023). \emph{Artificial Intelligence Risk Management
-Framework (AI RMF 1.0)}. \url{https://doi.org/10.6028/NIST.AI.100-1}.
+\bibitem[Williams \& Blum(2018)]{williamsblum}
+Williams, H. J., \& Blum, I. (2018). \emph{Defining second generation open
+source intelligence (OSINT) for the defense enterprise} (RR-1964-OSD). RAND
+Corporation. \url{https://doi.org/10.7249/RR1964}.
 
-\bibitem{repository} Projet AI Networks. Dépôt, README et licence CC BY 4.0.
-\url{https://github.com/BenaventC/AInetworks}. État du projet consulté le
-6 décembre 2026.
+\bibitem[Yao et al.(2023)]{yao}
+Yao, S., Zhao, J., Yu, D., Du, N., Shafran, I., Narasimhan, K., \& Cao, Y.
+(2023). ReAct: Synergizing reasoning and acting in language models.
+\emph{International Conference on Learning Representations}.
+\url{https://arxiv.org/abs/2210.03629}.
+\end{thebibliography}
 
-\bibitem{sources} Projet AI Networks. \path{SOURCES.md}, état local du
-6 décembre 2026.
+\section*{Documents du projet}
+\begin{thebibliography}{99}
+\bibitem[AI Networks Project(2026a)]{analysesreadme}
+AI Networks Project. (2026a). \emph{Analysis documentation}
+[\path{analyses/README.md}]. Local project document, state of
+6 December 2026.
 
-\bibitem{conventions} Projet AI Networks. \path{conventions.md} et
-\path{public/sector_ontology.csv}, état local du 6 décembre 2026.
+\bibitem[AI Networks Project(2026b)]{license}
+AI Networks Project. (2026b). \emph{CC BY 4.0 license statement}.
+\url{https://github.com/BenaventC/AInetworks/blob/main/LICENSE}.
 
-\bibitem{imports} Projet AI Networks. \path{scripts/README.md} et règles
-\path{.github/skills/data-import/SKILL.md}, état local du 6 décembre 2026.
+\bibitem[AI Networks Project(2026c)]{journal}
+AI Networks Project. (2026c). \emph{Change journal} [\path{JOURNAL.md}].
+Local project document, state of 6 December 2026.
 
-\bibitem{analyses} Projet AI Networks. \path{analyses/README.md} et
-\path{analyses/01_statistiques_entreprises.ipynb}, état local du
-6 décembre 2026.
+\bibitem[AI Networks Project(2026d)]{conventions}
+AI Networks Project. (2026d). \emph{Data conventions} [\path{conventions.md}].
+Local project document, state of 6 December 2026.
 
-\bibitem{journal} Projet AI Networks. \path{JOURNAL.md} et historique Git,
-état local du 6 décembre 2026.
+\bibitem[AI Networks Project(2026e)]{dataimport}
+AI Networks Project. (2026e). \emph{Data import workflow}
+[\path{.github/skills/data-import/SKILL.md}]. Local project document, state of
+6 December 2026.
 
-\bibitem{iren} Benavent. \emph{AI Networks, IREN 2027}, support pédagogique,
-\path{document/Iren 2027 ai networks.pdf}, pages 3--6.
+\bibitem[AI Networks Project(2026f)]{analysisnotebook}
+AI Networks Project. (2026f). \emph{Enterprise statistics notebook}
+[\path{analyses/01_statistiques_entreprises.ipynb}]. Local project document,
+state of 6 December 2026.
+
+\bibitem[AI Networks Project(2026g)]{githistory}
+AI Networks Project. (2026g). \emph{Git history}. Local repository history,
+state of 6 December 2026.
+
+\bibitem[AI Networks Project(2026h)]{repository}
+AI Networks Project. (2026h). \emph{Project repository}.
+\url{https://github.com/BenaventC/AInetworks}.
+
+\bibitem[AI Networks Project(2026i)]{readme}
+AI Networks Project. (2026i). \emph{README}.
+\url{https://github.com/BenaventC/AInetworks/blob/main/README.md}.
+
+\bibitem[AI Networks Project(2026j)]{scriptsreadme}
+AI Networks Project. (2026j). \emph{Scripts documentation}
+[\path{scripts/README.md}]. Local project document, state of 6 December 2026.
+
+\bibitem[AI Networks Project(2026k)]{ontology}
+AI Networks Project. (2026k). \emph{Sector ontology}
+[\path{public/sector_ontology.csv}]. Local project document, state of
+6 December 2026.
+
+\bibitem[AI Networks Project(2026l)]{sources}
+AI Networks Project. (2026l). \emph{Sources} [\path{SOURCES.md}]. Local
+project document, state of 6 December 2026.
+
+\bibitem[Benavent(2026)]{iren}
+Benavent, C. (2026). \emph{AI Networks, IREN 2027} [Teaching material,
+pp. 3--6]. \path{document/Iren 2027 ai networks.pdf}.
 \end{thebibliography}
 
 \end{document}

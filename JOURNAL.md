@@ -1,8 +1,26 @@
-# Journal des modifications — base & notebooks
+# Journal des modifications — base, notebooks & data paper
 
 Journal de bord du projet *Réseaux d'acteurs IA*. **Toute modification de la base
-(`database.db`) ou des notebooks d'analyse doit y être consignée** : date, objet,
-script ou méthode, volumes touchés, sauvegarde et commit associés.
+(`database.db`), des notebooks d'analyse ou du data paper doit y être consignée** :
+date, objet, script ou méthode, volumes touchés, sauvegarde et commit associés.
+
+## 2026-12-06 — Révision bilingue du data paper v0.1
+
+**Objet** : version française pilote et version anglaise dérivée.
+
+**Opération** : ajout de l'introduction à la section OSINT, mise en forme
+auteur-date APA avec références aux documents du projet séparées, traduction
+anglaise complète et génération de figures bilingues. Les deux PDF ont été
+compilés en deux passes. La base n'a pas été modifiée ; son empreinte reste
+`e8136cd9f4110097460e90e7cc434c728eb6af68525d6aaaf183593d37e32571`.
+
+**Fichiers** : sources LaTeX et PDF français/anglais, figures anglaises,
+`document/data_paper_snapshot.json`,
+`document/generate_data_paper_figures.py` et le skill
+`.github/skills/notebook-analyses/SKILL.md`.
+
+**Sauvegarde** : sans objet (aucune écriture en base).
+**Commit** : publication sous le message `Update bilingual data paper v0.1`.
 
 ## 2026-12-06 — Triage en lecture seule des références orphelines
 

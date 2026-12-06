@@ -34,6 +34,11 @@ Governs the notebooks under `analyses/` and their deliverables.
 - LaTeX deliverables (Beamer decks, reports) and their logos → `analyses/latex/`
   (images referenced via `\graphicspath{{../images/}{assets/}}`); compile with two
   `pdflatex` passes from that folder and remove auxiliary files afterwards.
+- For the data paper, `document/data_paper_ai_networks.tex` is the canonical French
+  master and `document/data_paper_ai_networks_en.tex` is its English derivative.
+  Propagate every content, data, or reference change from French to English; if they
+  differ, the French version is authoritative. Compile both PDFs from their matching
+  `.tex` sources and keep figures, dates, version, and reported values consistent.
 - The root `README.md` stays at the repository root; update its header image
   cache-buster (`?v=YYYYMMDD`) when the competition map changes.
 
