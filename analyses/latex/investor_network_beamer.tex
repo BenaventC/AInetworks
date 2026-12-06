@@ -44,7 +44,7 @@
       les capitaux se structurent-ils en réseau ?
       \vspace{0.6em}
       \begin{itemize}
-        \item Base \emph{Réseaux d'acteurs IA} : 4~424 entreprises, \textbf{436 investisseurs} qualifiés (type, pays, fonds gérés) ;
+        \item Base \emph{Réseaux d'acteurs IA} : 3~958 entreprises, \textbf{646 investisseurs} qualifiés (type, pays, fonds gérés) ;
         \item deux relations extraites de la table \texttt{investors} :
         \begin{itemize}
           \item \texttt{participations} : investisseur $\rightarrow$ entreprise (minoritaire) ;
@@ -55,13 +55,13 @@
     \begin{column}{0.4\textwidth}
       \begin{block}{Le graphe}
         \begin{tabular}{@{}lr@{}}
-          Nœuds & 2~027 \\
-          \quad investisseurs & 436 \\
-          \quad cibles & 1~591 \\
-          Arêtes & 2~751 \\
-          \quad participations & 2~711 \\
-          \quad ownership & 40 \\
-          Composante géante & 93~\% \\
+          Nœuds & 2~601 \\
+          \quad investisseurs & 646 \\
+          \quad cibles & 1~955 \\
+          Arcs uniques & 3~882 \\
+          \quad participations & 3~814 \\
+          \quad ownership & 68 \\
+          Composante géante & 94~\% \\
         \end{tabular}
       \end{block}
     \end{column}
@@ -95,7 +95,7 @@
           humaine en continu.
       \end{itemize}
       \begin{block}{Volumes (déc. 2026)}
-        \small 4~424 entreprises · 436 investisseurs · $\sim$2~000 partenariats
+        \small 3~958 entreprises · 646 investisseurs · 3~923 partenariats
       \end{block}
     \end{column}
   \end{columns}
@@ -125,28 +125,28 @@
     \end{column}
   \end{columns}
   \vspace{0.5em}
-  \footnotesize Trois niveaux de zoom : composante géante (1~877 nœuds),
-  cœur (degré $\geq 2$, 813 nœuds), noyau (degré $\geq 4$, 391 nœuds).
+  \footnotesize Trois niveaux de zoom : composante géante (2~449 nœuds),
+  cœur (k-core $k\geq 2$, 981 nœuds), noyau (k-core $k\geq 4$, 138 nœuds).
 \end{frame}
 
 % ---------------------------------------------------------------- 4
 \begin{frame}[plain]{La carte complète}
   \begin{center}
-    \includegraphics[height=0.86\paperheight]{investor_network_map.png}
+    \includegraphics[height=0.84\paperheight]{investor_network_map.png}
   \end{center}
 \end{frame}
 
 % ---------------------------------------------------------------- 5
-\begin{frame}[plain]{Le cœur du réseau (degré $\geq 2$)}
+\begin{frame}[plain]{Le cœur du réseau (k-core, $k\geq 2$)}
   \begin{center}
-    \includegraphics[height=0.86\paperheight]{investor_network_core.png}
+    \includegraphics[height=0.84\paperheight]{investor_network_core.png}
   \end{center}
 \end{frame}
 
 % ---------------------------------------------------------------- 6
-\begin{frame}[plain]{Le noyau dense (degré $\geq 4$)}
+\begin{frame}[plain]{Le noyau dense (k-core, $k\geq 4$)}
   \begin{center}
-    \includegraphics[height=0.86\paperheight]{investor_network_nucleus.png}
+    \includegraphics[height=0.84\paperheight]{investor_network_nucleus.png}
   \end{center}
 \end{frame}
 
@@ -154,18 +154,18 @@
 \begin{frame}{Les acteurs centraux}
   \begin{columns}[T]
     \begin{column}{0.5\textwidth}
-      \begin{block}{Investisseurs les plus actifs \footnotesize(participations)}
+      \begin{block}{Investisseurs les plus cités \footnotesize(degré sortant)}
         \small
         \begin{tabular}{@{}lr@{}}
           \toprule
-          SoftBank Group & 35 \\
-          Sequoia Capital & 27 \\
-          WPP & 27 \\
-          Lightspeed Venture Partners & 25 \\
-          Khosla Ventures & 24 \\
-          GV (Google Ventures) & 21 \\
-          Bessemer Venture Partners & 20 \\
-          BlackRock & 20 \\
+          BlackRock & 247 \\
+          The Vanguard Group & 139 \\
+          State Street Corporation & 67 \\
+          Andreessen Horowitz & 56 \\
+          SoftBank Group & 36 \\
+          General Catalyst & 35 \\
+          Accel & 34 \\
+          HongShan & 31 \\
           \bottomrule
         \end{tabular}
       \end{block}
@@ -175,13 +175,15 @@
         \small
         \begin{tabular}{@{}lr@{}}
           \toprule
+          Stripe & 33 \\
+          Mistral AI & 28 \\
           Databricks & 27 \\
-          Stripe & 27 \\
-          Mistral AI & 25 \\
           Anthropic & 23 \\
           ByteDance & 22 \\
           OpenAI & 15 \\
           Scale AI & 14 \\
+          Abridge & 13 \\
+          Alibaba & 13 \\
           Hugging Face & 13 \\
           \bottomrule
         \end{tabular}
@@ -193,45 +195,45 @@
 % ---------------------------------------------------------------- 8
 \begin{frame}{Lecture géopolitique : trois régimes d'insertion}
   \begin{itemize}
-    \item \textcolor{usa}{\textbf{USA (155 investisseurs au noyau)}} : bloc \textbf{central et
-      intégré} — les VC américains co-investissent massivement entre eux et
-      forment le centre de gravité du réseau.
-    \item \textcolor{chine}{\textbf{Chine (24)}} : cluster nettement
-      \textbf{séparé} — HongShan, Legend Capital, CICC, Qiming investissent
-      presque exclusivement dans l'écosystème domestique (Zhipu AI, Moonshot,
-      Cambricon). \emph{La fracture sino-américaine du capital IA est
-      directement visible sur la carte.}
-    \item \textcolor{europe}{\textbf{Europe (61)}} : présence nombreuse mais
-      \textbf{périphérique et dispersée} — les fonds européens se raccordent au
-      cœur américain plutôt qu'entre eux ; pas de cluster européen comparable
-      au bloc chinois.
-    \item \textcolor{autres}{\textbf{Autres (26)}} : Japon, Corée et fonds
-      souverains du Golfe jouent les \textbf{ponts} entre blocs (Temasek, MUFG,
+    \item \textcolor{usa}{\textbf{USA (225 investisseurs dans le cœur)}} : groupe
+      le plus nombreux dans le k-core ; de nombreux liens pointent vers des
+      entreprises de l'écosystème IA.
+    \item \textcolor{chine}{\textbf{Chine (26)}} : groupe plus réduit, avec des
+      investisseurs tels que HongShan, Legend Capital, CICC et Qiming, présents
+      dans les relations vers Zhipu AI, Moonshot et Cambricon.
+    \item \textcolor{europe}{\textbf{Europe (79)}} : présence importante mais
+      plus dispersée dans la visualisation du cœur.
+    \item \textcolor{autres}{\textbf{Autres (34)}} : notamment des investisseurs
+      du Japon, de Corée et des fonds souverains du Golfe (Temasek, MUFG,
       Samsung, NPS).
   \end{itemize}
+  \vspace{0.3em}
+  \footnotesize Le graphe est biparti : les liens passent par les entreprises
+  cibles ; il ne représente pas directement les co-investissements entre fonds.
 \end{frame}
 
 % ---------------------------------------------------------------- 9
-\begin{frame}{Poids financier $\neq$ centralité}
+\begin{frame}{Le degré ne mesure pas les montants investis}
   \begin{columns}[T]
     \begin{column}{0.48\textwidth}
-      \begin{block}{Les plus \emph{gros}}
-        BlackRock, MUFG, BNY, JPMorgan, Berkshire Hathaway\\[0.4em]
-        \footnotesize Gestionnaires d'actifs et banques : des milliers de
-        milliards sous gestion, mais peu de liens dans l'écosystème IA.
+      \begin{block}{Plus forts degrés sortants}
+        BlackRock (247), Vanguard (139), State Street (67),
+        Andreessen Horowitz (56), SoftBank (36)\\[0.4em]
+        \footnotesize Nombre de cibles distinctes associées à chaque investisseur
+        dans les relations extraites.
       \end{block}
     \end{column}
     \begin{column}{0.48\textwidth}
-      \begin{block}{Les plus \emph{connectés}}
-        SoftBank, Sequoia, Lightspeed, Khosla, GV\\[0.4em]
-        \footnotesize Des VC gérant 100 à 1~000 fois moins d'actifs, mais qui
-        structurent le réseau par leurs co-investissements.
+      \begin{block}{Prudence d'interprétation}
+        Les relations proviennent de champs textuels de la base.\\[0.4em]
+        \footnotesize Le degré ne mesure ni le montant investi, ni le nombre
+        de transactions vérifiées, ni l'influence économique.
       \end{block}
     \end{column}
   \end{columns}
   \vspace{0.8em}
-  \centering\textbf{Le pouvoir financier et le rôle structurant dans
-  l'écosystème sont deux positions distinctes du réseau.}
+  \centering\textbf{Ces classements décrivent la fréquence de citation dans
+  les données, pas le poids financier réel.}
 \end{frame}
 
 % ---------------------------------------------------------------- 10
@@ -239,8 +241,9 @@
   \textbf{Limites}
   \begin{itemize}
     \item cibles issues de champs texte : variantes de noms et quelques libellés parasites résiduels ;
-    \item fonds gérés mi-déclarés, mi-estimés ; $\sim$40~\% des investisseurs sans AUM (taille minimale) ;
-    \item les 40 liens \texttt{ownership} sous-représentent les structures de groupe réelles.
+    \item fonds gérés déclarés ou estimés ; 183 investisseurs sur 646 (28~\%) sans AUM ;
+    \item 68 liens \texttt{ownership} recensés, qui sous-représentent les structures de groupe réelles ;
+    \item une paire BlackRock $\rightarrow$ NIBC Bank figure en participation et en ownership dans le CSV ; le graphe simple ne conserve que l'ownership.
   \end{itemize}
   \vspace{0.5em}
   \textbf{Prochaines étapes}
@@ -257,7 +260,7 @@
     {\Large Merci de votre attention}\\[1.5em]
     Christophe Benavent — Université Paris Dauphine--PSL\\[1em]
     \footnotesize Données et code : base \emph{Réseaux d'acteurs IA},
-    notebook \texttt{analyses/investor\_network\_map.ipynb}\\
+    notebook \texttt{analyses/08\_investor\_network\_map.ipynb}\\
     Exports : \texttt{investor\_network\_edges.csv}, \texttt{investor\_network.gexf}
   \end{center}
 \end{frame}

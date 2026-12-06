@@ -47,6 +47,26 @@ Accel,UiPath,participation
 Accel,AssemblyAI,participation
 Accel,Snyk,participation
 Accel,Lovable,participation
+Accel,Cyera,participation
+Accel,Doctolib,participation
+Accel,Centaur Labs,participation
+Accel,depthfirst,participation
+Accel,Prophet Security,participation
+Accel,Included Health,participation
+Accel,Vercel,participation
+Accel,Nebius Group (Nebius),participation
+Accel,CrowdStrike (60 à 75 milliards $),participation
+Accel,Personio,participation
+Accel,Simsim,participation
+Accel,Shopmium,participation
+Accel,Tines,participation
+Accel,Knewton,participation
+Accel,Paramark,participation
+Accel,Nimble Storage,participation
+Accel,MessageBird,participation
+Accel,Segment (Customer Data Platform),participation
+Accel,Slack (Salesforce),participation
+Accel,Click Therapeutics,participation
 Alain Wilmouth,2CRSI,participation
 Alain Wilmouth,Oodrive,participation
 Alain Wilmouth,Mistral AI (angel),participation
@@ -67,6 +87,7 @@ Alpha Wave Global,Anthropic,participation
 Alpha Wave Global,SpaceX,participation
 Alpha Wave Global,Databricks,participation
 Alpha Wave Global,Ola Electric,participation
+Alpha Wave Global,Tavily,participation
 Alphabet,ARM Holdings,participation
 Alphabet,Google,participation
 Alphabet,Sakana AI,participation
@@ -98,6 +119,7 @@ Autodesk,Aurigo,participation
 BNY,Domyn,participation
 BNY,Participations stratégiques dans des fintechs et infrastructures de marchés (HQLAx,participation
 BNY,etc.),participation
+BNY,Illuminate Financial,participation
 Baillie Gifford & Co,Recursion Pharmaceuticals,participation
 Baillie Gifford & Co,Nvidia,participation
 Baillie Gifford & Co,Anthropic,participation
@@ -106,11 +128,20 @@ Baillie Gifford & Co,SpaceX,participation
 Baillie Gifford & Co,ByteDance,participation
 Baillie Gifford & Co,Tesla,participation
 Baillie Gifford & Co,ASML,participation
+Baillie Gifford & Co,HeartFlow,participation
+Baillie Gifford & Co,Spotify (Entertainment),participation
+Baillie Gifford & Co,Mobileye (Intel),participation
+Baillie Gifford & Co,Honor,participation
+Baillie Gifford & Co,Recursion,participation
+Baillie Gifford & Co,New Oriental,participation
+Baillie Gifford & Co,TAL Education,participation
+Baillie Gifford & Co,Shopify (e‑commerce ads automation),participation
 Bayern Kapital,36ZERO Vision,participation
 Bayern Kapital,Isar Aerospace,participation
 Bayern Kapital,Marvel Fusion,participation
 Bayern Kapital,Blickfeld,participation
 Bayern Kapital,Tubulis,participation
+Bayern Kapital,abaut GmbH,participation
 Benchmark,Cerebras,participation
 Benchmark,DeepL,participation
 Benchmark,OLLAMA,participation
@@ -121,6 +152,16 @@ Benchmark,Uber,participation
 Benchmark,Twitter,participation
 Benchmark,Snap,participation
 Benchmark,Discord,participation
+Benchmark,Mercor,participation
+Benchmark,Amplitude,participation
+Benchmark,Elastic,participation
+Benchmark,Seesaw,participation
+Benchmark,Sierra,participation
+Benchmark,Discord( distribution),participation
+Benchmark,Anysphere(Cursor),participation
+Benchmark,Clickhouse(100%),participation
+Benchmark,One Medical,participation
+Benchmark,Silver Peak,participation
 Berkshire Hathaway,Apple,participation
 Berkshire Hathaway,IBM,participation
 Berkshire Hathaway,Alphabet,participation
@@ -131,6 +172,7 @@ Berkshire Hathaway,Coca-Cola,participation
 Berkshire Hathaway,Chevron,participation
 Berkshire Hathaway,BYD,participation
 Berkshire Hathaway,Snowflake (ex-position),participation
+Berkshire Hathaway,Itochu,participation
 Bernard Arnault,H Company,participation
 Bernard Arnault,Databricks,participation
 Bernard Arnault,Cast AI,participation
@@ -192,6 +234,233 @@ BlackRock,Tempus AI,participation
 BlackRock,WhiteFiber,participation
 BlackRock,Anthropic (via fonds),participation
 BlackRock,Databricks,participation
+BlackRock,Vimeo,participation
+BlackRock,JPMorgan Chase & Co,participation
+BlackRock,Microchip Technology,participation
+BlackRock,Boeing,participation
+BlackRock,Lockheed Martin,participation
+BlackRock,Schrödinger,participation
+BlackRock,Thales,participation
+BlackRock,Booz Allen Hamilton,participation
+BlackRock,Elastic,participation
+BlackRock,HubSpot,participation
+BlackRock,JD.com,participation
+BlackRock,Juniper Networks,participation
+BlackRock,Phreesia,participation
+BlackRock,STMicroelectronics,participation
+BlackRock,illumina,participation
+BlackRock,RELX,participation
+BlackRock,Pluralsight,participation
+BlackRock,insitro,participation
+BlackRock,Hewlett Packard Enterprise (HPE),participation
+BlackRock,Twilio,participation
+BlackRock,Lumen Technologies,participation
+BlackRock,Amdocs Limited,participation
+BlackRock,Zoom Video Communications,participation
+BlackRock,Five9,participation
+BlackRock,TSMC (foundry),participation
+BlackRock,HTC (2017 - 1100),participation
+BlackRock,State Street Corporation,participation
+BlackRock,Capgemini,participation
+BlackRock,CATL,participation
+BlackRock,Straumann,participation
+BlackRock,AstraZeneca,participation
+BlackRock,NeoGenomics,participation
+BlackRock,Blackstone,participation
+BlackRock,DigitalBridge,participation
+BlackRock,Teladoc Health,participation
+BlackRock,MUFG,participation
+BlackRock,SMBC,participation
+BlackRock,Mizuho,participation
+BlackRock,Mitsubishi Electric,participation
+BlackRock,Varonis,participation
+BlackRock,Warner Music Group(catalogue),participation
+BlackRock,Xiaomi 2,participation
+BlackRock,Lenovo(PC),participation
+BlackRock,Netflix(Entertainment),participation
+BlackRock,BMW,participation
+BlackRock,Alibaba Group (T-Head),participation
+BlackRock,Roche (Flatiron Health ),participation
+BlackRock,Samsung SDS,participation
+BlackRock,C3.ai,participation
+BlackRock,Baker Hughes,participation
+BlackRock,Dow,participation
+BlackRock,e.l.f. Beauty (ELF),participation
+BlackRock,Coty (COTY),participation
+BlackRock,The Estée Lauder Companies (EL),participation
+BlackRock,Uber,participation
+BlackRock,Franklin Templeton,participation
+BlackRock,SAP(Signavio),participation
+BlackRock,Schaeffler,participation
+BlackRock,ABB,participation
+BlackRock,Adecco,participation
+BlackRock,Publicis Groupe,participation
+BlackRock,nCino,participation
+BlackRock,Sanofi,participation
+BlackRock,Bristol Myers Squibb (BMS),participation
+BlackRock,Bayer,participation
+BlackRock,Merck KGaA,participation
+BlackRock,Synopsys,participation
+BlackRock,AeroVironment,participation
+BlackRock,BNY,participation
+BlackRock,Thales Group(France),participation
+BlackRock,Nissan,participation
+BlackRock,Volkswagen,participation
+BlackRock,Caterpillar (Cat Minestar),participation
+BlackRock,Komatsu,participation
+BlackRock,Stratec,participation
+BlackRock,Brenntag Specialties,participation
+BlackRock,CrowdStrike (60 à 75 milliards $),participation
+BlackRock,Fortinet,participation
+BlackRock,Check Point Software (18 à 22 milliards),participation
+BlackRock,Paylocity,participation
+BlackRock,Thermo Fisher Scientific,participation
+BlackRock,Workday,participation
+BlackRock,GreyOrange,participation
+BlackRock,Nike,participation
+BlackRock,Adidas,participation
+BlackRock,Under Armour,participation
+BlackRock,Microsoft(Teams),participation
+BlackRock,Twist,participation
+BlackRock,Li Auto,participation
+BlackRock,SF Express,participation
+BlackRock,YTO Express,participation
+BlackRock,Yunda Express,participation
+BlackRock,ASE Group,participation
+BlackRock,Deutsche Bank,participation
+BlackRock,Credo Technology Group,participation
+BlackRock,Radnet,participation
+BlackRock,Abbott,participation
+BlackRock,Dassault Aviation,participation
+BlackRock,Saab,participation
+BlackRock,Eurazeo,participation
+BlackRock,Datadog (Bits AI),participation
+BlackRock,CITIC Securities,participation
+BlackRock,Eli Lilly,participation
+BlackRock,Health Catalyst,participation
+BlackRock,Quanta Computer,participation
+BlackRock,Terumo,participation
+BlackRock,Tandem Diabetes Care,participation
+BlackRock,Insulet,participation
+BlackRock,Dexcom,participation
+BlackRock,Guidewire Software,participation
+BlackRock,Verisk Analytics,participation
+BlackRock,Ericsson,participation
+BlackRock,ZTE,participation
+BlackRock,GXO Logistics,participation
+BlackRock,Mercedes-Benz,participation
+BlackRock,John Deere,participation
+BlackRock,Novatek,participation
+BlackRock,Merck & Co,participation
+BlackRock,Amgen,participation
+BlackRock,AbbVie,participation
+BlackRock,Allscripts,participation
+BlackRock,McKesson,participation
+BlackRock,EXL Service,participation
+BlackRock,WNS,participation
+BlackRock,Accenture (Applied Intelligence),participation
+BlackRock,SES,participation
+BlackRock,PayPal,participation
+BlackRock,Shift4,participation
+BlackRock,Thomson Reuters(Westlaw),participation
+BlackRock,Springer Nature,participation
+BlackRock,John Wiley & Sons,participation
+BlackRock,Bentley Systems,participation
+BlackRock,Nemetschek (Archicad),participation
+BlackRock,NICE,participation
+BlackRock,LVMH,participation
+BlackRock,SEI,participation
+BlackRock,D.R. Horton,participation
+BlackRock,SBI,participation
+BlackRock,Agilent Technologies,participation
+BlackRock,Daiichi Sankyo,participation
+BlackRock,Ares Management,participation
+BlackRock,Prosus (Naspers),participation
+BlackRock,T. Rowe Price,participation
+BlackRock,Universal Health Services,participation
+BlackRock,Siemens Healthineers,participation
+BlackRock,Gilead,participation
+BlackRock,Solventum,participation
+BlackRock,IQVIA,participation
+BlackRock,Clarify Health,participation
+BlackRock,Exact Sciences,participation
+BlackRock,China Mobile,participation
+BlackRock,Foxconn,participation
+BlackRock,Hikvision,participation
+BlackRock,Dahua,participation
+BlackRock,Continental,participation
+BlackRock,Trip.com,participation
+BlackRock,New Oriental,participation
+BlackRock,TAL Education,participation
+BlackRock,Luminar,participation
+BlackRock,Ouster,participation
+BlackRock,Valeo,participation
+BlackRock,Advantech,participation
+BlackRock,Vuzix,participation
+BlackRock,Legal & General,participation
+BlackRock,Omnicom Group,participation
+BlackRock,Dentsu,participation
+BlackRock,Interpublic Group (IPG),participation
+BlackRock,Havas Group,participation
+BlackRock,Adobe (Firefly integrations),participation
+BlackRock,Shopify (e‑commerce ads automation),participation
+BlackRock,Roku,participation
+BlackRock,Integral Ad Science,participation
+BlackRock,Dell Technologies,participation
+BlackRock,Supermicro,participation
+BlackRock,Sinch,participation
+BlackRock,AT&T,participation
+BlackRock,Verizon Communications,participation
+BlackRock,Janus Henderson,participation
+BlackRock,CSG Systems,participation
+BlackRock,Cisco (Webex),participation
+BlackRock,RingCentral,participation
+BlackRock,FLYR,participation
+BlackRock,Take-Two Interactive,participation
+BlackRock,Sega Sammy,participation
+BlackRock,Roblox,participation
+BlackRock,Domo,participation
+BlackRock,Woebot Health,participation
+BlackRock,MACOM Technology Solutions,participation
+BlackRock,MaxLinear,participation
+BlackRock,Applied Optoelectronics,participation
+BlackRock,Lumentum,participation
+BlackRock,Fabrinet,participation
+BlackRock,Keysight Technologies,participation
+BlackRock,Aehr Test Systems,participation
+BlackRock,UMC,participation
+BlackRock,Teradyne,participation
+BlackRock,FormFactor,participation
+BlackRock,ABB Robotics,participation
+BlackRock,Rheinmetall,participation
+BlackRock,Safran,participation
+BlackRock,Sopra Steria,participation
+BlackRock,Veeva Systems,participation
+BlackRock,Danaher,participation
+BlackRock,QIAGEN,participation
+BlackRock,Avantor,participation
+BlackRock,Lonza,participation
+BlackRock,Certara,participation
+BlackRock,Clarivate,participation
+BlackRock,Genedata,participation
+BlackRock,Charles River Laboratories,participation
+BlackRock,ICON,participation
+BlackRock,Medpace,participation
+BlackRock,Evotec,participation
+BlackRock,Fortrea,participation
+BlackRock,OptimizeRx,participation
+BlackRock,GE Aerospace,participation
+BlackRock,RTX Corporation (formerly Raytheon Technologies),participation
+BlackRock,Rolls-Royce,participation
+BlackRock,General Dynamics,participation
+BlackRock,BAE Systems,participation
+BlackRock,L3Harris Technologies,participation
+BlackRock,Leidos,participation
+BlackRock,CACI International,participation
+BlackRock,HII (Huntington Ingalls Industries),participation
+BlackRock,Kratos Defense & Security Solutions,participation
+BlackRock,Babcock International,participation
+BlackRock,QinetiQ,participation
 BlackSheep Ventures,Domyn,participation
 BlackSheep Ventures,Contents.com,participation
 BlackSheep Ventures,Roivenue,participation
@@ -249,6 +518,8 @@ British Business Bank,Tractable,participation
 British Business Bank,fonds VC britanniques (Balderton,participation
 British Business Bank,Atomico,participation
 British Business Bank,etc.),participation
+British Business Bank,Episode One,participation
+British Business Bank,Seedcamp,participation
 CATL,DeepSeek,participation
 CATL,Avatr Technology,participation
 CATL,Neta Auto,participation
@@ -284,6 +555,7 @@ Cathay Innovation,Chime,participation
 Cathay Innovation,Pinduoduo,participation
 Cathay Innovation,Wallbox,participation
 Cathay Innovation,Nabla,participation
+Cathay Innovation,AMI Labs,participation
 CenterBook Partners LP,WhiteFiber,participation
 CenterBook Partners LP,Positions liquides sur les marchés actions mondiaux (dont valeurs IA/tech),participation
 Checkout.com,Ubble,participation
@@ -331,6 +603,11 @@ DST Global,Alibaba,participation
 DST Global,Spotify,participation
 DST Global,Stripe,participation
 DST Global,Klarna,participation
+DST Global,OpenEvidence,participation
+DST Global,Nabla,participation
+DST Global,Periodic Labs,participation
+DST Global,Xiaohongshu (Little Red Book),participation
+DST Global,Checkout.com,participation
 Deutsche Bank,5C Group,participation
 Deutsche Bank,Partenariats et participations fintech/IA (Symphony,participation
 Deutsche Bank,Forge Global,participation
@@ -343,6 +620,8 @@ Dragoneer Investment Group,Uber,participation
 Dragoneer Investment Group,Spotify,participation
 Dragoneer Investment Group,ByteDance,participation
 Dragoneer Investment Group,Chime,participation
+Dragoneer Investment Group,Lyra Health,participation
+Dragoneer Investment Group,Komodo Health,participation
 EQT Private Capital Asia,Indium,participation
 EQT Private Capital Asia,Virtusa,participation
 EQT Private Capital Asia,Coforge,participation
@@ -367,6 +646,9 @@ Eurazeo,ContentSquare,participation
 Eurazeo,Dataiku,participation
 Eurazeo,ManoMano,participation
 Eurazeo,Vestiaire Collective,participation
+Eurazeo,Corti,participation
+Eurazeo,MessageBird,participation
+Eurazeo,Botify,participation
 Eurizon Capital,Domyn,participation
 Eurizon Capital,Portefeuilles institutionnels mondiaux (Nvidia,participation
 Eurizon Capital,Microsoft,participation
@@ -394,6 +676,7 @@ Franklin Templeton,Microsoft,participation
 Franklin Templeton,Anthropic,participation
 Franklin Templeton,Databricks,participation
 Franklin Templeton,SpaceX,participation
+Franklin Templeton,Gong,participation
 Frst,Comand AI,participation
 Frst,Pigment,participation
 Frst,Owkin,participation
@@ -413,12 +696,23 @@ GIC,ByteDance,participation
 GIC,Databricks,participation
 GIC,Equinix (coentreprise datacenters),participation
 GIC,Stripe,participation
+GIC,OakNorth Credit Intelligence,participation
+GIC,Vimeo,participation
+GIC,Ant Group,participation
+GIC,Checkout.com,participation
+GIC,Zendesk,participation
+GIC,Vantage Data Centers,participation
+GIC,grafana Labs,participation
+GIC,Atlan,participation
 GIM Marcel Dassault,AMI,participation
 GIM Marcel Dassault,Dassault Aviation (~65%),participation
 GIM Marcel Dassault,Dassault Systèmes (~40%),participation
 GIM Marcel Dassault,Figaro Groupe,participation
 GIM Marcel Dassault,Artcurial,participation
 GIM Marcel Dassault,BioMérieux,participation
+GIM Marcel Dassault,AMI Labs,participation
+GIM Marcel Dassault,Dassault Systèmes(Projet Living Heart / Living Lung),participation
+GIM Marcel Dassault,Dassault Aviation,participation
 GV (Google Ventures),Owkin,participation
 GV (Google Ventures),Recursive Superintelligence,participation
 GV (Google Ventures),Synthesia,participation
@@ -449,6 +743,13 @@ General Atlantic,Airbnb,participation
 General Atlantic,Adyen,participation
 General Atlantic,Wiz,participation
 General Atlantic,Doctolib,participation
+General Atlantic,PathAI,participation
+General Atlantic,Incode Technologies(États-Unis),participation
+General Atlantic,ByteDance(Seedance),participation
+General Atlantic,Mu Sigma,participation
+General Atlantic,Biofourmis,participation
+General Atlantic,Quizlet,participation
+General Atlantic,Doctor On Demand,participation
 General Catalyst,Black Forest Labs,participation
 General Catalyst,Cognition AI,participation
 General Catalyst,Mistral AI,participation
@@ -459,12 +760,41 @@ General Catalyst,Snap,participation
 General Catalyst,Anduril,participation
 General Catalyst,Glean,participation
 General Catalyst,Grammarly,participation
+General Catalyst,Mercor,participation
+General Catalyst,Aidoc,participation
+General Catalyst,PathAI,participation
+General Catalyst,Serval,participation
+General Catalyst,Salient,participation
+General Catalyst,Aaru,participation
+General Catalyst,Moonvalley,participation
+General Catalyst,Geordie AI,participation
+General Catalyst,ClassDojo,participation
+General Catalyst,Hippocratic AI,participation
+General Catalyst,Color Health,participation
+General Catalyst,Memora Health,participation
+General Catalyst,Sword Health,participation
+General Catalyst,Fig,participation
+General Catalyst,BlackForest Labs,participation
+General Catalyst,The Honest Company,participation
+General Catalyst,Neko Health,participation
+General Catalyst,Story Health,participation
+General Catalyst,Ramp,participation
+General Catalyst,RemNote,participation
+General Catalyst,Curative,participation
+General Catalyst,Commure,participation
+General Catalyst,GoodData,participation
+General Catalyst,Kernel,participation
+General Catalyst,Beacon Biosignals,participation
 Georgian,PolyAI,participation
 Georgian,Shopify,participation
 Georgian,Tealium,participation
 Georgian,FreshBooks,participation
 Georgian,Chorus.ai (cédé à ZoomInfo),participation
 Georgian,Tractable,participation
+Georgian,Ambience Healthcare,participation
+Georgian,RiskIQ,participation
+Georgian,Chorus.AI,participation
+Georgian,Xanadu (Canada),participation
 Goldman Sachs,4Paradigm,participation
 Goldman Sachs,ByteDance,participation
 Goldman Sachs,Harvey,participation
@@ -473,6 +803,13 @@ Goldman Sachs,Anthropic (via fonds clients),participation
 Goldman Sachs,Stripe,participation
 Goldman Sachs,Wiz,participation
 Goldman Sachs,Databricks,participation
+Goldman Sachs,Pluralsight,participation
+Goldman Sachs,Persado,participation
+Goldman Sachs,GumGum,participation
+Goldman Sachs,CallMiner,participation
+Goldman Sachs,Page.AI,participation
+Goldman Sachs,Infervision,participation
+Goldman Sachs,Zipwhip,participation
 Greycroft,AMI,participation
 Greycroft,Recursive Superintelligence,participation
 Greycroft,Venmo (cédé à PayPal),participation
@@ -480,6 +817,13 @@ Greycroft,Bumble,participation
 Greycroft,Scopely,participation
 Greycroft,Flutterwave,participation
 Greycroft,Acorns,participation
+Greycroft,AMI Labs,participation
+Greycroft,Newton Research,participation
+Greycroft,Raspberry AI,participation
+Greycroft,Penguin Ai,participation
+Greycroft,Thread AI,participation
+Greycroft,Osmosis,participation
+Greycroft,Invisible Technologies,participation
 Groupe Schwarz,Aleph Alpha,participation
 Groupe Schwarz,Aleph Alpha (investissement majeur de >500 M$),participation
 Groupe Schwarz,Stackit (cloud),participation
@@ -491,6 +835,9 @@ Headline,Farfetch,participation
 Headline,Raisin,participation
 Headline,Staffbase,participation
 Headline,Segment (cédé à Twilio),participation
+Headline,Kili Technology,participation
+Headline,Heidi Health,participation
+Headline,Procure Ai,participation
 Hedosophia,PolyAI,participation
 Hedosophia,N26,participation
 Hedosophia,Wise,participation
@@ -499,11 +846,13 @@ Hedosophia,Raisin,participation
 Hedosophia,Spotify,participation
 Hedosophia,Alibaba,participation
 Hedosophia,Mistral AI (via co-investissements),participation
+Hedosophia,Suki AI,participation
 High-Tech Gründerfonds,Altavo GmbH,participation
 High-Tech Gründerfonds,Plus de 750 startups financées (Mister Spex,participation
 High-Tech Gründerfonds,SimScale,participation
 High-Tech Gründerfonds,Proxima Fusion,participation
 High-Tech Gründerfonds,DeepL - écosystème),participation
+High-Tech Gründerfonds,Sdui,participation
 Hiro Capital,AMI,participation
 Hiro Capital,AMI Labs,participation
 Hiro Capital,FRVR,participation
@@ -520,6 +869,28 @@ HongShan,Moonshot AI,participation
 HongShan,Zhipu AI,participation
 HongShan,MiniMax,participation
 HongShan,Unitree Robotics,participation
+HongShan,Horizon Robotics,participation
+HongShan,Yitu Technology,participation
+HongShan,DeepGlint,participation
+HongShan,Moonshot AI (Kimi),participation
+HongShan,Hailuo AI,participation
+HongShan,AgiBot (Zhiyuan),participation
+HongShan,Pony.ai,participation
+HongShan,Xiaohongshu (Little Red Book),participation
+HongShan,J&T Express,participation
+HongShan,Kuaishou Technology (69%),participation
+HongShan,Mobvoi,participation
+HongShan,Yitu,participation
+HongShan,Infervision,participation
+HongShan,Deepwise,participation
+HongShan,Xreal,participation
+HongShan,RayNeo (TCL),participation
+HongShan,Innovid,participation
+HongShan,Skai,participation
+HongShan,Z.AI,participation
+HongShan,AgiBot,participation
+HongShan,Kuaishou Technology2,participation
+HongShan,DJI,participation
 IQ Capital,Alpine Eagle,participation
 IQ Capital,Privitar,participation
 IQ Capital,Speechmatics,participation
@@ -541,6 +912,7 @@ India Quotient,ShareChat,participation
 India Quotient,Sugar Cosmetics,participation
 India Quotient,Lendingkart,participation
 India Quotient,Kuku FM,participation
+India Quotient,Vidyo.ai,participation
 Insight Partners,PlanRadar,participation
 Insight Partners,Scale AI,participation
 Insight Partners,Wiz,participation
@@ -550,6 +922,21 @@ Insight Partners,Jasper,participation
 Insight Partners,SentinelOne,participation
 Insight Partners,Twitter,participation
 Insight Partners,Shopify,participation
+Insight Partners,Snorkel AI,participation
+Insight Partners,CommerceIQ,participation
+Insight Partners,Alteryx,participation
+Insight Partners,Qbiq,participation
+Insight Partners,E2B,participation
+Insight Partners,Pluralsight,participation
+Insight Partners,Udemy,participation
+Insight Partners,Viz.ai,participation
+Insight Partners,Cleerly,participation
+Insight Partners,Hinge Health,participation
+Insight Partners,BrightEdge,participation
+Insight Partners,Sisense,participation
+Insight Partners,Metabase,participation
+Insight Partners,Kintsugi,participation
+Insight Partners,Yext,participation
 Intel Capital,Prophesee,participation
 Intel Capital,Horizon Robotics,participation
 Intel Capital,Stability AI,participation
@@ -638,6 +1025,23 @@ Kleiner Perkins,Rippling,participation
 Kleiner Perkins,Harvey AI,participation
 Kleiner Perkins,Glean,participation
 Kleiner Perkins,Viz.ai,participation
+Kleiner Perkins,OpenEvidence,participation
+Kleiner Perkins,Labelbox,participation
+Kleiner Perkins,Ambience Healthcare,participation
+Kleiner Perkins,Duolingo,participation
+Kleiner Perkins,Reevo,participation
+Kleiner Perkins,Superblocks,participation
+Kleiner Perkins,Applied Compute,participation
+Kleiner Perkins,LMArena,participation
+Kleiner Perkins,Remind,participation
+Kleiner Perkins,Hippocratic AI,participation
+Kleiner Perkins,Looker (2019 - 2600),participation
+Kleiner Perkins,Fintool,participation
+Kleiner Perkins,Infinitus,participation
+Kleiner Perkins,Segment (Customer Data Platform),participation
+Kleiner Perkins,Alkira,participation
+Kleiner Perkins,Incorta,participation
+Kleiner Perkins,Handshake AI,participation
 Kuaishou Technology,Kuaishou,participation
 Kuaishou Technology,Kling AI (modèle vidéo interne),participation
 Kuaishou Technology,investissements stratégiques dans des startups IA chinoises,participation
@@ -713,6 +1117,7 @@ Meritech Capital Partners,UiPath,participation
 Meritech Capital Partners,Roblox,participation
 Meritech Capital Partners,Glean,participation
 Meritech Capital Partners,Scale AI,participation
+Meritech Capital Partners,depthfirst,participation
 Millennium Management LLC,WhiteFiber,participation
 Millennium Management LLC,Positions liquides majeures sur Nvidia,participation
 Millennium Management LLC,Microsoft,participation
@@ -751,6 +1156,15 @@ NEA,Cloudflare,participation
 NEA,Plaid,participation
 NEA,Workday,participation
 NEA,Salesforce (historique),participation
+NEA,Bluefish,participation
+NEA,Bluefish AI,participation
+NEA,Perplexity,participation
+NEA,Weaviate,participation
+NEA,Anyscale,participation
+NEA,Outrider,participation
+NEA,MasterClass,participation
+NEA,Metabase,participation
+NEA,Woebot Health,participation
 NPS,Samsung Electronics,participation
 NPS,SK Hynix,participation
 NPS,Nvidia,participation
@@ -775,6 +1189,9 @@ Norwest Venture Partners,Udemy,participation
 Norwest Venture Partners,Gong,participation
 Norwest Venture Partners,FireEye,participation
 Norwest Venture Partners,Swiggy,participation
+Norwest Venture Partners,Lumana,participation
+Norwest Venture Partners,Talkspace,participation
+Norwest Venture Partners,Generalist AI,participation
 Novalis Biotech,Altavo GmbH,participation
 Novalis Biotech,Biotechs et plateformes d'IA génomique européennes,participation
 OpenAI Startup Fund,1X Technologies,participation
@@ -801,6 +1218,8 @@ Prosus,iFood,participation
 Prosus,Stack Overflow,participation
 Prosus,PayU,participation
 Prosus,Oda,participation
+Prosus,Udemy,participation
+Prosus,GoStudent,participation
 Publicis Groupe,AMI,participation
 Publicis Groupe,CoreAI (plateforme IA interne de 300 M€),participation
 Publicis Groupe,investissements via Iris Capital / Publicis Ventures,participation
@@ -835,6 +1254,8 @@ Renaissance Technologies,Positions quantitatives liquides sur les actions mondia
 Renaissance Technologies,Meta,participation
 Renaissance Technologies,Alphabet,participation
 Renaissance Technologies,etc.),participation
+Renaissance Technologies,Zoom Video Communications,participation
+Renaissance Technologies,POET Technologies,participation
 Renaud Heitz,Exotec,participation
 Renaud Heitz,startups françaises de robotique industrielle et d'IA,participation
 Robin Capital,Dexter,participation
@@ -895,6 +1316,11 @@ Silver Lake,Waymo,participation
 Silver Lake,Qualtrics (acquis),participation
 Silver Lake,Vantage Data Centers,participation
 Silver Lake,Endeavor,participation
+Silver Lake,Stripe,participation
+Silver Lake,Reliance Jio,participation
+Silver Lake,Software AG(ARIS),participation
+Silver Lake,Carbon Health,participation
+Silver Lake,Electronic Arts,participation
 SoftBank Group,Sprint(84%),participation
 SoftBank Group,Alibaba Group(30%),participation
 SoftBank Group,Arm (100%),participation
@@ -936,6 +1362,7 @@ Sony Innovation Fund,Cogitai,participation
 Sony Innovation Fund,Tier IV,participation
 Sony Innovation Fund,Raspberry Pi,participation
 Sony Innovation Fund,startups IA créative,participation
+Sony Innovation Fund,Defined.ai,participation
 Sovereign AI Fund,Ineffable Intelligence,participation
 Sovereign AI Fund,Infrastructures GPU,participation
 Sovereign AI Fund,datacenters et startups d'IA souveraine,participation
@@ -962,6 +1389,10 @@ T. Rowe Price Associates,Databricks,participation
 T. Rowe Price Associates,Canva,participation
 T. Rowe Price Associates,Stripe,participation
 T. Rowe Price Associates,Rivian,participation
+T. Rowe Price Associates,Doximity,participation
+T. Rowe Price Associates,insitro,participation
+T. Rowe Price Associates,Cleerly,participation
+T. Rowe Price Associates,Color Health,participation
 TGFS Technologiegründerfonds Sachsen,Altavo GmbH,participation
 TGFS Technologiegründerfonds Sachsen,Startups de semi-conducteurs et d'IA de la Silicon Saxony,participation
 TUDAG TU Dresden AG,Altavo GmbH,participation
@@ -980,6 +1411,12 @@ Temasek Holdings,NVIDIA,participation
 Temasek Holdings,BlackRock,participation
 Temasek Holdings,GlobalFoundries,participation
 Temasek Holdings,Sea Limited,participation
+Temasek Holdings,AMI Labs,participation
+Temasek Holdings,Pasqal,participation
+Temasek Holdings,Stripe,participation
+Temasek Holdings,insitro,participation
+Temasek Holdings,Rokid,participation
+Temasek Holdings,Lumen Technologies,participation
 Theory Ventures,OLLAMA,participation
 Theory Ventures,LanceDB,participation
 Theory Ventures,MotherDuck,participation
@@ -1006,6 +1443,9 @@ Tiger Global Management,Scale AI,participation
 Tiger Global Management,Flipkart,participation
 Tiger Global Management,Snowflake,participation
 Tiger Global Management,Nubank,participation
+Tiger Global Management,PathAI,participation
+Tiger Global Management,Komodo Health,participation
+Tiger Global Management,Hinge Health,participation
 Toyota Ventures,AMI,participation
 Toyota Ventures,AMI Labs,participation
 Toyota Ventures,Joby Aviation,participation
@@ -1175,6 +1615,59 @@ State Street Corporation,Tesla,participation
 State Street Corporation,Apple,participation
 State Street Corporation,Alphabet,participation
 State Street Corporation,Broadcom (via fonds indiciels SPDR),participation
+State Street Corporation,JPMorgan Chase & Co,participation
+State Street Corporation,Microchip Technology,participation
+State Street Corporation,Juniper Networks,participation
+State Street Corporation,Berkshire Hathaway,participation
+State Street Corporation,NeoGenomics,participation
+State Street Corporation,Blackstone,participation
+State Street Corporation,DigitalBridge,participation
+State Street Corporation,Teladoc Health,participation
+State Street Corporation,Goldman Sachs,participation
+State Street Corporation,Baker Hughes,participation
+State Street Corporation,Dow,participation
+State Street Corporation,The Estée Lauder Companies (EL),participation
+State Street Corporation,Franklin Templeton,participation
+State Street Corporation,Bristol Myers Squibb (BMS),participation
+State Street Corporation,Synopsys,participation
+State Street Corporation,AeroVironment,participation
+State Street Corporation,BNY,participation
+State Street Corporation,Caterpillar (Cat Minestar),participation
+State Street Corporation,Thermo Fisher Scientific,participation
+State Street Corporation,Nike,participation
+State Street Corporation,Microsoft(Teams),participation
+State Street Corporation,BlackRock (7.66%),participation
+State Street Corporation,Abbott,participation
+State Street Corporation,Eli Lilly,participation
+State Street Corporation,Tandem Diabetes Care,participation
+State Street Corporation,Insulet,participation
+State Street Corporation,Dexcom,participation
+State Street Corporation,Verisk Analytics,participation
+State Street Corporation,GXO Logistics,participation
+State Street Corporation,John Deere,participation
+State Street Corporation,Merck & Co,participation
+State Street Corporation,Amgen,participation
+State Street Corporation,AbbVie,participation
+State Street Corporation,McKesson,participation
+State Street Corporation,Accenture (Applied Intelligence),participation
+State Street Corporation,PayPal,participation
+State Street Corporation,SEI,participation
+State Street Corporation,D.R. Horton,participation
+State Street Corporation,Agilent Technologies,participation
+State Street Corporation,T. Rowe Price,participation
+State Street Corporation,Gilead,participation
+State Street Corporation,Solventum,participation
+State Street Corporation,IQVIA,participation
+State Street Corporation,Omnicom Group,participation
+State Street Corporation,Interpublic Group (IPG),participation
+State Street Corporation,Adobe (Firefly integrations),participation
+State Street Corporation,Supermicro,participation
+State Street Corporation,AT&T,participation
+State Street Corporation,Verizon Communications,participation
+State Street Corporation,Cisco (Webex),participation
+State Street Corporation,Veeva Systems,participation
+State Street Corporation,Accenture,participation
+State Street Corporation,T. Rowe Price Associates (dup),participation
 Jensen Huang,Nvidia,participation
 Jensen Huang,Nvidia Corporation (~3,participation
 Jensen Huang,5% du capital),participation
@@ -1193,6 +1686,17 @@ Fidelity Management & Research (FMR),xAI,participation
 Fidelity Management & Research (FMR),SpaceX,participation
 Fidelity Management & Research (FMR),Databricks,participation
 Fidelity Management & Research (FMR),Stripe,participation
+Fidelity Management & Research (FMR),Cleerly,participation
+Fidelity Management & Research (FMR),Freenome,participation
+Fidelity Management & Research (FMR),Reddit,participation
+Fidelity Management & Research (FMR),Crusoe,participation
+Fidelity Management & Research (FMR),ODDITY Tech,participation
+Fidelity Management & Research (FMR),Fanatics,participation
+Fidelity Management & Research (FMR),Cloudflare,participation
+Fidelity Management & Research (FMR),AMD,participation
+Fidelity Management & Research (FMR),Ambarella,participation
+Fidelity Management & Research (FMR),Astera Labs,participation
+Fidelity Management & Research (FMR),Ciena,participation
 BDC Capital,DarwinAI,participation
 BDC Capital,Kinova,participation
 BDC Capital,Cohere,participation
@@ -1217,6 +1721,50 @@ Andreessen Horowitz,xAI,participation
 Andreessen Horowitz,Character.AI,participation
 Andreessen Horowitz,Scale AI,participation
 Andreessen Horowitz,Safe Superintelligence,participation
+Andreessen Horowitz,Replit,participation
+Andreessen Horowitz,Labelbox,participation
+Andreessen Horowitz,Abridge,participation
+Andreessen Horowitz,Ambience Healthcare,participation
+Andreessen Horowitz,Mixpanel,participation
+Andreessen Horowitz,Stripe,participation
+Andreessen Horowitz,Tako,participation
+Andreessen Horowitz,Oboe,participation
+Andreessen Horowitz,Raspberry AI,participation
+Andreessen Horowitz,Further AI,participation
+Andreessen Horowitz,Salient,participation
+Andreessen Horowitz,Boltz,participation
+Andreessen Horowitz,Periodic Labs,participation
+Andreessen Horowitz,Leo AI,participation
+Andreessen Horowitz,Unconventional AI,participation
+Andreessen Horowitz,LMArena,participation
+Andreessen Horowitz,Keycard,participation
+Andreessen Horowitz,Hippocratic AI,participation
+Andreessen Horowitz,insitro,participation
+Andreessen Horowitz,Komodo Health,participation
+Andreessen Horowitz,Freenome,participation
+Andreessen Horowitz,Memora Health,participation
+Andreessen Horowitz,Included Health,participation
+Andreessen Horowitz,Ambiance,participation
+Andreessen Horowitz,Wiz2,participation
+Andreessen Horowitz,BlackForest Labs,participation
+Andreessen Horowitz,Anyscale,participation
+Andreessen Horowitz,Stoïk,participation
+Andreessen Horowitz,X,participation
+Andreessen Horowitz,Genius,participation
+Andreessen Horowitz,Cresta,participation
+Andreessen Horowitz,Anki,participation
+Andreessen Horowitz,Udacity,participation
+Andreessen Horowitz,Infinitus,participation
+Andreessen Horowitz,Honor,participation
+Andreessen Horowitz,Accolade,participation
+Andreessen Horowitz,Doctor On Demand,participation
+Andreessen Horowitz,Reface,participation
+Andreessen Horowitz,Plivo,participation
+Andreessen Horowitz,Slack (Salesforce),participation
+Andreessen Horowitz,Air Space Intelligence,participation
+Andreessen Horowitz,Hex,participation
+Andreessen Horowitz,Preset,participation
+Andreessen Horowitz,Protege,participation
 ARK Investment Management LLC,Recursion Pharmaceuticals,participation
 ARK Investment Management LLC,Tesla,participation
 ARK Investment Management LLC,Nvidia,participation
@@ -1226,6 +1774,7 @@ ARK Investment Management LLC,xAI,participation
 ARK Investment Management LLC,Figure AI,participation
 ARK Investment Management LLC,UiPath,participation
 ARK Investment Management LLC,Palantir,participation
+ARK Investment Management LLC,Zoom Video Communications,participation
 Nissan,Wayve,participation
 Nissan,WeRide,participation
 Nissan,Alliance Ventures (co-fondateur),participation
@@ -1250,6 +1799,12 @@ Coatue Management,ByteDance,participation
 Coatue Management,Scale AI,participation
 Coatue Management,Nvidia,participation
 Coatue Management,Mistral AI,participation
+Coatue Management,OpenEvidence,participation
+Coatue Management,Cyera,participation
+Coatue Management,Skild AI,participation
+Coatue Management,Komodo Health,participation
+Coatue Management,Hinge Health,participation
+Coatue Management,Hedra,participation
 EQT Ventures,1X Technologies,participation
 EQT Ventures,Handshake AI,participation
 EQT Ventures,Hugging Face,participation
@@ -1270,6 +1825,10 @@ Founders Fund,Scale AI,participation
 Founders Fund,OpenAI (historique),participation
 Founders Fund,Rippling,participation
 Founders Fund,Neuralink,participation
+Founders Fund,Forward,participation
+Founders Fund,Sword Health,participation
+Founders Fund,Included Health,participation
+Founders Fund,Hedra,participation
 Inovia Capital,DarwinAI,participation
 Inovia Capital,Cohere,participation
 Inovia Capital,Hopper,participation
@@ -1293,6 +1852,7 @@ S4S Ventures,Startups AdTech,participation
 S4S Ventures,MarTech et IA créative,participation
 Sandwater,1X Technologies,participation
 Sandwater,Startups européennes de technologie climatique et d'IA,participation
+Sandwater,1X Technologies(OpenAI),participation
 Skagerak Capital,1X Technologies,participation
 Skagerak Capital,Airthings,participation
 Skagerak Capital,Kahoot! (historique),participation
@@ -1309,6 +1869,7 @@ Elon Musk,X Corp,participation
 Elon Musk,Neuralink,participation
 Elon Musk,The Boring Company,participation
 Elon Musk,DeepMind (historique),participation
+Elon Musk,X,participation
 Gaocheng Capital,Yitu Technology,participation
 Gaocheng Capital,Yonyou,participation
 Gaocheng Capital,Ming Yuan Cloud,participation
@@ -1815,6 +2376,7 @@ CICC Capital,Horizon Robotics,participation
 CICC Capital,Cambricon,participation
 CICC Capital,Megvii,participation
 CICC Capital,ByteDance,participation
+CICC Capital,United Imaging Intelligence,participation
 CVS Health Ventures,Abridge,participation
 CVS Health Ventures,Carbon Health,participation
 CVS Health Ventures,Monogram Health,participation
@@ -2010,6 +2572,17 @@ Felicis,Canva,participation
 Felicis,Adyen,participation
 Felicis,Notion,participation
 Felicis,Guardant Health,participation
+Felicis,Mercor,participation
+Felicis,Periodic Labs,participation
+Felicis,Aaru,participation
+Felicis,LMArena,participation
+Felicis,Komodo Health,participation
+Felicis,Runway(Gen-2 / Gen-3),participation
+Felicis,Tines,participation
+Felicis,ProteinQure,participation
+Felicis,Weights & Biases,participation
+Felicis,DatologyAI,participation
+Felicis,Diffbot,participation
 Firebolt Ventures,Simbian,participation
 Firebolt Ventures,Straiker,participation
 Firebolt Ventures,Startups B2B SaaS et infrastructure IA en amorçage,participation
@@ -2305,6 +2878,7 @@ Plug and Play Tech Center,N26,participation
 Plug and Play Tech Center,Guardant Health,participation
 Plug and Play Tech Center,Rappi,participation
 Plug and Play Tech Center,Honey,participation
+Plug and Play Tech Center,Thread AI,participation
 Plug and Play Tech Center,Plug and Play Tech Center,ownership
 Point72 Ventures,Pokee AI,participation
 Point72 Ventures,Alto Neuroscience,participation
@@ -2750,3 +3324,561 @@ boldstart ventures,Kustomer (cédé à Meta),participation
 boldstart ventures,Protect AI,participation
 boldstart ventures,Clay,participation
 boldstart ventures,Superhuman,participation
+8VC,Cognition AI,participation
+8VC,Generalist AI,participation
+A.P. Moller Holding,Doctolib,participation
+A16z Scout Fund,AdsGency,participation
+Andreessen Horowitz,A16z Scout Fund,ownership
+Amplify Partners,Antithesis,participation
+Amplify Partners,Boltz,participation
+Amplify Partners,Hex,participation
+Amplify Partners,DatologyAI,participation
+Amplify Partners,Diffbot,participation
+BDT and MSD Partners,Cera Care,participation
+Bank of China Group Investment,Megvii,participation
+Bank of China,Bank of China Group Investment,ownership
+Berkeley Angel Network,InOrbit,participation
+Blackstone Innovations Investments,7AI,participation
+Blackstone,Blackstone Innovations Investments,ownership
+Breakaway Partners,Komodo Health,participation
+Burda Principal Investments,Skillshare,participation
+Hubert Burda Media,Burda Principal Investments,ownership
+CDH Investments,DeepGlint,participation
+CHAPS Holding,ChapsVision,participation
+CPP Investments,insitro,participation
+Carma Fund,Acorai,participation
+China Internet Investment Fund,CloudWalk Technology,participation
+Coherence Fund,Brisk Teaching,participation
+Coherence Fund,Diffit,participation
+DCVC,Unconventional AI,participation
+DSC Investment,Riiid,participation
+Decibel Partners,Strella,participation
+Decibel Partners,Scrunch AI,participation
+Desert Angels,Picmonic,participation
+Elaia Partners,ARMIS.tech,participation
+Energy Impact Partners,Atomic Canyon,participation
+Entrepreneurs Roundtable Accelerator (ERA),Blended,participation
+Essence VC,Keycard,participation
+European Innovation Council Fund,Diabeloop,participation
+Evolve Healthcare Partners,Cera Care,participation
+Fusion Fund,Rhino Federated Computing,participation
+Generation Investment Management,Doctolib,participation
+Generation Investment Management,Innovaccer,participation
+Generation Investment Management,Spring Health,participation
+Golden Angels Investors,Acorai,participation
+Greylock Partners,Netic,participation
+Greylock Partners,Ambiance,participation
+Greylock Partners,Lyra Health,participation
+Greylock Partners,7AI,participation
+Greylock Partners,Bretton AI,participation
+Greylock Partners,Seesaw,participation
+Greylock Partners,Included Health,participation
+Guggenheim Investments,CreativeX,participation
+HAT Technology Fund 4,Huma,participation
+Hong Kong Investment Corporation,StepFun,participation
+IMM Investment,Riiid,participation
+Inspara Partners,Lecturio,participation
+Lightspeed China Partners,Hesai Technology,participation
+Magic Stone Alternative Investment,Unisound,participation
+Mantis VC,depthfirst,participation
+Mantis VC,Keycard,participation
+Marathon Management Partners,Straiker,participation
+Matrix Partners,Centaur Labs,participation
+Matrix Partners,Salient,participation
+Mayfield Fund,Aurascape,participation
+Modern Technical Fund (mtf.vc),Keycard,participation
+Norrsken VC,Ankar,participation
+Northwell Holdings,Memora Health,participation
+Northwell Holdings,Cognixion,participation
+Northwell Health,Northwell Holdings,ownership
+OMERS Growth Equity,Skillshare,participation
+OMERS,OMERS Growth Equity,ownership
+ONEVC,Tako,participation
+Ocean Azul Partners,Qbiq,participation
+Oriza Holdings,Unisound,participation
+Partech Partners,Amboss,participation
+Peak XV Partners,Alex,participation
+Point72 Private Investments,Heidi Health,participation
+Point72 Asset Management,Point72 Private Investments,ownership
+Premji Invest,Hippocratic AI,participation
+Providence Equity Partners,Seesaw,participation
+Providence Equity Partners,Smartly.io,participation
+Qatar Investment Authority,Apptronik,participation
+Qatar Investment Authority,Positron,participation
+Qatar Investment Authority,Skyryse,participation
+Qualium Investissement,ChapsVision,participation
+Random Forest VC,Qbiq,participation
+SEEK Investments,Gizmo,participation
+SEEK,SEEK Investments,ownership
+SV Angel,Abridge,participation
+SV Angel,Anam,participation
+SV Angel,depthfirst,participation
+SV Angel,Netic,participation
+SV Angel,ClassDojo,participation
+SV Angel,Hippocratic AI,participation
+SV Angel,Science Corporation,participation
+Saga Invest,Ask Mona,participation
+Scott Johnston,E2B,participation
+SoftBank Vision Fund 2,Aidoc,participation
+SoftBank Vision Fund 2,Labelbox,participation
+SoftBank Vision Fund 2,Riiid,participation
+SoftBank Vision Fund 2,Forward,participation
+SoftBank Vision Fund 2,Big Health,participation
+SoftBank Vision Fund 2,JAKA Robotics,participation
+SoftBank Group,SoftBank Vision Fund 2,ownership
+Spectrum Equity,LinkedIn Learning,participation
+Spectrum Equity,Headspace,participation
+Sterling Partners,Lecturio,participation
+Summit Partners,Doctrine,participation
+Supernova Invest,Diabeloop,participation
+TLV Partners,Aidoc,participation
+TMT Investments,Praktika,participation
+Tapestry VC,Keycard,participation
+Technological Founder's Fund Saxony,Lecturio,participation
+The House Fund,LMArena,participation
+The MBA Fund,Creatify AI,participation
+UC Investments,LMArena,participation
+University of California,UC Investments,ownership
+Valor Equity Partners,K Health,participation
+Valor Equity Partners,Positron,participation
+Valor Equity Partners,MagicSchool AI,participation
+Valor Equity Partners,Neuralink,participation
+Vitruvian Partners,DentalMonitoring,participation
+Wellington Partners,Amboss,participation
+btov Partners,DeepL,participation
+Generali France,AI6 TECHOLOGIES,participation
+Greenoaks,Superblocks,participation
+Greenoaks,Applied Compute,participation
+Greenoaks,The Bot Company,participation
+Greenoaks,Viz.ai,participation
+Greenoaks,Sierra,participation
+Greenoaks,Personio,participation
+Greenoaks,Brex,participation
+Greenoaks,Commure,participation
+SIG China,Unisound,participation
+SIG China,ByteDance(Seedance),participation
+Susquehanna International Group,SIG China,ownership
+SVCI,Knostic,participation
+Steve Chen,Moonlake AI,participation
+Stripes,Dataiku,participation
+Stripes,Udemy,participation
+Stripes,Balto,participation
+Bezos Expeditions,Generalist AI,participation
+Bezos Expeditions,Grail,participation
+Bezos Expeditions,Synchron,participation
+Bezos Expeditions,Toloka,participation
+Blackstone,CoreWeave,participation
+Blackstone,Cyera,participation
+Blackstone,NIBC Bank,participation
+Blackstone,Cvent,participation
+Blackstone,Carbon Health,participation
+Blackstone,Wellframe,participation
+Blackstone,TaskUs,participation
+BoxGroup,depthfirst,participation
+BoxGroup,Serval,participation
+FinTech Collective,AgentSmyth,participation
+FinTech Collective,Numerated,participation
+Formation Group,Riiid,participation
+Fredrik Jung Abbou,Astrid Education,participation
+FundRx,Osmosis,participation
+ISALT,DentalMonitoring,participation
+IVP,Abridge,participation
+IVP,Amplitude,participation
+IVP,Baseten Technologies,participation
+IVP,MasterClass,participation
+IVP,Yext,participation
+Imagine K12,Remind,participation
+JLL Spark,Qbiq,participation
+JLL Spark,OpenSpace.ai,participation
+JLL,JLL Spark,ownership
+Jane Street,Antithesis,participation
+Janus Henderson,Amdocs Limited,participation
+Janus Henderson,Stratec,participation
+Janus Henderson,NICE,participation
+NFDG (Nat Friedman & Daniel Gross),Creatify AI,participation
+NFDG (Nat Friedman & Daniel Gross),Generalist AI,participation
+NFDG (Nat Friedman & Daniel Gross),Latitude,participation
+NFX,Maisa AI,participation
+NFX,Gizmo,participation
+NIBC Bank,OakNorth Credit Intelligence,participation
+Blackstone,NIBC Bank,ownership
+New Enterprise Associates (NEA),Sakana AI,participation
+New Enterprise Associates (NEA),Turi,participation
+New Enterprise Associates (NEA),Elastic,participation
+New Enterprise Associates (NEA),Duolingo,participation
+New Enterprise Associates (NEA),Bonsai,participation
+New Enterprise Associates (NEA),Xaira Therapeutics(États-Unis),participation
+New Enterprise Associates (NEA),Rocket.Chat,participation
+New Enterprise Associates (NEA),Norwest Venture Partners (dup),participation
+New Enterprise Associates (NEA),23andMe,participation
+New Enterprise Associates (NEA),Vori Health,participation
+Norges Bank,Capgemini,participation
+Norges Bank,Straumann,participation
+Norges Bank,Adidas,participation
+Norges Bank,Mobileye (Intel),participation
+Norges Bank,Valeo,participation
+Norges Bank,Legal & General,participation
+UPMC Enterprises,Penguin Ai,participation
+UPMC,UPMC Enterprises,ownership
+yabeo,Cera Care,participation
+83North,Celonis,participation
+83North,Foretellix,participation
+83North,Five Sigma,participation
+ATHOS KG,Doctolib,participation
+Addition,XetHub,participation
+Addition,Snorkel AI,participation
+Addition,Brightwheel,participation
+Addition,Anyscale,participation
+Addition,Tines,participation
+Alkeon,Actively AI,participation
+Alkeon,Ridgeline,participation
+AlleyCorp,Rhino Federated Computing,participation
+AlleyCorp,ClassTag,participation
+AlleyCorp,Vori Health,participation
+Amasia,Skillshare,participation
+Anamacara,Anam,participation
+Ares Management,Pluralsight,participation
+Arkin Digital Health,Rhino Federated Computing,participation
+Arthur Mensch,Mistral AI,participation
+Atomico,Corti,participation
+Atomico,Ankar,participation
+Atomico,Hinge Health,participation
+Atomico,Neko Health,participation
+Atomico,Factorial,participation
+Atreides Management,K Health,participation
+Atreides Management,Positron,participation
+Atreides Management,MagicSchool AI,participation
+Atreides Management,Skyryse,participation
+Beringea,CreativeX,participation
+Bloomberg Beta,Bluefish,participation
+Bloomberg Beta,Air Space Intelligence,participation
+Bloomberg Beta,Bluefish AI,participation
+Bloomberg Beta,Protege,participation
+Bloomberg Beta,Diffbot,participation
+Bloomberg,Bloomberg Beta,ownership
+Build Collective,Nabla,participation
+BuildGroup,VidMob,participation
+CRV,Encord,participation
+CRV,7AI,participation
+CRV,LanceDB,participation
+CRV,DYNA,participation
+CRV,Viz.ai,participation
+CRV,Color Health,participation
+CRV,Osmos,participation
+CRV,Vercel,participation
+CRV,Factorial,participation
+CRV,Protege,participation
+Canvas Prime,Bretton AI,participation
+Chemistry,Serval,participation
+Chemistry,Datacurve,participation
+Chimera,Agile Robots,participation
+China Everbright,Intellifusion,participation
+Claure Group,K Health,participation
+Clermont Group,OakNorth Credit Intelligence,participation
+Coalition Operators,Brisk Teaching,participation
+Conviction,OpenEvidence,participation
+Conviction,Chai Discovery(États-Unis),participation
+Creandum,Maisa AI,participation
+Creandum,Factorial,participation
+Credit Suisse,Rokid,participation
+UBS,Credit Suisse,ownership
+CyberFund,Questflow,participation
+DFJ,Doximity,participation
+DFJ Growth,Positron,participation
+DFJ Growth,Sisense,participation
+Daphni,Ankar,participation
+DigitalBridge,CoreWeave,participation
+DigitalBridge,Vantage Data Centers,participation
+Dodge & Cox,Hewlett Packard Enterprise (HPE),participation
+Dodge & Cox,State Street Corporation,participation
+Dodge & Cox,Baker Hughes,participation
+Dodge & Cox,Sanofi,participation
+Dodge & Cox,BNY,participation
+Dodge & Cox,Interpublic Group (IPG),participation
+EIFO,Corti,participation
+Emerson Collective,Brightwheel,participation
+Emerson Collective,Color Health,participation
+Episode One,StackOne,participation
+Fifty Years,Elicit,participation
+Fifty Years,Manifold Bio,participation
+Footwork,Elicit,participation
+Footwork,Protege,participation
+Founder Collective,Seesaw,participation
+Helena,Positron,participation
+Highland Europe,Nabla,participation
+Highland Europe,Jellysmack,participation
+Holtzbrinck Digital,Amboss,participation
+Holtzbrinck Digital,Lecturio,participation
+Holtzbrinck Publishing Group,Holtzbrinck Digital,ownership
+ICBC International,Yitu Technology,participation
+ICBC,ICBC International,ownership
+ISAI,Pasqal,participation
+ISAI,NABOO,participation
+ISAI,Shopmium,participation
+Illuminate Financial,Straiker,participation
+Innovacom,Diabeloop,participation
+Kaya,E2B,participation
+Kreaxi,Diabeloop,participation
+LDVP,LMArena,participation
+Leaps by Bayer,Huma,participation
+Leaps by Bayer,Ada Health,participation
+Bayer,Leaps by Bayer,ownership
+LearnStart,Osmosis,participation
+Learn Capital,LearnStart,ownership
+LionBird,Rhino Federated Computing,participation
+M12,Innovaccer,participation
+M12,Bonsai,participation
+M12,Oosto(anciennement AnyVision - Israël/USA),participation
+M12,PandaDoc,participation
+M12,Nautilus Labs,participation
+M12,Ridgeline,participation
+M12,Incorta,participation
+M12,DatologyAI,participation
+Microsoft,M12,ownership
+MAIF Avenir,NABOO,participation
+MAIF,MAIF Avenir,ownership
+Mark Cuban Companies,Brightwheel,participation
+MedTech Innovator,Acorai,participation
+Millennium New Horizons,Creatify AI,participation
+Millennium Management,Millennium New Horizons,ownership
+Morgenthaler,Doximity,participation
+Neo,Applied Compute,participation
+Neva SGR,Straiker,participation
+Intesa Sanpaolo,Neva SGR,ownership
+Nordstar,Aaru,participation
+Oak HC/FT,Ambience Healthcare,participation
+Oak HC/FT,Regard,participation
+Oak HC/FT,Komodo Health,participation
+Oak HC/FT,Commure,participation
+Omidyar Network,iMerit,participation
+Omidyar Network,Khanmigo,participation
+Perceptive Advisors,Freenome,participation
+Perceptive Advisors,Omada Health,participation
+Pitango,Knostic,participation
+Playfair,StackOne,participation
+Quantonation,Pasqal,participation
+Quantonation,Qblox,participation
+SBI,Majestic Labs AI,participation
+SEI,Avantos,participation
+SPDB International,Yitu Technology,participation
+SPDB International,Kyligence,participation
+Shanghai Pudong Development Bank,SPDB International,ownership
+Samsung NEXT,1X Technologies,participation
+Samsung NEXT,Centaur Labs,participation
+Samsung NEXT,Bonsai,participation
+Samsung NEXT,Superb AI,participation
+Samsung Electronics,Samsung NEXT,ownership
+Seedcamp,Dust,participation
+Seedcamp,Knostic,participation
+Seedcamp,Hunch,participation
+Seedcamp,NextRetreat,participation
+Seedcamp,Limbic,participation
+Seedstars,Blended,participation
+SignalFire,Explosion,participation
+SignalFire,Centaur Labs,participation
+SignalFire,Qualified Health,participation
+SignalFire,ClassDojo,participation
+SignalFire,Join,participation
+Social Starts,Osmosis,participation
+South Park Commons,Profound,participation
+South Park Commons,Further AI,participation
+South Park Commons,Brisk Teaching,participation
+South Park Commons,Baseten Technologies,participation
+Springbank Collective,Brisk Teaching,participation
+TPG Growth,Musixmatch,participation
+TPG,TPG Growth,ownership
+Tamarack Global,Antithesis,participation
+Target Global,Amboss,participation
+The Vanguard Group,IBM,participation
+The Vanguard Group,Nvidia,participation
+The Vanguard Group,Oracle,participation
+The Vanguard Group,Palantir,participation
+The Vanguard Group,Adobe,participation
+The Vanguard Group,Salesforce,participation
+The Vanguard Group,Vimeo,participation
+The Vanguard Group,JPMorgan Chase & Co,participation
+The Vanguard Group,Microchip Technology,participation
+The Vanguard Group,HubSpot,participation
+The Vanguard Group,Juniper Networks,participation
+The Vanguard Group,Twilio,participation
+The Vanguard Group,Lumen Technologies,participation
+The Vanguard Group,Amdocs Limited,participation
+The Vanguard Group,Zoom Video Communications,participation
+The Vanguard Group,Five9,participation
+The Vanguard Group,TSMC (foundry),participation
+The Vanguard Group,State Street Corporation,participation
+The Vanguard Group,Capgemini,participation
+The Vanguard Group,Straumann,participation
+The Vanguard Group,AstraZeneca,participation
+The Vanguard Group,NeoGenomics,participation
+The Vanguard Group,DigitalBridge,participation
+The Vanguard Group,Teladoc Health,participation
+The Vanguard Group,MUFG,participation
+The Vanguard Group,SMBC,participation
+The Vanguard Group,Mizuho,participation
+The Vanguard Group,Varonis,participation
+The Vanguard Group,Warner Music Group(catalogue),participation
+The Vanguard Group,Lenovo(PC),participation
+The Vanguard Group,Netflix(Entertainment),participation
+The Vanguard Group,BMW,participation
+The Vanguard Group,Roche (Flatiron Health ),participation
+The Vanguard Group,Baker Hughes,participation
+The Vanguard Group,Dow,participation
+The Vanguard Group,e.l.f. Beauty (ELF),participation
+The Vanguard Group,Coty (COTY),participation
+The Vanguard Group,The Estée Lauder Companies (EL),participation
+The Vanguard Group,Uber,participation
+The Vanguard Group,SAP(Signavio),participation
+The Vanguard Group,Schaeffler,participation
+The Vanguard Group,ABB,participation
+The Vanguard Group,Adecco,participation
+The Vanguard Group,Samsung Electronics,participation
+The Vanguard Group,Publicis Groupe,participation
+The Vanguard Group,nCino,participation
+The Vanguard Group,Sanofi,participation
+The Vanguard Group,Bristol Myers Squibb (BMS),participation
+The Vanguard Group,Bayer,participation
+The Vanguard Group,Merck KGaA,participation
+The Vanguard Group,Synopsys,participation
+The Vanguard Group,AeroVironment,participation
+The Vanguard Group,BNY,participation
+The Vanguard Group,Caterpillar (Cat Minestar),participation
+The Vanguard Group,Komatsu,participation
+The Vanguard Group,Brenntag Specialties,participation
+The Vanguard Group,CrowdStrike (60 à 75 milliards $),participation
+The Vanguard Group,Fortinet,participation
+The Vanguard Group,Check Point Software (18 à 22 milliards),participation
+The Vanguard Group,Paylocity,participation
+The Vanguard Group,Thermo Fisher Scientific,participation
+The Vanguard Group,Workday,participation
+The Vanguard Group,Nike,participation
+The Vanguard Group,Adidas,participation
+The Vanguard Group,Under Armour,participation
+The Vanguard Group,Microsoft(Teams),participation
+The Vanguard Group,Twist,participation
+The Vanguard Group,SF Express,participation
+The Vanguard Group,ASE Group,participation
+The Vanguard Group,Radnet,participation
+The Vanguard Group,Abbott,participation
+The Vanguard Group,Datadog (Bits AI),participation
+The Vanguard Group,Eli Lilly,participation
+The Vanguard Group,Health Catalyst,participation
+The Vanguard Group,Quanta Computer,participation
+The Vanguard Group,Tandem Diabetes Care,participation
+The Vanguard Group,Insulet,participation
+The Vanguard Group,Dexcom,participation
+The Vanguard Group,Guidewire Software,participation
+The Vanguard Group,Verisk Analytics,participation
+The Vanguard Group,ZTE,participation
+The Vanguard Group,GXO Logistics,participation
+The Vanguard Group,John Deere,participation
+The Vanguard Group,Mobileye (Intel),participation
+The Vanguard Group,Novatek,participation
+The Vanguard Group,Merck & Co,participation
+The Vanguard Group,Amgen,participation
+The Vanguard Group,AbbVie,participation
+The Vanguard Group,Allscripts,participation
+The Vanguard Group,McKesson,participation
+The Vanguard Group,EXL Service,participation
+The Vanguard Group,WNS,participation
+The Vanguard Group,Accenture,participation
+The Vanguard Group,SES,participation
+The Vanguard Group,PayPal,participation
+The Vanguard Group,Shift4,participation
+The Vanguard Group,Thomson Reuters(Westlaw),participation
+The Vanguard Group,John Wiley & Sons,participation
+The Vanguard Group,Bentley Systems,participation
+The Vanguard Group,Nemetschek (Archicad),participation
+The Vanguard Group,NICE,participation
+The Vanguard Group,LVMH,participation
+The Vanguard Group,SEI,participation
+The Vanguard Group,D.R. Horton,participation
+The Vanguard Group,Agilent Technologies,participation
+The Vanguard Group,Ares Management,participation
+The Vanguard Group,Prosus (Naspers),participation
+The Vanguard Group,T. Rowe Price Associates (dup),participation
+The Vanguard Group,Universal Health Services,participation
+The Vanguard Group,Siemens Healthineers,participation
+The Vanguard Group,Gilead,participation
+The Vanguard Group,Solventum,participation
+The Vanguard Group,IQVIA,participation
+The Vanguard Group,Exact Sciences,participation
+The Vanguard Group,China Mobile,participation
+The Vanguard Group,Foxconn,participation
+The Vanguard Group,Continental,participation
+The Vanguard Group,Trip.com,participation
+The Vanguard Group,New Oriental,participation
+The Vanguard Group,TAL Education,participation
+The Vanguard Group,Ouster,participation
+The Vanguard Group,Valeo,participation
+The Vanguard Group,Advantech,participation
+The Vanguard Group,Vuzix,participation
+The Vanguard Group,Legal & General,participation
+The Vanguard Group,Omnicom Group,participation
+The Vanguard Group,Interpublic Group (IPG),participation
+The Vanguard Group,Havas Group,participation
+The Vanguard Group,Shopify (e‑commerce ads automation),participation
+The Vanguard Group,Roku,participation
+The Vanguard Group,Integral Ad Science,participation
+The Vanguard Group,Dell Technologies,participation
+The Vanguard Group,Supermicro,participation
+The Vanguard Group,Sinch,participation
+The Vanguard Group,AT&T,participation
+The Vanguard Group,Verizon Communications,participation
+The Vanguard Group,CSG Systems,participation
+The Vanguard Group,Cisco (Webex),participation
+The Vanguard Group,RingCentral,participation
+Thoma Bravo,Verint,participation
+Thoma Bravo,Qlik,participation
+Transcend Network,Diffit,participation
+Venrock,Suki AI,participation
+Venrock,Included Health,participation
+Venrock,Numerated,participation
+Venrock,Suki,participation
+Venrock,Doctor On Demand,participation
+Venrock,Skyryse,participation
+Venrock,Lyra Health,participation
+Vermilion Cliffs,Keycard,participation
+Viking Global Investors,Color Health,participation
+Village Global,Maisa AI,participation
+Village Global,AirOps,participation
+Wayra,Blended,participation
+Telefónica,Wayra,ownership
+WndrCo,Creatify AI,participation
+WndrCo,PlayerZero,participation
+xdeck,Lawx,participation
+Chr. Augustinus Fabriker,Corti,participation
+Entrepreneurs First,Tractable,participation
+Entrepreneurs First,Cleo,participation
+Entrepreneurs First,Magic Pony Technology,participation
+Entrepreneurs First,Azimo,participation
+Gillian Tan,Stripe,participation
+Guillaume Lample,Mistral AI,participation
+Impact Engine,OnlineMedEd,participation
+K5 Global,Aaru,participation
+Laconia,Bluefish,participation
+Max Levchin,Stripe,participation
+Max Levchin,Chroma,participation
+Pablo Legorreta,K Health,participation
+Patrice Evra,Praktika,participation
+Paul Graham,ClassDojo,participation
+Peter Thiel,Quantum Systems,participation
+Peter Thiel,Stripe,participation
+Peter Thiel,Cleerly,participation
+Peter Thiel,Blackrock Neurotech,participation
+TCV,Aidoc,participation
+TCV,Mollie,participation
+TCV,Actively AI,participation
+TCV,Redis,participation
+TCV,Act-On Software,participation
+Taipei Medical University (Asie),Acorai,participation
+Timothée Lacroix,Mistral AI,participation
+Vanguard Group,Microsoft,participation
+Vanguard Group,Tempus AI,participation
+Vanguard Group,Meta,participation
+Vanguard Group,Hewlett Packard Enterprise (HPE),participation
+Vanguard Group,Veeva Systems,participation
+Vanguard Group,Genedata,participation
+Walden International,SambaNova,participation
+Walden International,Biren Technology,participation
+Walden International,Pokee AI,participation

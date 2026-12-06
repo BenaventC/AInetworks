@@ -27,7 +27,7 @@
 \small Université Paris Dauphine -- PSL
 \and Bruno Chaves\\
 \small Université Paris Dauphine -- PSL}
-\date{5 décembre 2026}
+\date{6 décembre 2026\\\small Version 0.1}
 
 \begin{document}
 \maketitle
@@ -53,7 +53,7 @@ elles sont insérées. La constitution combine recherche sur sources ouvertes,
 assistance d'agents, apports documentaires, contrôle humain et intégration
 itérative. Nous décrivons le modèle de données, les règles de rapprochement et
 d'arbitrage, les instruments de traçabilité, ainsi que l'état et les limites
-d'un instantané de travail extrait le 5 décembre 2026. Deux graphiques décrivent
+d'un instantané de travail extrait le 6 décembre 2026. Deux graphiques décrivent
 la couverture des champs et l'activité enregistrée dans le journal ; une annexe
 retrace les étapes documentées du projet. Les données constituent un instrument
 d'enquête relationnelle, non une mesure exhaustive ou une preuve indépendante de
@@ -388,7 +388,7 @@ non attribués ne peut pas être reconstituée automatiquement.
 Les journaux, sauvegardes et audits contribuent à la relecture des opérations ;
 ils ne garantissent pas une provenance complète pour chaque valeur de la
 base. Le répertoire des sources de travail et les exports d'audit sont locaux
-et non versionnés dans l'organisation documentée au 5 décembre 2026. Leur
+et non versionnés dans l'organisation documentée au 6 décembre 2026. Leur
 disponibilité dépend donc de leur conservation séparée \cite{imports,journal}.
 Le dépôt se réclame de la licence CC BY 4.0 pour ses contenus
 \cite{repository} ; les droits et conditions des sources tierces doivent être
@@ -402,9 +402,10 @@ version figée et publication pérenne restent des points à renforcer.
 
 \section{Description de l'instantané de travail}
 
-Les chiffres suivants décrivent l'état local interrogé le 5 décembre 2026 à
-16\,h\,39 UTC. Il comporte des modifications non publiées : ce n'est pas une
-version archivée avec identifiant pérenne. Le fichier
+Le présent papier est la version 0.1. Les chiffres suivants décrivent l'état
+local interrogé le 6 décembre 2026 à 17\,h\,49 UTC. La base comporte des
+modifications locales : cet instantané n'est pas une version archivée avec
+identifiant pérenne. Le fichier
 \path{document/data_paper_snapshot.json} conserve les résultats agrégés de
 l'extraction ; les nombres peuvent changer lors d'une actualisation de la base.
 Ils décrivent des enregistrements et non des organisations ou liens
@@ -416,11 +417,11 @@ indépendamment vérifiés.
 \toprule
 Table & Nombre de lignes \\
 \midrule
-Entreprises & 3\,958 \\
+Entreprises & 3\,969 \\
 Investisseurs & 646 \\
 Relations dans \texttt{partnerships} & 3\,923 \\
 Observations d'indicateurs historiques & 103 \\
-Événements dans \texttt{change\_log} & 16\,424 \\
+Événements dans \texttt{change\_log} & 17\,386 \\
 \bottomrule
 \end{tabular}
 \caption{Volumes de l'instantané local ; une ligne de journal n'est pas une
@@ -430,7 +431,7 @@ de lignes de \texttt{partnerships}.}
 \end{table}
 
 La figure~\ref{fig:coverage} mesure la présence des champs dans les
-3\,958 fiches entreprises. La présence signifie \texttt{non NULL} pour les
+3\,969 fiches entreprises. La présence signifie \texttt{non NULL} pour les
 champs numériques, et chaîne non vide pour les champs textuels ; elle ne
 garantit ni exactitude, ni fraîcheur, ni absence de valeurs génériques. En
 particulier, 180 fiches ont un champ d'acquisitions non vide, ce qui ne
@@ -440,19 +441,19 @@ signifie pas que les autres n'ont réalisé aucune acquisition.
 \centering
 \includegraphics[width=0.92\linewidth]{data_paper_couverture.png}
 \caption{Présence de champs dans les fiches entreprises, instantané du
-5 décembre 2026 à 16\,h\,39 UTC. Les nombres au bout des barres sont les
-effectifs renseignés ; dénominateur commun : 3\,958 fiches.}
+6 décembre 2026 à 17\,h\,49 UTC. Les nombres au bout des barres sont les
+effectifs renseignés ; dénominateur commun : 3\,969 fiches.}
 \label{fig:coverage}
 \end{figure}
 
 Les niveaux de validation des fiches entreprises se répartissent comme suit :
-939 non validées, 12 partiellement validées, 766 validées et 2\,241 à revoir
+939 non validées, 22 partiellement validées, 767 validées et 2\,241 à revoir
 plus tard. Ces catégories rendent visible l'état du processus éditorial, pas
 un taux d'exactitude mesuré.
 
-Le journal contient 15\,057 modifications de champs, 454 créations et
+Le journal contient 16\,008 modifications de champs, 465 créations et
 913 suppressions sur la période enregistrée du 1\textsuperscript{er} au
-5 décembre 2026. La figure~\ref{fig:journal} les présente par jour UTC : le
+6 décembre 2026. La figure~\ref{fig:journal} les présente par jour UTC : le
 nombre de fiches distinctes modifiées diffère du nombre de champs modifiés.
 Les suppressions comprennent notamment des fusions, nettoyages et migrations ;
 elles ne doivent pas être interprétées comme autant de disparitions d'acteurs.
@@ -473,15 +474,12 @@ représentées. Dernier jour potentiellement incomplet.}
 
 \paragraph{Intégrité et relations manquantes.}
 Dans cet instantané, \texttt{PRAGMA integrity\_check} renvoie \texttt{ok},
-mais \texttt{PRAGMA foreign\_key\_check} signale 617 violations de références
+mais \texttt{PRAGMA foreign\_key\_check} signale 615 violations de références
 concernant \texttt{partnerships}. Un contrôle d'intégrité physique positif ne
-prouve donc pas l'intégrité référentielle. Une vérification complémentaire à
-18\,h\,12 UTC sur la base locale, concordante avec les agrégats de l'instantané,
-dénombre 612 lignes distinctes concernées sur 3\,923, soit environ 15,6\,\%.
-Cinq de ces lignes présentent deux références invalides : les 617 violations
-ne correspondent donc pas à 617 liens distincts. La concordance des agrégats
-ne constitue toutefois pas une preuve d'identité bit à bit avec l'état extrait
-à 16\,h\,39. Les analyses de réseau doivent identifier ces lignes avant
+prouve donc pas l'intégrité référentielle. Ces violations touchent 610 lignes
+distinctes sur 3\,923, soit environ 15,5\,\%. Cinq lignes présentent deux
+références invalides ; les 615 violations ne correspondent donc pas à 615
+liens distincts. Les analyses de réseau doivent identifier ces lignes avant
 jointure, indiquer celles qu'elles excluent et ne pas traiter une jointure
 réussie comme une validation du contenu.
 
@@ -603,6 +601,10 @@ sectorielle. \\
 descriptives, réorganisation locale des sources et audits ; nouvelle migration
 d'investisseurs ; revue ciblée des acquisitions, puis fusion Cisco et Cisco
 Systems. Ajout d'une analyse du journal. \\
+\addlinespace[0.4em]
+6 décembre 2026 & Imports complémentaires danois et allemand ; actualisation du
+réseau et du Beamer investisseurs ; extraction d'un nouvel instantané et
+publication de la version 0.1 du data paper. \\
 \bottomrule
 \end{longtable}
 
@@ -640,24 +642,24 @@ Systems. Ajout d'une analyse du journal. \\
 Framework (AI RMF 1.0)}. \url{https://doi.org/10.6028/NIST.AI.100-1}.
 
 \bibitem{repository} Projet AI Networks. Dépôt, README et licence CC BY 4.0.
-\url{https://github.com/BenaventC/AInetworks}. État local consulté le
-5 décembre 2026 ; les changements en cours ne sont pas nécessairement publiés.
+\url{https://github.com/BenaventC/AInetworks}. État du projet consulté le
+6 décembre 2026.
 
 \bibitem{sources} Projet AI Networks. \path{SOURCES.md}, état local du
-5 décembre 2026.
+6 décembre 2026.
 
 \bibitem{conventions} Projet AI Networks. \path{conventions.md} et
-\path{public/sector_ontology.csv}, état local du 5 décembre 2026.
+\path{public/sector_ontology.csv}, état local du 6 décembre 2026.
 
 \bibitem{imports} Projet AI Networks. \path{scripts/README.md} et règles
-\path{.github/skills/data-import/SKILL.md}, état local du 5 décembre 2026.
+\path{.github/skills/data-import/SKILL.md}, état local du 6 décembre 2026.
 
 \bibitem{analyses} Projet AI Networks. \path{analyses/README.md} et
 \path{analyses/01_statistiques_entreprises.ipynb}, état local du
-5 décembre 2026.
+6 décembre 2026.
 
 \bibitem{journal} Projet AI Networks. \path{JOURNAL.md} et historique Git,
-état local du 5 décembre 2026.
+état local du 6 décembre 2026.
 
 \bibitem{iren} Benavent. \emph{AI Networks, IREN 2027}, support pédagogique,
 \path{document/Iren 2027 ai networks.pdf}, pages 3--6.

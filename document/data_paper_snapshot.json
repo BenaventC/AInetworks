@@ -1,34 +1,34 @@
 {
-  "extracted_at_utc": "2026-12-05T16:39:42+00:00",
+  "extracted_at_utc": "2026-12-06T17:49:15+00:00",
   "counts": {
-    "enterprises": 3958,
+    "enterprises": 3969,
     "investors": 646,
     "partnerships": 3923,
     "enterprise_metrics_history": 103,
-    "change_log": 16424
+    "change_log": 17386
   },
   "enterprise_nonempty_fields": {
-    "description": 3857,
-    "country": 3436,
-    "sector": 3637,
-    "capitalization": 1034,
-    "funds_raised": 1028,
-    "revenue_millions": 1179,
+    "description": 3868,
+    "country": 3447,
+    "sector": 3648,
+    "capitalization": 1042,
+    "funds_raised": 1047,
+    "revenue_millions": 1193,
     "main_acquisitions": 180
   },
   "enterprise_validation": {
     "0": 939,
-    "1": 12,
-    "2": 766,
+    "1": 22,
+    "2": 767,
     "3": 2241
   },
   "integrity_check": "ok",
-  "foreign_key_violations": 617,
+  "foreign_key_violations": 615,
   "change_log_events_by_operation": {
-    "update": 15057,
+    "update": 16008,
     "delete": 913,
-    "create": 454
+    "create": 465
   },
   "change_log_first_day": "2026-12-01",
-  "change_log_last_day": "2026-12-05"
+  "change_log_last_day": "2026-12-06"
 }

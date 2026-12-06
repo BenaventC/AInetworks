@@ -4,6 +4,94 @@ Journal de bord du projet *Réseaux d'acteurs IA*. **Toute modification de la ba
 (`database.db`) ou des notebooks d'analyse doit y être consignée** : date, objet,
 script ou méthode, volumes touchés, sauvegarde et commit associés.
 
+## 2026-12-06 — Data paper, version 0.1
+
+**Objet** : `document/data_paper_ai_networks.tex` et ses livrables.
+
+**Opération** : date et numéro de version ajoutés ; textes, tableaux et figures
+actualisés depuis l'extraction en lecture seule de
+`document/generate_data_paper_figures.py` à 17:49 UTC. L'instantané comprend
+3 969 entreprises, 646 investisseurs, 3 923 partenariats et 17 386 événements
+de journal. Le contrôle compte 615 violations de clés étrangères touchant
+610 lignes distinctes. PDF compilé deux fois avec `pdflatex` (10 pages, sans
+erreur ni référence non résolue).
+
+**Fichiers générés** : `document/data_paper_ai_networks.pdf`,
+`document/data_paper_snapshot.json`, `document/data_paper_couverture.png` et
+`document/data_paper_journal.png`.
+**Sauvegarde** : sans objet (document et figures).
+**Commit** : non committé.
+
+## 2026-12-06 — Import complémentaire des entreprises allemandes
+
+**Objet** : base (`enterprises`), lot de compléments allemands.
+
+**Opération** : `scripts/import_af_complements.js --apply` sur 975 lignes, en
+remplissage des champs vides uniquement : 793 fiches complétées, aucune création,
+176 lignes ignorées et 6 correspondances ambiguës laissées intactes. Les 636 valeurs
+de `company_status` « Unverified / Early-stage » ou « Early-stage (unverified) »
+qui auraient été importées ont été exclues ; seules 55 valeurs `Active` ont été ajoutées.
+Les 920 changements de champs ont été attribués dans `change_log`. Le backfill des
+domaines sectoriels a été exécuté après aperçu et n'a requis aucune mise à jour.
+
+**Contrôles** : intégrité SQLite valide ; volumes inchangés (3 969 entreprises,
+646 investisseurs, 3 923 partenariats) ; 615 violations de clés étrangères, même
+nombre qu'avant l'import. L'aperçu rejoué depuis l'archive donne zéro création et
+zéro mise à jour. Les 6 ambiguïtés et les anomalies préexistantes de PolyAI
+(plus de cinq secteurs) et de Stäubli Robotics (encodage de deux champs) restent
+à traiter séparément.
+
+**Sauvegarde** : `database_backups/database_before_german_enterprises_import_20261206_182651.db`.
+**Audit** : `exports/entreprises_allemandes_import_audit_20261206.json`.
+**Sources archivées** : `Complement_data/complement_Iren/Archives_Iren/entreprises_allemandes_complete.csv`
+et `entreprises_allemandes_migration.csv`.
+**Commit** : non committé.
+
+## 2026-12-06 — Import complémentaire des entreprises danoises
+
+**Objet** : base (`enterprises`), lot danois.
+
+**Opération** : import du CSV nettoyé de 16 lignes : 11 créations, une complétion de
+`Corti` (`strategic_partnerships`) et 4 lignes ignorées ; aucune ambiguïté. Les
+créations et la complétion sont attribuées à `import_af_complements_danish`.
+Les domaines sectoriels ont été recalculés après l'import.
+
+**Contrôles** : intégrité SQLite valide ; le rejeu de l'aperçu depuis l'archive
+donne zéro création et zéro mise à jour. Les volumes après import sont de
+3 969 entreprises, 646 investisseurs et 3 923 partenariats.
+
+**Sauvegarde** : sans objet (import non destructif avec remplissage des champs vides).
+**Audit** : `exports/entreprises_danoises_import_audit_20261206.json`.
+**Sources archivées** : `Complement_data/complement_Iren/Archives_Iren/entreprises_danoises_complete.csv`
+et `entreprises_danoises_complete_cleaned.csv`.
+**Commit** : non committé.
+
+## 2026-12-06 — Actualisation du Beamer du réseau investisseurs
+
+**Objet** : `analyses/latex/investor_network_beamer.tex` et son PDF.
+
+**Opération** : chiffres, classements, commentaires et cartes actualisés depuis
+`analyses/08_investor_network_map.ipynb` et la base courante ; 3 958 entreprises,
+646 investisseurs, 2 601 nœuds, 3 882 arcs. Le Beamer a été compilé deux fois avec
+`pdflatex` (12 pages, sans erreur ni débordement).
+**Contrôle** : la différence CSV/GEXF liée au couple BlackRock — NIBC Bank est
+signalée dans les diapositives et documentée dans l'entrée d'exécution du notebook.
+**Sauvegarde** : sans objet. **Commit** : non committé.
+
+## 2026-12-06 — Réexécution de la carte investisseurs
+
+**Objet** : notebook `analyses/08_investor_network_map.ipynb` et ses exports.
+
+**Opération** : réexécution des 17 cellules de code avec `.venv` (Python 3.12.1), sans erreur.
+Les sorties et artefacts ont été actualisés : 646 investisseurs, 3 883 lignes dans le
+CSV des relations, graphe de 2 601 noeuds. Les fichiers générés sont
+`analyses/exports/investor_network_edges.csv`, `analyses/exports/investor_network.gexf`
+et les trois images de réseau dans `analyses/images/`.
+**Contrôle** : le GEXF contient 3 882 arêtes : le couple orienté Blackstone → NIBC Bank
+apparaît deux fois dans le CSV (participation et ownership), mais `DiGraph` n'en conserve
+qu'une. Le code n'a pas été modifié ; cette différence reste à arbitrer.
+**Sauvegarde** : sans objet. **Commit** : non committé.
+
 ## 2026-12-06 — Exécution manuelle de la carte investisseurs
 
 **Objet** : notebook `analyses/08_investor_network_map.ipynb`
