@@ -122,16 +122,23 @@ actors, countries, and already documented sectors may be overrepresented.
 The presence or completeness of a record does not establish objective
 economic importance.
 
-\section{Agentic research and OSINT: a protocol, not an oracle}
+\section{An agentic and recursive OSINT approach}
 
 This section places OSINT in the context of economic intelligence and
 describes open-source research as a structured process
-\citep{martre,williamsblum}. The project's teaching material presents the
-initial approach. At the date of this snapshot, processing is more
-systematized; the project lead estimates that processing scale per batch has
-increased by about a factor of 30. The baseline values needed to recalculate
-this factor have not been retained: it is an author-reported estimate, not a
-result measured in this paper.
+\citep{martre,williamsblum}. The approach is recursive: integrating proposed
+data reveals gaps or contradictions that may trigger further research and
+another update. A human remains in the loop: they correct proposals,
+arbitrate sources, redirect research, and decide which changes are
+integrated. The agent assists this process; it does not independently decide
+which changes are made to the data.
+
+The project's teaching material presents the initial approach. At the date
+of this snapshot, processing is more systematized; the project lead
+estimates that processing scale per batch has increased by about a factor
+of 30. The baseline values needed to recalculate this factor have not been
+retained: it is an author-reported estimate, not a result measured in this
+paper.
 
 \subsection{From research to data proposals}
 
@@ -160,12 +167,12 @@ depth of human review. Human work includes defining questions, correction,
 arbitration, and validation; scripts execute and check approved
 transformations.
 
-\subsection{Iterative loop}
+\subsection{Recursive loop and human intervention}
 
 Figure~\ref{fig:cycle} represents the enrichment process documented in the
-statistics notebook \citep{analysisnotebook}. The sequence is not a single
-linear pipeline: gaps discovered after integration direct new searches and
-new entity matches.
+statistics notebook \citep{analysisnotebook}. The return arrow makes the
+recursive nature of the process visible: corrections and gaps identified
+during an update inform subsequent research, under human direction.
 
 \begin{figure}[htbp]
 \centering
@@ -189,7 +196,7 @@ new entity matches.
   \draw[flow] (store.west) -- ++(-0.75,0) |- ($(enrich.north)+(0,0.65)$)
     -- (enrich.north);
 \end{tikzpicture}
-\caption{Iterative data collection and enrichment. The return arrow indicates
+\caption{Recursive data collection and enrichment. The return arrow indicates
 that research may resume after integration; the actual order and degree of
 validation may vary across batches. Adapted from the enrichment diagram in
 notebook 01 \citep{analysisnotebook}.}

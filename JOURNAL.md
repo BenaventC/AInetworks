@@ -4,6 +4,20 @@ Journal de bord du projet *Réseaux d'acteurs IA*. **Toute modification de la ba
 (`database.db`), des notebooks d'analyse ou du data paper doit y être consignée** :
 date, objet, script ou méthode, volumes touchés, sauvegarde et commit associés.
 
+## 2026-12-06 — Clarification de l'approche OSINT récursive
+
+**Objet** : titre et introduction de la section OSINT du data paper.
+
+**Opération** : reformulation en « approche OSINT agentique et récursive » ;
+explicitation du rôle humain dans la boucle de mise à jour (correction des
+propositions, arbitrage des sources, réorientation des recherches et décision
+d'intégration). Le changement est répercuté dans la traduction anglaise et les
+deux PDF ont été recompilés en deux passes. La base et l'instantané n'ont pas
+été modifiés.
+
+**Sauvegarde** : sans objet (aucune écriture en base).
+**Commit** : publication sous le message `Clarify recursive OSINT framing`.
+
 ## 2026-12-06 — Révision bilingue du data paper v0.1
 
 **Objet** : version française pilote et version anglaise dérivée.

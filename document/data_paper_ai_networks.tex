@@ -127,16 +127,24 @@ recensement mondial. Les acteurs visibles, les pays et les secteurs déjà
 documentés sont susceptibles d'être surreprésentés. La présence d'une fiche ou
 son degré de complétude ne prouve pas une importance économique objective.
 
-\section{Recherche agentique et OSINT : un protocole, pas un oracle}
+\section{Une approche OSINT agentique et récursive}
 
 Cette section situe l'OSINT dans le prolongement de l'intelligence économique
 et décrit la recherche sur sources ouvertes comme un processus structuré
-\citep{martre,williamsblum}. Le support pédagogique du projet présente
-l'approche initiale. À la date de cet instantané, le traitement est davantage
-systématisé ; le porteur du projet estime que l'échelle de traitement par lot
-a été multipliée par environ 30. Les valeurs de référence nécessaires au
-recalcul de ce facteur ne sont pas conservées : il s'agit d'une estimation
-d'auteur, non d'un résultat mesuré dans cet article.
+\citep{martre,williamsblum}. L'approche est récursive : l'intégration des
+propositions fait apparaître des lacunes ou des contradictions qui peuvent
+déclencher de nouvelles recherches et une nouvelle mise à jour. L'humain
+reste dans la boucle (\emph{human-in-the-loop}) : il corrige les propositions,
+arbitre les sources, réoriente les recherches et décide quelles modifications
+sont intégrées. L'agent assiste le processus ; il ne décide pas seul des
+modifications apportées aux données.
+
+Le support pédagogique du projet présente l'approche initiale. À la date de
+cet instantané, le traitement est davantage systématisé ; le porteur du
+projet estime que l'échelle de traitement par lot a été multipliée par
+environ 30. Les valeurs de référence nécessaires au recalcul de ce facteur
+ne sont pas conservées : il s'agit d'une estimation d'auteur, non d'un
+résultat mesuré dans cet article.
 
 \subsection{De la recherche à la proposition de données}
 
@@ -166,12 +174,13 @@ de même profondeur. Le rôle humain porte sur la définition des questions, la
 correction, l'arbitrage et la validation ; les scripts permettent d'exécuter
 et de vérifier les transformations approuvées.
 
-\subsection{Boucle itérative}
+\subsection{Boucle récursive et intervention humaine}
 
 La figure~\ref{fig:cycle} reprend le processus d'enrichissement documenté dans
-le notebook statistique \citep{analysisnotebook}. La séquence n'est pas une chaîne
-linéaire unique : les lacunes découvertes après une intégration orientent de
-nouvelles recherches et de nouveaux rapprochements.
+le notebook statistique \citep{analysisnotebook}. La flèche de retour rend
+visible le caractère récursif du processus : les corrections et les lacunes
+repérées au cours d'une mise à jour alimentent la recherche suivante, sous
+pilotage humain.
 
 \begin{figure}[htbp]
 \centering
@@ -195,7 +204,7 @@ nouvelles recherches et de nouveaux rapprochements.
   \draw[flow] (store.west) -- ++(-0.75,0) |- ($(enrich.north)+(0,0.65)$)
     -- (enrich.north);
 \end{tikzpicture}
-\caption{Boucle itérative de constitution et d'enrichissement. La flèche de
+\caption{Boucle récursive de constitution et d'enrichissement. La flèche de
 retour traduit la réouverture de la recherche après intégration ; l'ordre
 effectif et le degré de validation peuvent varier selon les lots. Adapté du
 schéma d'enrichissement du notebook~01 \citep{analysisnotebook}.}
