@@ -408,13 +408,12 @@ version figée et publication pérenne restent des points à renforcer.
 \section{Description de l'instantané de travail}
 
 Le présent papier est la version 0.1. Les chiffres suivants décrivent l'état
-local interrogé le 6 décembre 2026 à 17\,h\,49 UTC. La base comporte des
-modifications locales : cet instantané n'est pas une version archivée avec
-identifiant pérenne. Le fichier
-\path{document/data_paper_snapshot.json} conserve les résultats agrégés de
-l'extraction ; les nombres peuvent changer lors d'une actualisation de la base.
-Ils décrivent des enregistrements et non des organisations ou liens
-indépendamment vérifiés.
+interrogé le 6 décembre 2026 à 18\,h\,09 UTC, figé dans Git sous le tag
+\texttt{data-paper-v0.1}. Le fichier
+\path{document/data_paper_snapshot.json} conserve les résultats agrégés et
+l'empreinte SHA-256 de \path{database.db}. Les nombres peuvent changer lors
+d'une actualisation de la base. Ils décrivent des enregistrements et non des
+organisations ou liens indépendamment vérifiés.
 
 \begin{table}[htbp]
 \centering
@@ -540,8 +539,9 @@ Le dépôt du projet est accessible à l'adresse indiquée dans la référence
 lecture seule par \path{document/generate_data_paper_figures.py} à partir de
 \path{database.db} ; elle crée les deux PNG et le fichier de synthèse JSON
 dans \path{document/}, ou dans un autre répertoire existant avec l'option
-\texttt{--output-dir}. L'absence de copie figée identifiée de l'état initial
-empêche actuellement de garantir la reproduction exacte de cet instantané.
+\texttt{--output-dir}. Le tag Git \texttt{data-paper-v0.1} identifie l'état
+versionné du dépôt ; l'empreinte SHA-256 enregistrée dans
+\path{document/data_paper_snapshot.json} permet de vérifier le fichier de base.
 Actualiser les figures sur une base différente impose de réviser les chiffres,
 dates et limites rapportés dans le texte. Les cahiers d'analyse et les
 conventions fournissent des méthodes complémentaires, sous réserve de

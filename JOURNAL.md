@@ -4,6 +4,22 @@ Journal de bord du projet *Réseaux d'acteurs IA*. **Toute modification de la ba
 (`database.db`) ou des notebooks d'analyse doit y être consignée** : date, objet,
 script ou méthode, volumes touchés, sauvegarde et commit associés.
 
+## 2026-12-06 — Empreinte et gel Git du data paper 0.1
+
+**Objet** : `database.db`, `document/data_paper_ai_networks.tex` et livrables.
+
+**Opération** : ajout au snapshot de la version du papier, du nom de la base et de
+son empreinte SHA-256 ; extraction en lecture seule à 18:09 UTC. L'état est
+identifié dans Git par le tag `data-paper-v0.1`. Volumes inchangés : 3 969
+entreprises, 646 investisseurs et 3 923 partenariats. L'intégrité SQLite est
+valide ; les 615 violations de clés étrangères préexistantes demeurent.
+
+**Empreinte** : `e8136cd9f4110097460e90e7cc434c728eb6af68525d6aaaf183593d37e32571`.
+**Sauvegarde** : sans objet (aucune écriture dans la base).
+**Fichiers** : script de génération, source et PDF du papier, snapshot JSON et
+deux figures.
+**Commit** : à publier avec le tag `data-paper-v0.1`.
+
 ## 2026-12-06 — Data paper, version 0.1
 
 **Objet** : `document/data_paper_ai_networks.tex` et ses livrables.

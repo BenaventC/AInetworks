@@ -1,6 +1,7 @@
 """Generate the descriptive figures and snapshot metadata for the data paper."""
 
 import argparse
+import hashlib
 import json
 import sqlite3
 from contextlib import closing
@@ -25,11 +26,13 @@ parser.add_argument(
     help="Existing directory for figures and snapshot metadata.",
 )
 DOCUMENT = parser.parse_args().output_dir
+PAPER_VERSION = "0.1"
 
 if not DATABASE.is_file():
     raise FileNotFoundError(f"Database not found: {DATABASE}")
 if not DOCUMENT.is_dir():
     raise NotADirectoryError(f"Output directory not found: {DOCUMENT}")
+database_sha256 = hashlib.sha256(DATABASE.read_bytes()).hexdigest()
 
 with closing(sqlite3.connect(DATABASE.as_uri() + "?mode=ro", uri=True)) as connection:
     connection.execute("BEGIN")
@@ -128,6 +131,9 @@ fig.savefig(DOCUMENT / "data_paper_journal.png", dpi=180)
 plt.close(fig)
 
 snapshot = {
+    "paper_version": PAPER_VERSION,
+    "database_file": DATABASE.name,
+    "database_sha256": database_sha256,
     "extracted_at_utc": datetime.now(timezone.utc).isoformat(timespec="seconds"),
     "counts": counts,
     "enterprise_nonempty_fields": coverage,
